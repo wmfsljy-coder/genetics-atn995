@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 사람의 유전 (생물의 유전 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅰ 유전자와 유전물질 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 사람의 유전</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 사람 유전 연구</h2>
+  <ul>
+    <li>어려운 까닭: 한 세대가 길다, 자손 수가 적다, 교배 실험을 할 수 없다, 환경 통제가 어렵다.</li>
+    <li>연구 방법: <b class="blank" data-n="1">가계도</b> 조사, <b class="blank" data-n="2">쌍둥이</b> 연구(1란성·2란성 비교), 집단 조사, 유전체 분석</li>
+    <li>정상 부모 사이에서 형질을 나타낸 자녀가 있으면 그 형질은 <b class="blank" data-n="3">열성</b>, 형질을 나타낸 부모 사이에서 정상 자녀가 있으면 그 형질은 <b class="blank" data-n="4">우성</b>이다.</li>
+  </ul>
+
+  <h2>② 상염색체 유전</h2>
+  <ul>
+    <li>ABO식 혈액형: 대립유전자 A, B, O 세 가지가 관여하는 <b class="blank" data-n="5">복대립</b> 유전, 유전자형 <b class="blank" data-n="6">6</b>가지 · 표현형 4가지 (A = B &gt; O)</li>
+  </ul>
+
+  <h2>③ 성염색체 유전</h2>
+  <ul>
+    <li>적록 색맹·혈우병 유전자는 <b class="blank" data-n="7">X</b> 염색체에 있는 열성 유전자 → X 염색체가 하나인 <b class="blank" data-n="8">남자</b>에게 더 많이 나타난다.</li>
+    <li>아들의 X 염색체는 <b class="blank" data-n="9">어머니</b>에게서 온다. (색맹 아버지 × 정상 어머니 → 아들 모두 정상, 딸 모두 보인자)</li>
+    <li>X 연관 열성: 어머니가 형질을 나타내면 <b class="blank" data-n="10">아들</b>은 모두 형질을 나타낸다. 딸이 형질을 나타내면 아버지도 반드시 형질을 나타낸다.</li>
+    <li>어떤 형질이 우성인지는 집단에서 얼마나 흔한지와 <b class="blank" data-n="11">관계없다</b>. (예: 다지증은 우성이지만 드물다)</li>
+  </ul>
+
+  <h2>④ 다유전자 유전</h2>
+  <ul>
+    <li>키·피부색처럼 여러 쌍의 대립유전자가 관여 → 표현형이 <b class="blank" data-n="12">연속적</b>으로 나타나고, <b class="blank" data-n="13">환경</b>의 영향도 받는다.</li>
+  </ul>
+
+  <h2>⑤ 스스로 확인</h2>
+  <div class="q"><p>1. 적록 색맹인 어머니와 정상인 아버지 사이에서 태어나는 아들과 딸의 표현형을 각각 쓰고 까닭을 설명하시오. <span class="ans">→ 아들은 모두 적록 색맹, 딸은 모두 정상(보인자). 아들은 어머니에게서 Xᵃ를, 딸은 어머니의 Xᵃ와 아버지의 Xᴬ를 받기 때문이다.</span></p><div class="write"></div></div>
+
+<div class="foot"><span>칠판 강의 화면: board-01.html · 생물의 유전 Ⅰ 01 사람의 유전</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
