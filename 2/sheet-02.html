@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 원핵생물과 진핵생물의 유전자 발현 조절 (생물의 유전 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-02.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-02.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅱ 유전자의 발현 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 원핵생물과 진핵생물의 유전자 발현 조절</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~12)</p>
+
+  <h2>① 원핵생물의 조절 — 젖당 오페론</h2>
+  <p>DNA 순서: 조절 유전자 · · · [ 프로모터 – 작동 부위 – 구조 유전자(lacZ · lacY · lacA) ] ← 젖당 오페론</p>
+  <ul>
+    <li>기능이 관련된 여러 유전자가 하나의 프로모터로 함께 전사되는 단위: <b class="blank" data-n="1">오페론</b></li>
+    <li>억제 단백질이 결합하는 DNA 부위(프로모터와 구조 유전자 사이): <b class="blank" data-n="2">작동 부위</b></li>
+  </ul>
+  <table>
+    <tr><th></th><th>젖당이 없을 때</th><th>젖당이 있을 때</th></tr>
+    <tr><td>억제 단백질</td><td>조절 유전자가 만든 <b class="blank" data-n="3">억제 단백질</b>이 작동 부위에 결합</td><td><b class="blank" data-n="4">젖당 유도체</b>가 억제 단백질에 결합 → 모양이 바뀌어 작동 부위에서 떨어짐</td></tr>
+    <tr><td>구조 유전자</td><td>RNA 중합 효소가 나아가지 못해 전사되지 않음</td><td>구조 유전자가 <b class="blank" data-n="5">전사</b>되어 젖당 분해 효소 합성</td></tr>
+  </table>
+  <ul>
+    <li>조절 유전자(억제 단백질 유전자)는 젖당과 관계없이 <b class="blank" data-n="6">항상</b> 발현된다</li>
+  </ul>
+
+  <h2>② 진핵생물의 조절</h2>
+  <ul>
+    <li>DNA가 히스톤에 감긴 <b class="blank" data-n="7">염색질</b>이 응축되면 전사가 어렵고, 풀리면 전사가 일어난다</li>
+    <li>RNA 중합 효소가 프로모터에 결합하도록 돕는 단백질: <b class="blank" data-n="8">전사 인자</b></li>
+    <li>전사 인자가 결합해 전사를 조절하는 DNA 부위: <b class="blank" data-n="9">조절 부위</b> (유전자에서 멀리 떨어져 있기도 하다)</li>
+  </ul>
+  <table>
+    <tr><th>세포 (유전자 X는 전사 인자 A, B, C가 모두 있어야 발현)</th><th>가진 전사 인자</th><th>유전자 X</th></tr>
+    <tr><td>간세포</td><td>A, B, C</td><td>발현 ○</td></tr>
+    <tr><td>수정체 세포</td><td>A, B, D</td><td>발현 ×</td></tr>
+    <tr><td>근육 세포</td><td>B, C, E</td><td>발현 ×</td></tr>
+  </table>
+  <ul>
+    <li>세포마다 가진 전사 인자의 <b class="blank" data-n="10">조합</b>이 달라, DNA가 같아도 발현되는 유전자가 다르다</li>
+  </ul>
+  <table>
+    <tr><th>구분</th><th>원핵생물</th><th>진핵생물</th></tr>
+    <tr><td>조절 단위</td><td>오페론: 여러 유전자를 함께</td><td>대부분 유전자를 <b class="blank" data-n="11">하나씩</b> 따로</td></tr>
+    <tr><td>전사 개시</td><td>억제 단백질 · 작동 부위</td><td>여러 전사 인자 · 조절 부위의 조합</td></tr>
+    <tr><td>염색질 구조</td><td>없음</td><td>응축 · 풀림으로 조절</td></tr>
+    <tr><td>전사 후</td><td>전사와 번역이 거의 동시에</td><td>인트론을 없애는 <b class="blank" data-n="12">RNA 가공</b> 단계에서도 조절</td></tr>
+  </table>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 젖당이 없는 배지의 대장균에서 젖당 오페론의 작동 부위에 결합해 있는 것은? <span class="ans">→ ㉡</span> &nbsp; ㉠ RNA 중합 효소 &nbsp; ㉡ 억제 단백질 &nbsp; ㉢ 젖당 유도체</p>
+    <p>2. 억제 단백질이 작동 부위에 결합하지 못하는 돌연변이 대장균을 젖당이 없는 배지에서 키우면, 젖당 분해 효소 유전자는? <span class="ans">→ ㉠</span> &nbsp; ㉠ 전사된다 &nbsp; ㉡ 전사되지 않는다 &nbsp; ㉢ 젖당을 넣어도 전사되지 않는다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>“억제 단백질 유전자는 젖당이 있을 때만 발현된다”라는 말을 오늘 배운 낱말 두 개 이상을 넣어 바로잡으세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-02.html · 생물의 유전 Ⅱ 02 원핵생물과 진핵생물의 유전자 발현 조절</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
