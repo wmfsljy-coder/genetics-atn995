@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 사람의 유전병 (생물의 유전 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="염색체 쌍들 가운데 한 번호만 세 개인 모습">
+      <rect x="470" y="120" width="16" height="210" rx="8" fill="#74b6ff"/><rect x="492" y="120" width="16" height="210" rx="8" fill="#74b6ff"/><rect x="555" y="134" width="16" height="196" rx="8" fill="#74b6ff"/><rect x="577" y="134" width="16" height="196" rx="8" fill="#74b6ff"/><rect x="640" y="148" width="16" height="182" rx="8" fill="#74b6ff"/><rect x="662" y="148" width="16" height="182" rx="8" fill="#74b6ff"/><rect x="725" y="162" width="16" height="168" rx="8" fill="#74b6ff"/><rect x="747" y="162" width="16" height="168" rx="8" fill="#74b6ff"/><rect x="810" y="176" width="16" height="154" rx="8" fill="#74b6ff"/><rect x="832" y="176" width="16" height="154" rx="8" fill="#74b6ff"/><rect x="895" y="190" width="16" height="140" rx="8" fill="#74b6ff"/><rect x="917" y="190" width="16" height="140" rx="8" fill="#74b6ff"/><rect x="980" y="204" width="16" height="126" rx="8" fill="#74b6ff"/><rect x="1002" y="204" width="16" height="126" rx="8" fill="#74b6ff"/><rect x="1024" y="204" width="16" height="126" rx="8" fill="#ff8787"/><rect x="1065" y="218" width="16" height="112" rx="8" fill="#74b6ff"/><rect x="1087" y="218" width="16" height="112" rx="8" fill="#74b6ff"/>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생물의 유전 · Ⅰ 유전자와 유전물질 · 02</p>
+    <h1>사람의 유전병</h1>
+    <p class="sub" data-step="1">염색체가 하나 더 많거나, 염기 하나가 바뀌면 무슨 일이 생길까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에는 정상적인 형질이 전해지는 방식을 보았습니다. 오늘은 염색체나 유전자에 이상이 생겨 나타나는 유전병을 원인별로 나눠 봅니다. 빈칸은 1~13번입니다.</p>
+    <p data-at="1">부제 질문을 칠판에 적어 두고 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="원인은 어디에" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>유전병의 원인은 어디에 있을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>다운 증후군</td><td class="v">21번 염색체가 3개</td></tr>
+        <tr><td>고양이 울음 증후군</td><td class="v">5번 염색체 일부가 없음</td></tr>
+        <tr><td>낫 모양 적혈구 빈혈증</td><td class="v">유전자의 염기 하나가 바뀜</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>㉠ 다운 증후군은 부모의 몸(체세포)에 있던 이상이 전해진 것일까? <b>예 / 아니요</b></p>
+      <p class="mt">㉡ 세 유전병을 원인에 따라 두 무리로 나눠 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>표의 세 가지는 오늘 모두 다시 나옵니다.</p>
+    <p>㉠에서 ‘부모도 21번이 3개라서’라는 답이 나오면 칠판에 적어 둡니다. 오늘 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>염색체 구조 이상</b><span>결실 · 중복 · 역위 · 전좌</span></div>
+    <div class="card"><b>비분리</b><span>염색체 수 이상의 원인</span></div>
+    <div class="card"><b>염색체 수 이상</b><span>다운 · 터너 · 클라인펠터 증후군</span></div>
+    <div class="card"><b>유전자 돌연변이</b><span>낫 모양 적혈구 빈혈증</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 앞의 셋은 염색체 이상, 마지막은 유전자 이상입니다.</p>
+  </aside>
+</section>
+
+<!-- 4 핵형 -->
+<section class="slide" id="s-kary" data-title="핵형 분석" data-part="① 염색체 구조 이상">
+  <p class="kicker">① 염색체를 한눈에 보기</p>
+  <h2>염색체를 크기 순서로 짝지어 늘어놓는다</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="1번부터 22번까지 상염색체 쌍이 크기 순서로 놓이고 마지막에 X와 Y 성염색체가 있는 정상 남자 핵형">
+    <rect x="120" y="36" width="16" height="104" rx="8" fill="#74b6ff"/><line x1="120" y1="78" x2="136" y2="78" stroke="#1971c2" stroke-width="3"/><rect x="142" y="36" width="16" height="104" rx="8" fill="#74b6ff"/><line x1="142" y1="78" x2="158" y2="78" stroke="#1971c2" stroke-width="3"/><text x="139" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">1</text><rect x="228" y="38" width="16" height="102" rx="8" fill="#74b6ff"/><line x1="228" y1="79" x2="244" y2="79" stroke="#1971c2" stroke-width="3"/><rect x="250" y="38" width="16" height="102" rx="8" fill="#74b6ff"/><line x1="250" y1="79" x2="266" y2="79" stroke="#1971c2" stroke-width="3"/><text x="247" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">2</text><rect x="336" y="57" width="16" height="83" rx="8" fill="#74b6ff"/><line x1="336" y1="90" x2="352" y2="90" stroke="#1971c2" stroke-width="3"/><rect x="358" y="57" width="16" height="83" rx="8" fill="#74b6ff"/><line x1="358" y1="90" x2="374" y2="90" stroke="#1971c2" stroke-width="3"/><text x="355" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">3</text><rect x="444" y="60" width="16" height="80" rx="8" fill="#74b6ff"/><line x1="444" y1="92" x2="460" y2="92" stroke="#1971c2" stroke-width="3"/><rect x="466" y="60" width="16" height="80" rx="8" fill="#74b6ff"/><line x1="466" y1="92" x2="482" y2="92" stroke="#1971c2" stroke-width="3"/><text x="463" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">4</text><rect x="552" y="64" width="16" height="76" rx="8" fill="#74b6ff"/><line x1="552" y1="94" x2="568" y2="94" stroke="#1971c2" stroke-width="3"/><rect x="574" y="64" width="16" height="76" rx="8" fill="#74b6ff"/><line x1="574" y1="94" x2="590" y2="94" stroke="#1971c2" stroke-width="3"/><text x="571" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">5</text><rect x="660" y="68" width="16" height="72" rx="8" fill="#74b6ff"/><line x1="660" y1="97" x2="676" y2="97" stroke="#1971c2" stroke-width="3"/><rect x="682" y="68" width="16" height="72" rx="8" fill="#74b6ff"/><line x1="682" y1="97" x2="698" y2="97" stroke="#1971c2" stroke-width="3"/><text x="679" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">6</text><rect x="768" y="73" width="16" height="67" rx="8" fill="#74b6ff"/><line x1="768" y1="100" x2="784" y2="100" stroke="#1971c2" stroke-width="3"/><rect x="790" y="73" width="16" height="67" rx="8" fill="#74b6ff"/><line x1="790" y1="100" x2="806" y2="100" stroke="#1971c2" stroke-width="3"/><text x="787" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">7</text><rect x="876" y="79" width="16" height="61" rx="8" fill="#74b6ff"/><line x1="876" y1="103" x2="892" y2="103" stroke="#1971c2" stroke-width="3"/><rect x="898" y="79" width="16" height="61" rx="8" fill="#74b6ff"/><line x1="898" y1="103" x2="914" y2="103" stroke="#1971c2" stroke-width="3"/><text x="895" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">8</text><rect x="984" y="82" width="16" height="58" rx="8" fill="#74b6ff"/><line x1="984" y1="105" x2="1000" y2="105" stroke="#1971c2" stroke-width="3"/><rect x="1006" y="82" width="16" height="58" rx="8" fill="#74b6ff"/><line x1="1006" y1="105" x2="1022" y2="105" stroke="#1971c2" stroke-width="3"/><text x="1003" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">9</text><rect x="1092" y="84" width="16" height="56" rx="8" fill="#74b6ff"/><line x1="1092" y1="106" x2="1108" y2="106" stroke="#1971c2" stroke-width="3"/><rect x="1114" y="84" width="16" height="56" rx="8" fill="#74b6ff"/><line x1="1114" y1="106" x2="1130" y2="106" stroke="#1971c2" stroke-width="3"/><text x="1111" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">10</text><rect x="1200" y="83" width="16" height="57" rx="8" fill="#74b6ff"/><line x1="1200" y1="106" x2="1216" y2="106" stroke="#1971c2" stroke-width="3"/><rect x="1222" y="83" width="16" height="57" rx="8" fill="#74b6ff"/><line x1="1222" y1="106" x2="1238" y2="106" stroke="#1971c2" stroke-width="3"/><text x="1219" y="164" font-size="17" text-anchor="middle" fill="#5f6b80">11</text><rect x="120" y="244" width="16" height="56" rx="8" fill="#74b6ff"/><line x1="120" y1="266" x2="136" y2="266" stroke="#1971c2" stroke-width="3"/><rect x="142" y="244" width="16" height="56" rx="8" fill="#74b6ff"/><line x1="142" y1="266" x2="158" y2="266" stroke="#1971c2" stroke-width="3"/><text x="139" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">12</text><rect x="228" y="252" width="16" height="48" rx="8" fill="#74b6ff"/><line x1="228" y1="271" x2="244" y2="271" stroke="#1971c2" stroke-width="3"/><rect x="250" y="252" width="16" height="48" rx="8" fill="#74b6ff"/><line x1="250" y1="271" x2="266" y2="271" stroke="#1971c2" stroke-width="3"/><text x="247" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">13</text><rect x="336" y="255" width="16" height="45" rx="8" fill="#74b6ff"/><line x1="336" y1="273" x2="352" y2="273" stroke="#1971c2" stroke-width="3"/><rect x="358" y="255" width="16" height="45" rx="8" fill="#74b6ff"/><line x1="358" y1="273" x2="374" y2="273" stroke="#1971c2" stroke-width="3"/><text x="355" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">14</text><rect x="444" y="257" width="16" height="43" rx="8" fill="#74b6ff"/><line x1="444" y1="274" x2="460" y2="274" stroke="#1971c2" stroke-width="3"/><rect x="466" y="257" width="16" height="43" rx="8" fill="#74b6ff"/><line x1="466" y1="274" x2="482" y2="274" stroke="#1971c2" stroke-width="3"/><text x="463" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">15</text><rect x="552" y="262" width="16" height="38" rx="8" fill="#74b6ff"/><line x1="552" y1="277" x2="568" y2="277" stroke="#1971c2" stroke-width="3"/><rect x="574" y="262" width="16" height="38" rx="8" fill="#74b6ff"/><line x1="574" y1="277" x2="590" y2="277" stroke="#1971c2" stroke-width="3"/><text x="571" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">16</text><rect x="660" y="265" width="16" height="35" rx="8" fill="#74b6ff"/><line x1="660" y1="279" x2="676" y2="279" stroke="#1971c2" stroke-width="3"/><rect x="682" y="265" width="16" height="35" rx="8" fill="#74b6ff"/><line x1="682" y1="279" x2="698" y2="279" stroke="#1971c2" stroke-width="3"/><text x="679" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">17</text><rect x="768" y="266" width="16" height="34" rx="8" fill="#74b6ff"/><line x1="768" y1="280" x2="784" y2="280" stroke="#1971c2" stroke-width="3"/><rect x="790" y="266" width="16" height="34" rx="8" fill="#74b6ff"/><line x1="790" y1="280" x2="806" y2="280" stroke="#1971c2" stroke-width="3"/><text x="787" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">18</text><rect x="876" y="275" width="16" height="25" rx="8" fill="#74b6ff"/><line x1="876" y1="285" x2="892" y2="285" stroke="#1971c2" stroke-width="3"/><rect x="898" y="275" width="16" height="25" rx="8" fill="#74b6ff"/><line x1="898" y1="285" x2="914" y2="285" stroke="#1971c2" stroke-width="3"/><text x="895" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">19</text><rect x="984" y="273" width="16" height="27" rx="8" fill="#74b6ff"/><line x1="984" y1="284" x2="1000" y2="284" stroke="#1971c2" stroke-width="3"/><rect x="1006" y="273" width="16" height="27" rx="8" fill="#74b6ff"/><line x1="1006" y1="284" x2="1022" y2="284" stroke="#1971c2" stroke-width="3"/><text x="1003" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">20</text><rect x="1092" y="280" width="16" height="20" rx="8" fill="#74b6ff"/><line x1="1092" y1="288" x2="1108" y2="288" stroke="#1971c2" stroke-width="3"/><rect x="1114" y="280" width="16" height="20" rx="8" fill="#74b6ff"/><line x1="1114" y1="288" x2="1130" y2="288" stroke="#1971c2" stroke-width="3"/><text x="1111" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">21</text><rect x="1200" y="279" width="16" height="21" rx="8" fill="#74b6ff"/><line x1="1200" y1="287" x2="1216" y2="287" stroke="#1971c2" stroke-width="3"/><rect x="1222" y="279" width="16" height="21" rx="8" fill="#74b6ff"/><line x1="1222" y1="287" x2="1238" y2="287" stroke="#1971c2" stroke-width="3"/><text x="1219" y="324" font-size="17" text-anchor="middle" fill="#5f6b80">22</text><rect x="1308" y="234" width="16" height="66" rx="8" fill="#f783ac"/><rect x="1330" y="276" width="16" height="24" rx="8" fill="#f783ac"/><text x="1327" y="324" font-size="17" font-weight="800" text-anchor="middle" fill="#c2255c">X Y</text><text x="1395" y="20" font-size="17" fill="#8a94a6" text-anchor="end">정상 남자 핵형(단순화) · 상염색체 22쌍 + 성염색체 XY = 46개</text>
+  </svg>
+  <p data-step="1">세포의 염색체 수·모양·크기를 사진으로 늘어놓아 살펴보는 방법 = <b class="blank" data-n="1" data-step="1">핵형 분석</b> → 염색체 이상을 진단한다.</p>
+  <aside class="script">
+    <p>사람의 체세포에는 46개, 23쌍의 염색체가 있습니다. 분열 중인 세포를 찍어 크기 순서대로 짝지은 것이 핵형입니다.</p>
+    <p data-at="1">빈칸 1번, 핵형 분석. 염색체의 수나 큰 구조 변화는 이 방법으로 보이지만, 염기 하나 바뀐 것은 보이지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 구조 이상 -->
+<section class="slide soft" id="s-struct" data-title="염색체 구조 이상" data-part="① 염색체 구조 이상">
+  <p class="kicker">① 염색체 구조 이상</p>
+  <h2>염색체의 일부가 없어지고, 늘고, 뒤집히고, 옮겨 간다</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="ABCDEF 염색체에서 D가 없어진 결실, C가 한 번 더 있는 중복, CDE가 거꾸로 붙은 역위, 다른 염색체와 일부를 맞바꾼 전좌">
+    <g data-step="1"><text x="90" y="50" font-size="24" font-weight="900" fill="#161b28">결실</text><rect x="170" y="20" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="193.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="216" y="20" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="239.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="262" y="20" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="285.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="308" y="20" width="46" height="42" fill="#ff8787" stroke="#fff" stroke-width="2"/><text x="331.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="354" y="20" width="46" height="42" fill="#69db7c" stroke="#fff" stroke-width="2"/><text x="377.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="400" y="20" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="423.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="170" y="20" width="276" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><line x1="460" y1="41" x2="510" y2="41" stroke="#5f6b80" stroke-width="3"/><path d="M520 41 L506 33 L506 49 Z" fill="#5f6b80"/><rect x="540" y="20" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="563.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="586" y="20" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="609.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="632" y="20" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="655.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="678" y="20" width="46" height="42" fill="#69db7c" stroke="#fff" stroke-width="2"/><text x="701.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="724" y="20" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="747.0" y="49.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="540" y="20" width="230" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><text x="790" y="50" font-size="20" font-weight="800" fill="#d9302c">D가 없어짐</text></g><g data-step="2"><text x="90" y="128" font-size="24" font-weight="900" fill="#161b28">중복</text><rect x="170" y="98" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="193.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="216" y="98" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="239.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="262" y="98" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="285.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="308" y="98" width="46" height="42" fill="#ff8787" stroke="#fff" stroke-width="2"/><text x="331.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="354" y="98" width="46" height="42" fill="#69db7c" stroke="#fff" stroke-width="2"/><text x="377.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="400" y="98" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="423.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="170" y="98" width="276" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><line x1="460" y1="119" x2="510" y2="119" stroke="#5f6b80" stroke-width="3"/><path d="M520 119 L506 111 L506 127 Z" fill="#5f6b80"/><rect x="540" y="98" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="563.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="586" y="98" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="609.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="632" y="98" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="655.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="678" y="98" width="46" height="42" fill="#ffd43b" stroke="#d9302c" stroke-width="4"/><text x="701.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="724" y="98" width="46" height="42" fill="#ff8787" stroke="#fff" stroke-width="2"/><text x="747.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="770" y="98" width="46" height="42" fill="#69db7c" stroke="#fff" stroke-width="2"/><text x="793.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="816" y="98" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="839.0" y="127.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="540" y="98" width="322" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><text x="882" y="128" font-size="20" font-weight="800" fill="#d9302c">C가 한 번 더</text></g><g data-step="3"><text x="90" y="206" font-size="24" font-weight="900" fill="#161b28">역위</text><rect x="170" y="176" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="193.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="216" y="176" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="239.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="262" y="176" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="285.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="308" y="176" width="46" height="42" fill="#ff8787" stroke="#fff" stroke-width="2"/><text x="331.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="354" y="176" width="46" height="42" fill="#69db7c" stroke="#fff" stroke-width="2"/><text x="377.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="400" y="176" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="423.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="170" y="176" width="276" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><line x1="460" y1="197" x2="510" y2="197" stroke="#5f6b80" stroke-width="3"/><path d="M520 197 L506 189 L506 205 Z" fill="#5f6b80"/><rect x="540" y="176" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="563.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="586" y="176" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="609.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="632" y="176" width="46" height="42" fill="#69db7c" stroke="#d9302c" stroke-width="4"/><text x="655.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="678" y="176" width="46" height="42" fill="#ff8787" stroke="#d9302c" stroke-width="4"/><text x="701.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="724" y="176" width="46" height="42" fill="#ffd43b" stroke="#d9302c" stroke-width="4"/><text x="747.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="770" y="176" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="793.0" y="205.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="540" y="176" width="276" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><text x="836" y="206" font-size="20" font-weight="800" fill="#d9302c">C·D·E가 거꾸로</text></g><g data-step="4"><text x="90" y="284" font-size="24" font-weight="900" fill="#161b28">전좌</text><rect x="170" y="236" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="193.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="216" y="236" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="239.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="262" y="236" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="285.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="308" y="236" width="46" height="42" fill="#ff8787" stroke="#fff" stroke-width="2"/><text x="331.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="354" y="236" width="46" height="42" fill="#69db7c" stroke="#fff" stroke-width="2"/><text x="377.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="400" y="236" width="46" height="42" fill="#b197fc" stroke="#fff" stroke-width="2"/><text x="423.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="170" y="236" width="276" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><rect x="170" y="286" width="46" height="42" fill="#adb5bd" stroke="#fff" stroke-width="2"/><text x="193.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">G</text><rect x="216" y="286" width="46" height="42" fill="#ced4da" stroke="#fff" stroke-width="2"/><text x="239.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">H</text><rect x="262" y="286" width="46" height="42" fill="#868e96" stroke="#fff" stroke-width="2"/><text x="285.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">I</text><rect x="308" y="286" width="46" height="42" fill="#dee2e6" stroke="#fff" stroke-width="2"/><text x="331.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">J</text><rect x="170" y="286" width="184" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><line x1="460" y1="275" x2="510" y2="275" stroke="#5f6b80" stroke-width="3"/><path d="M520 275 L506 267 L506 283 Z" fill="#5f6b80"/><rect x="540" y="236" width="46" height="42" fill="#4dabf7" stroke="#fff" stroke-width="2"/><text x="563.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="586" y="236" width="46" height="42" fill="#74c0fc" stroke="#fff" stroke-width="2"/><text x="609.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">B</text><rect x="632" y="236" width="46" height="42" fill="#ffd43b" stroke="#fff" stroke-width="2"/><text x="655.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">C</text><rect x="678" y="236" width="46" height="42" fill="#ff8787" stroke="#fff" stroke-width="2"/><text x="701.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">D</text><rect x="724" y="236" width="46" height="42" fill="#868e96" stroke="#d9302c" stroke-width="4"/><text x="747.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">I</text><rect x="770" y="236" width="46" height="42" fill="#dee2e6" stroke="#d9302c" stroke-width="4"/><text x="793.0" y="265.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">J</text><rect x="540" y="236" width="276" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><rect x="540" y="286" width="46" height="42" fill="#adb5bd" stroke="#fff" stroke-width="2"/><text x="563.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">G</text><rect x="586" y="286" width="46" height="42" fill="#ced4da" stroke="#fff" stroke-width="2"/><text x="609.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">H</text><rect x="632" y="286" width="46" height="42" fill="#69db7c" stroke="#d9302c" stroke-width="4"/><text x="655.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">E</text><rect x="678" y="286" width="46" height="42" fill="#b197fc" stroke="#d9302c" stroke-width="4"/><text x="701.0" y="315.0" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><rect x="540" y="286" width="184" height="42" rx="14" fill="none" stroke="#161b28" stroke-width="3"/><text x="840" y="284" font-size="20" font-weight="800" fill="#d9302c">다른(상동이 아닌) 염색체와 일부를 맞바꿈</text></g>
+  </svg>
+  <p><b class="blank" data-n="2" data-step="1">결실</b> · <b class="blank" data-n="3" data-step="2">중복</b> · <b class="blank" data-n="4" data-step="3">역위</b> · <b class="blank" data-n="5" data-step="4">전좌</b> <span class="c-mute" data-step="4">예) 5번 염색체 일부 결실 → 고양이 울음 증후군</span></p>
+  <aside class="script">
+    <p>글자 하나를 유전자 묶음 하나로 보면 됩니다.</p>
+    <p data-at="1">빈칸 2번, 결실. 일부가 떨어져 나가 없어졌습니다.</p>
+    <p data-at="2">빈칸 3번, 중복. 같은 부분이 한 번 더 들어갔습니다.</p>
+    <p data-at="3">빈칸 4번, 역위. 일부가 끊어졌다가 거꾸로 붙었습니다. 유전자 수는 그대로예요.</p>
+    <p data-at="4">빈칸 5번, 전좌. 상동이 아닌 다른 염색체와 일부를 맞바꿉니다. 첫 추리의 고양이 울음 증후군은 결실의 예입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 비분리 -->
+<section class="slide" id="s-nd" data-title="비분리" data-part="② 염색체 수 이상">
+  <p class="kicker">② 염색체 수 이상의 원인</p>
+  <h2>감수 분열에서 염색체가 갈라지지 않으면</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="감수 1분열에서 비분리가 일어나면 생식세포 네 개가 모두 n+1 또는 n-1이 되고, 감수 2분열에서 비분리가 일어나면 n+1, n-1, n, n이 된다">
+    <g data-step="1"><text x="330" y="22" font-size="23" font-weight="900" text-anchor="middle" fill="#161b28">감수 1분열에서 비분리</text><circle cx="330" cy="75" r="44" fill="#f8f9fa" stroke="#868e96" stroke-width="3"/><rect x="299" y="57" width="8" height="36" rx="4" fill="#e03131"/><rect x="317" y="57" width="8" height="36" rx="4" fill="#e03131"/><rect x="335" y="57" width="8" height="36" rx="4" fill="#1971c2"/><rect x="353" y="57" width="8" height="36" rx="4" fill="#1971c2"/><line x1="330" y1="119" x2="210" y2="148" stroke="#adb5bd" stroke-width="3"/><circle cx="210" cy="185" r="38" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><rect x="179" y="167" width="8" height="36" rx="4" fill="#e03131"/><rect x="197" y="167" width="8" height="36" rx="4" fill="#e03131"/><rect x="215" y="167" width="8" height="36" rx="4" fill="#1971c2"/><rect x="233" y="167" width="8" height="36" rx="4" fill="#1971c2"/><line x1="330" y1="119" x2="450" y2="148" stroke="#adb5bd" stroke-width="3"/><circle cx="450" cy="185" r="38" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><line x1="210" y1="223" x2="150" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="150" cy="282" r="28" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><rect x="137" y="264" width="8" height="36" rx="4" fill="#e03131"/><rect x="155" y="264" width="8" height="36" rx="4" fill="#1971c2"/><text x="150" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">n+1</text><line x1="210" y1="223" x2="270" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="270" cy="282" r="28" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><rect x="257" y="264" width="8" height="36" rx="4" fill="#e03131"/><rect x="275" y="264" width="8" height="36" rx="4" fill="#1971c2"/><text x="270" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">n+1</text><line x1="450" y1="223" x2="390" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="390" cy="282" r="28" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><text x="390" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">n−1</text><line x1="450" y1="223" x2="510" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="510" cy="282" r="28" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><text x="510" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">n−1</text></g><g data-step="2"><text x="1030" y="22" font-size="23" font-weight="900" text-anchor="middle" fill="#161b28">감수 2분열에서 비분리</text><circle cx="1030" cy="75" r="44" fill="#f8f9fa" stroke="#868e96" stroke-width="3"/><rect x="999" y="57" width="8" height="36" rx="4" fill="#e03131"/><rect x="1017" y="57" width="8" height="36" rx="4" fill="#e03131"/><rect x="1035" y="57" width="8" height="36" rx="4" fill="#1971c2"/><rect x="1053" y="57" width="8" height="36" rx="4" fill="#1971c2"/><line x1="1030" y1="119" x2="910" y2="148" stroke="#adb5bd" stroke-width="3"/><circle cx="910" cy="185" r="38" fill="#f8f9fa" stroke="#868e96" stroke-width="3"/><rect x="897" y="167" width="8" height="36" rx="4" fill="#e03131"/><rect x="915" y="167" width="8" height="36" rx="4" fill="#e03131"/><line x1="1030" y1="119" x2="1150" y2="148" stroke="#adb5bd" stroke-width="3"/><circle cx="1150" cy="185" r="38" fill="#f8f9fa" stroke="#868e96" stroke-width="3"/><rect x="1137" y="167" width="8" height="36" rx="4" fill="#1971c2"/><rect x="1155" y="167" width="8" height="36" rx="4" fill="#1971c2"/><line x1="910" y1="223" x2="850" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="850" cy="282" r="28" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><rect x="837" y="264" width="8" height="36" rx="4" fill="#e03131"/><rect x="855" y="264" width="8" height="36" rx="4" fill="#e03131"/><text x="850" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">n+1</text><line x1="910" y1="223" x2="970" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="970" cy="282" r="28" fill="#fff5f5" stroke="#d9302c" stroke-width="4"/><text x="970" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">n−1</text><line x1="1150" y1="223" x2="1090" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="1090" cy="282" r="28" fill="#f8f9fa" stroke="#868e96" stroke-width="3"/><rect x="1086" y="264" width="8" height="36" rx="4" fill="#1971c2"/><text x="1090" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#5f6b80">n</text><line x1="1150" y1="223" x2="1210" y2="252" stroke="#adb5bd" stroke-width="3"/><circle cx="1210" cy="282" r="28" fill="#f8f9fa" stroke="#868e96" stroke-width="3"/><rect x="1206" y="264" width="8" height="36" rx="4" fill="#1971c2"/><text x="1210" y="334" font-size="20" font-weight="900" text-anchor="middle" fill="#5f6b80">n</text></g><text x="1395" y="372" font-size="17" fill="#8a94a6" text-anchor="end">상동 염색체 한 쌍만 그림 · 빨간 테두리 = 염색체 수가 비정상인 생식세포</text>
+  </svg>
+  <p data-step="1">상동 염색체나 염색 분체가 나뉘지 않고 한쪽으로 몰리는 현상 = <b class="blank" data-n="6" data-step="1">비분리</b> → 감수 1분열에서 일어나면 생식세포가 <b class="blank" data-n="7" data-step="1">모두</b> 비정상이 된다.</p>
+  <aside class="script">
+    <p>상동 염색체 한 쌍만 따라갑니다. 빨강은 어머니 쪽, 파랑은 아버지 쪽에서 온 염색체입니다.</p>
+    <p data-at="1">빈칸 6번, 비분리. 빈칸 7번, 모두. 1분열에서 상동 염색체가 한쪽으로 몰리면 네 개 모두 n+1이나 n−1입니다.</p>
+    <p data-at="2">2분열에서 염색 분체가 안 갈라지면 절반(두 개)만 비정상이고 나머지 둘은 정상입니다. 이 차이로 비분리 시기를 추론하는 문제가 자주 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 7 생식세포에서 -->
+<section class="slide soft" id="s-germ" data-title="어디서 생길까" data-part="② 염색체 수 이상">
+  <p class="kicker">② 흔한 실수 · 부모의 몸에 이상이 있었다?</p>
+  <h2>부모는 정상이어도 아이에게 생길 수 있다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>순서로 보기</h3>
+      <p>① 정상인 부모의 생식샘에서 감수 분열</p>
+      <p class="mt">② 비분리 → 염색체가 하나 더 많은(n+1) 정자나 난자</p>
+      <p class="mt">③ 정상 생식세포(n)와 수정 → 2n+1 = 47개</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>그래서</h3>
+      <p>염색체 수 이상은 주로 <b class="blank" data-n="8" data-step="1">생식세포</b>를 만드는 감수 분열에서 생긴다. 부모의 체세포는 정상인 경우가 대부분이다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 ㉠을 확인합니다.</p>
+    <p data-at="1">빈칸 8번, 생식세포. 부모의 몸 세포는 46개로 정상이고, 정자나 난자를 만들 때 한 번 생긴 실수가 아이에게 전해진 것입니다. ㉠의 답은 ‘아니요’. 어머니의 나이가 많을수록 난자의 비분리 빈도가 높아진다는 점도 덧붙입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 수 이상 표 -->
+<section class="slide" id="s-num" data-title="염색체 수 이상 유전병" data-part="② 염색체 수 이상">
+  <p class="kicker">② 염색체 수 이상으로 생기는 유전병</p>
+  <h2>어느 염색체가 몇 개인가</h2>
+  <div class="card">
+    <table class="ledger">
+      <tr><td><b>유전병</b></td><td><b>이상</b></td><td><b>염색체 수</b></td><td class="v">성별</td></tr>
+      <tr data-step="1"><td><b class="blank" data-n="9" data-step="1">다운</b> 증후군</td><td>21번 상염색체 3개</td><td>47 (45 + XX 또는 XY)</td><td class="v">남녀 모두</td></tr>
+      <tr data-step="2"><td><b class="blank" data-n="10" data-step="2">터너</b> 증후군</td><td>성염색체 X 하나 (XO)</td><td>45 (44 + X)</td><td class="v">여자</td></tr>
+      <tr data-step="3"><td>클라인펠터 증후군</td><td>성염색체 XXY</td><td>47 (44 + XXY)</td><td class="v">남자</td></tr>
+    </table>
+  </div>
+  <p class="mt2 c-mute" data-step="3">상염색체 수 이상은 대부분 태어나기 전에 유산되고, 21번처럼 작은 염색체의 경우만 태어날 수 있다.</p>
+  <aside class="script">
+    <p>한 줄씩 열며 염색체 수를 계산하게 합니다. 정상은 46입니다.</p>
+    <p data-at="1">빈칸 9번, 다운. 21번이 하나 더 많아 47개입니다.</p>
+    <p data-at="2">빈칸 10번, 터너. X가 하나뿐이라 45개입니다. Y가 없으니 여자입니다.</p>
+    <p data-at="3">클라인펠터는 XXY로 47개, Y가 있으니 남자입니다. 성별은 X 개수가 아니라 Y의 유무로 정해진다는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 유전자 돌연변이 -->
+<section class="slide soft" id="s-gene" data-title="유전자 돌연변이" data-part="③ 유전자 이상">
+  <p class="kicker">③ 유전자 이상 · 낫 모양 적혈구 빈혈증</p>
+  <h2>염기 하나가 바뀌었을 뿐인데</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="헤모글로빈 유전자의 GAG가 GTG로 바뀌어 아미노산이 글루탐산에서 발린으로 바뀌고, 둥근 적혈구가 낫 모양이 된다">
+    <ellipse cx="190" cy="100" rx="90" ry="62" fill="#fa5252" stroke="#c92a2a" stroke-width="3"/><ellipse cx="190" cy="100" rx="40" ry="26" fill="#ff8787"/><text x="190" y="200" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">정상 적혈구</text><g data-step="2"><path d="M410 40 C 560 50, 620 140, 580 190 C 590 130, 520 80, 400 75 Z" fill="#e03131" stroke="#a61e4d" stroke-width="3"/><text x="510" y="235" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">낫 모양 적혈구</text></g><text x="846" y="82" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">정상 DNA</text><rect x="860" y="50" width="48" height="48" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/><text x="884" y="83" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">G</text><rect x="912" y="50" width="48" height="48" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/><text x="936" y="83" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">A</text><rect x="964" y="50" width="48" height="48" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/><text x="988" y="83" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">G</text><text x="1036" y="83" font-size="24" font-weight="900" fill="#1462d8">→ 글루탐산</text><g data-step="1"><text x="846" y="182" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">바뀐 DNA</text><rect x="860" y="150" width="48" height="48" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/><text x="884" y="183" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">G</text><rect x="912" y="150" width="48" height="48" rx="6" fill="#ffe3e3" stroke="#d9302c" stroke-width="4"/><text x="936" y="183" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">T</text><rect x="964" y="150" width="48" height="48" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/><text x="988" y="183" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">G</text><text x="1036" y="183" font-size="24" font-weight="900" fill="#d9302c">→ 발린</text></g><text x="1050" y="240" font-size="19" font-weight="700" text-anchor="middle" fill="#5f6b80">헤모글로빈 유전자의 일부 (암호 3염기 = 아미노산 1개)</text><text x="1395" y="300" font-size="17" fill="#8a94a6" text-anchor="end">적혈구 모양은 단순화 · 산소가 적을 때 낫 모양이 됨</text>
+  </svg>
+  <p data-step="1">DNA의 <b class="blank" data-n="11" data-step="1">염기</b> 서열이 바뀌는 것 = 유전자 돌연변이 → 헤모글로빈의 아미노산 하나가 글루탐산에서 <b class="blank" data-n="12" data-step="1">발린</b>으로 바뀐다.</p>
+  <aside class="script">
+    <p>헤모글로빈은 적혈구 속에서 산소를 나르는 단백질입니다.</p>
+    <p data-at="1">빈칸 11번, 염기. 빈칸 12번, 발린. 수백 개의 아미노산 중 딱 하나가 바뀌었습니다. 염기가 어떻게 아미노산을 정하는지는 Ⅱ 단원에서 자세히 배웁니다.</p>
+    <p data-at="2">바뀐 헤모글로빈은 산소가 적을 때 서로 엉겨 적혈구를 낫 모양으로 만듭니다. 낫 모양 적혈구는 잘 터지고 혈관을 막아 빈혈이 생깁니다. 이 변화는 핵형 분석으로는 보이지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 다른 예와 진단 -->
+<section class="slide" id="s-diag" data-title="다른 유전자 이상과 진단" data-part="③ 유전자 이상">
+  <p class="kicker">③ 다른 예와 진단</p>
+  <h2>무엇으로 알아낼까</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>유전자 이상의 다른 예</h3>
+      <p>• 페닐케톤뇨증: 페닐알라닌을 분해하는 효소 유전자 이상 → 신생아 검사 후 식이 조절</p>
+      <p class="mt">• 알비노증: 멜라닌 색소를 만드는 효소 유전자 이상</p>
+      <p class="mt">• 혈우병, 적록 색맹 (지난 시간)</p>
+    </div>
+    <div class="card yel">
+      <h3>진단 방법</h3>
+      <p>• 염색체의 수·구조 이상 → 핵형 분석</p>
+      <p class="mt" data-step="1">• 염기 서열 이상 → <b class="blank" data-n="13" data-step="1">유전자 검사</b>(DNA 분석)</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>이 유전병들은 대부분 상염색체 열성으로 유전되어 부모가 보인자인 경우가 많습니다.</p>
+    <p data-at="1">빈칸 13번, 유전자 검사. 핵형은 ‘눈으로 보는 염색체’, 유전자 검사는 ‘읽어 내는 염기 서열’이라고 대비시킵니다. 첫 추리 ㉡: 염색체 이상(다운, 고양이 울음) / 유전자 이상(낫 모양 적혈구).</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide soft" id="s-check" data-title="확인 — 흔한 실수" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>옳은 것은 무엇일까?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 다운 증후군인 아이의 부모는 체세포의 염색체 수가 47개이다</div>
+      <div class="opt wrong" data-step="1">㉡ 낫 모양 적혈구 빈혈증은 핵형 분석으로 진단할 수 있다</div>
+      <div class="opt right" data-step="1">㉢ 터너 증후군은 염색체 수가 45개이고 여자이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉢입니다. ㉠ 부모는 대개 정상(46)이고 생식세포 형성 때 비분리, ㉡ 염기 하나의 변화는 핵형으로 보이지 않아 유전자 검사가 필요합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">염색체 구조 이상: 결실·중복·역위·전좌 (예: 고양이 울음 증후군 = 5번 일부 결실).</li>
+    <li data-k="2" data-step="1">비분리는 주로 생식세포 형성(감수 분열) 때 일어난다. 1분열 → 생식세포 모두 비정상, 2분열 → 절반.</li>
+    <li data-k="3" data-step="2">다운(21번 3개, 47) · 터너(XO, 45, 여) · 클라인펠터(XXY, 47, 남). 핵형 분석으로 진단.</li>
+    <li data-k="4" data-step="3">유전자 돌연변이: 염기 서열 변화. 낫 모양 적혈구 빈혈증(글루탐산 → 발린). 유전자 검사로 진단.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">첫 추리 답: ㉠ 아니요, ㉡ 염색체 이상(다운, 고양이 울음) / 유전자 이상(낫 모양 적혈구).</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 성염색체 구성이 XXY인 사람의 염색체 수와 성별은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">45, 여자</div>
+        <div class="opt right" data-step="1">47, 남자</div>
+        <div class="opt wrong" data-step="1">47, 여자</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 감수 2분열에서 비분리가 한 번 일어났을 때 정상(n) 생식세포의 비율은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">0</div>
+        <div class="opt right" data-step="2">1/2</div>
+        <div class="opt wrong" data-step="2">1/4</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: 클라인펠터 증후군. 44 + 3 = 47, Y가 있어 남자.</p>
+    <p data-at="2">2번: 비분리가 일어나지 않은 쪽 세포에서 나온 두 개가 정상이라 1/2. 1분열 비분리였다면 0입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>조사 계획 세우기 (모둠)</h3><p>유전병 하나를 골라 원인(염색체 구조·수 이상 / 유전자 이상), 유전 방식, 진단 방법, 치료·관리 방법을 조사할 계획을 세워 보세요. 믿을 만한 자료 출처를 어디서 찾을지도 정합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 유전물질의 규명과 DNA 구조</h3><p>유전자의 정체가 단백질이 아니라 DNA라는 것은 어떻게 밝혀졌을까요? 그리피스부터 왓슨·크릭까지의 실험을 따라갑니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>유전병을 가진 사람을 비하하거나 놀리는 표현을 쓰지 않도록 조사 전에 함께 약속합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

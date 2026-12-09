@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 사람의 유전병 (생물의 유전 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-02.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅰ 유전자와 유전물질 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 사람의 유전병</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 염색체 구조 이상</h2>
+  <ul>
+    <li>세포의 염색체 수·모양·크기를 늘어놓아 살펴보는 방법 = <b class="blank" data-n="1">핵형 분석</b> (정상: 상염색체 22쌍 + 성염색체 1쌍 = 46개)</li>
+    <li>구조 이상: 일부가 없어짐 <b class="blank" data-n="2">결실</b>, 일부가 한 번 더 <b class="blank" data-n="3">중복</b>, 일부가 거꾸로 <b class="blank" data-n="4">역위</b>, 상동이 아닌 염색체와 일부 교환 <b class="blank" data-n="5">전좌</b> (예: 5번 일부 결실 → 고양이 울음 증후군)</li>
+  </ul>
+
+  <h2>② 염색체 수 이상</h2>
+  <ul>
+    <li>감수 분열 때 염색체가 나뉘지 않고 한쪽으로 몰리는 현상 = <b class="blank" data-n="6">비분리</b>. 감수 1분열에서 일어나면 생식세포가 <b class="blank" data-n="7">모두</b> 비정상, 감수 2분열에서 일어나면 절반이 비정상이다.</li>
+    <li>염색체 수 이상은 주로 <b class="blank" data-n="8">생식세포</b>를 만드는 감수 분열에서 생긴다. (부모의 체세포는 대개 정상)</li>
+    <li><b class="blank" data-n="9">다운</b> 증후군: 21번 3개, 47개 · <b class="blank" data-n="10">터너</b> 증후군: XO, 45개, 여자 · 클라인펠터 증후군: XXY, 47개, 남자</li>
+  </ul>
+
+  <h2>③ 유전자 이상</h2>
+  <ul>
+    <li>DNA의 <b class="blank" data-n="11">염기</b> 서열이 바뀌는 것 = 유전자 돌연변이</li>
+    <li>낫 모양 적혈구 빈혈증: 헤모글로빈 유전자의 염기 하나가 바뀌어 아미노산이 글루탐산 → <b class="blank" data-n="12">발린</b>. 다른 예: 페닐케톤뇨증, 알비노증</li>
+    <li>진단: 염색체 수·구조 이상은 핵형 분석, 염기 서열 이상은 <b class="blank" data-n="13">유전자 검사</b></li>
+  </ul>
+
+  <h2>④ 스스로 확인</h2>
+  <div class="q"><p>1. 염색체 수가 정상인 부모 사이에서 다운 증후군인 아이가 태어날 수 있는 까닭을 설명하시오. <span class="ans">→ 부모 중 한 사람의 생식세포가 만들어지는 감수 분열에서 21번 염색체의 비분리가 일어나 21번이 2개인 생식세포(n+1)가 생기고, 이것이 정상 생식세포와 수정되어 21번이 3개(47개)가 되었기 때문이다.</span></p><div class="write"></div></div>
+
+<div class="foot"><span>칠판 강의 화면: board-02.html · 생물의 유전 Ⅰ 02 사람의 유전병</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

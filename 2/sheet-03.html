@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 발생과 세포 분화 (생물의 유전 Ⅱ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-03.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-03.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅱ 유전자의 발현 · 03 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 발생과 세포 분화</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~12)</p>
+
+  <h2>① 세포 분화 — 같은 유전체, 다른 발현</h2>
+  <table>
+    <tr><th>유전자</th><th>근육 세포</th><th>수정체 세포</th><th>이자 β세포</th></tr>
+    <tr><td>미오신 유전자</td><td>○</td><td>×</td><td>×</td></tr>
+    <tr><td>크리스탈린 유전자</td><td>×</td><td>○</td><td>×</td></tr>
+    <tr><td>인슐린 유전자</td><td>×</td><td>×</td><td>○</td></tr>
+    <tr><td>세포 호흡 효소 유전자</td><td>○</td><td>○</td><td>○</td></tr>
+  </table>
+  <ul>
+    <li>세포가 특정한 구조와 기능을 갖춘 세포로 바뀌는 과정: <b class="blank" data-n="1">세포 분화</b></li>
+    <li>한 개체의 세포는 모두 같은 <b class="blank" data-n="2">유전체</b>를 가지지만, 발현되는 유전자가 달라 서로 다른 세포가 된다</li>
+    <li>핵 이식 실험: 올챙이 창자 세포의 핵 → 핵을 없앤 난자 → 개구리. 분화한 세포의 핵에도 유전 정보가 <b class="blank" data-n="3">모두</b> 남아 있다</li>
+    <li>세포 분화는 유전자의 차이가 아니라 유전자 <b class="blank" data-n="4">발현</b>의 차이로 일어난다</li>
+  </ul>
+
+  <h2>② 분화를 이끄는 유전자 — 근육 세포</h2>
+  <p>근육 전구 세포 → MyoD 유전자 발현 → MyoD 단백질 → 미오신 · 액틴 등 근육 단백질 유전자 발현 → 근육 세포</p>
+  <ul>
+    <li>분화의 방향을 정하는 첫 스위치 역할의 유전자: <b class="blank" data-n="5">핵심 조절 유전자</b> (근육 세포는 MyoD)</li>
+    <li>MyoD 단백질은 <b class="blank" data-n="6">전사 인자</b>로서 근육 단백질 유전자들의 발현을 연쇄적으로 켠다</li>
+    <li>섬유아세포에 MyoD 유전자를 넣어 발현시키면 <b class="blank" data-n="7">근육 세포</b>처럼 분화한다</li>
+  </ul>
+
+  <h2>③ 기관 형성과 인류 복지</h2>
+  <ul>
+    <li>몸의 앞뒤 축을 따라 각 위치의 정체성을 정하는 유전자: <b class="blank" data-n="8">혹스 유전자</b> (염색체 위 순서 = 몸의 앞뒤 순서)</li>
+    <li>혹스 유전자는 어느 위치에 어떤 <b class="blank" data-n="9">기관</b>을 만들지 정하는 전사 인자를 암호화한다</li>
+    <li>초파리 혹스 유전자 돌연변이: 더듬이 자리에 <b class="blank" data-n="10">다리</b>가 생긴다</li>
+    <li>여러 종류의 세포로 분화할 수 있는 미분화 세포: <b class="blank" data-n="11">줄기세포</b></li>
+  </ul>
+  <table>
+    <tr><th>종류</th><th>얻는 방법</th><th>특징</th></tr>
+    <tr><td>배아 줄기세포</td><td>초기 배아의 안쪽 세포</td><td>거의 모든 세포로 분화 · 배아 파괴 윤리 문제</td></tr>
+    <tr><td>성체 줄기세포</td><td>골수, 제대혈 등</td><td>분화할 수 있는 세포 종류가 제한적</td></tr>
+    <tr><td><b class="blank" data-n="12">유도 만능 줄기세포</b></td><td>체세포에 전사 인자 유전자를 넣어 되돌림</td><td>환자 자신의 세포 → 면역 거부 반응 적음</td></tr>
+  </table>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 사람의 근육 세포와 이자 β세포를 비교한 것으로 옳은 것은? <span class="ans">→ ㉡</span> &nbsp; ㉠ 근육 세포에는 인슐린 유전자가 없다 &nbsp; ㉡ 유전체는 같고 발현되는 유전자가 다르다 &nbsp; ㉢ 두 세포의 유전체는 서로 다르다</p>
+    <p>2. 섬유아세포에 MyoD 유전자를 넣어 발현시키면 근육 세포처럼 변한다. 이 실험에서 알 수 있는 것은? <span class="ans">→ ㉠</span> &nbsp; ㉠ MyoD는 근육 세포 분화의 핵심 조절 유전자이다 &nbsp; ㉡ 섬유아세포에는 근육 단백질 유전자가 없다 &nbsp; ㉢ MyoD 단백질이 직접 근육을 수축시킨다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>“분화한 세포는 필요 없는 유전자를 잃어버린다”라는 말을 오늘 배운 낱말 두 개 이상을 넣어 바로잡으세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-03.html · 생물의 유전 Ⅱ 03 발생과 세포 분화</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

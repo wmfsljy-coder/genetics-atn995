@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 발생과 세포 분화 (생물의 유전 Ⅱ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 26px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 20px; text-align: center; }
+  .calc th { background: var(--soft); }
+  .calc td.l { text-align: left; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="수정란 하나에서 근육 세포, 신경 세포, 적혈구 등 여러 세포로 갈라지는 그림">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <circle cx="560" cy="230" r="70" fill="#fff3bf" stroke="#ffd43b" stroke-width="5"/><circle cx="560" cy="230" r="24" fill="#fab005"/>
+      <g stroke="#ffd43b" stroke-width="5"><path d="M650 200 L820 110" marker-end="url(#cv-ar)"/><path d="M650 230 L820 230" marker-end="url(#cv-ar)"/><path d="M650 260 L820 350" marker-end="url(#cv-ar)"/></g>
+      <rect x="850" y="80" width="200" height="56" rx="28" fill="#ff8787"/>
+      <g fill="none" stroke="#74c0fc" stroke-width="5"><circle cx="900" cy="230" r="26"/><path d="M926 230 L1060 230 M1060 230 L1090 205 M1060 230 L1090 255 M874 230 L840 210 M874 230 L845 255"/></g>
+      <ellipse cx="920" cy="360" rx="50" ry="30" fill="#e03131"/>
+      <g font-size="26" font-weight="900" fill="#ced4da"><text x="1080" y="118">근육 세포</text><text x="1110" y="240">신경 세포</text><text x="990" y="370">적혈구</text><text x="500" y="345">수정란</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생물의 유전 · Ⅱ 유전자의 발현 · 03</p>
+    <h1>발생과 세포 분화</h1>
+    <p class="sub" data-step="1">유전자는 같고, 켜진 유전자가 다르다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 진핵생물은 전사 인자의 조합으로 유전자를 켜고 끈다고 배웠습니다. 오늘은 그 조절로 수정란 하나에서 다양한 세포와 몸의 구조가 만들어지는 과정을 봅니다. Ⅱ 단원의 마지막 시간입니다.</p>
+    <p data-at="1">부제가 오늘 첫 추리의 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="근육 세포와 신경 세포의 유전자" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>근육 세포와 신경 세포의 유전자는 같을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>우리 몸의 근육 세포와 신경 세포는 모양도 하는 일도 전혀 다릅니다. 하지만 둘 다 같은 수정란 하나가 분열해서 생긴 세포입니다.</p>
+      <p class="mt">두 세포가 가진 <b>유전자</b>는 어떤 관계일까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 서로 필요 없는 유전자를 잃어 유전자가 다르다</div>
+        <div class="opt">㉡ 유전자는 같고, 쓰는 유전자가 다르다</div>
+        <div class="opt">㉢ 처음부터 완전히 다른 DNA를 가진다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>체세포 분열에서 DNA가 똑같이 복제되어 나뉜다는 것을 떠올리게 합니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">‘근육 세포에는 근육 유전자만 남는다’는 ㉠의 까닭을 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>세포 분화</b><span>세포가 특정한 구조와 기능을 갖게 됨</span></div>
+    <div class="card"><b>핵심 조절 유전자</b><span>분화의 첫 스위치 (MyoD)</span></div>
+    <div class="card"><b>혹스 유전자</b><span>몸의 어느 자리에 어떤 기관을</span></div>
+    <div class="card"><b>줄기세포</b><span>여러 세포로 분화할 수 있는 세포</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 같은 유전체, 다른 발현 -->
+<section class="slide" id="s-diff" data-title="같은 유전체, 다른 발현" data-part="① 세포 분화">
+  <p class="kicker">① 세포 분화 · 같은 유전체, 다른 발현</p>
+  <h2>세포마다 켜진 유전자가 다르다</h2>
+  <table class="calc">
+    <tr><th>유전자</th><th>근육 세포</th><th>수정체 세포</th><th>이자 β세포</th></tr>
+    <tr><td class="l">미오신 유전자 (근육 수축)</td><td>○</td><td>×</td><td>×</td></tr>
+    <tr><td class="l">크리스탈린 유전자 (투명한 수정체)</td><td>×</td><td>○</td><td>×</td></tr>
+    <tr><td class="l">인슐린 유전자 (혈당 조절)</td><td>×</td><td>×</td><td>○</td></tr>
+    <tr><td class="l">세포 호흡 효소 유전자</td><td>○</td><td>○</td><td>○</td></tr>
+  </table>
+  <p class="small center">○ 발현됨 · × 발현 안 됨 — 세 세포 모두 네 유전자를 다 가지고 있다</p>
+  <p class="big center" data-step="1">세포가 특정한 구조와 기능을 갖춘 세포로 바뀌는 과정 → <b class="blank" data-n="1" data-step="1">세포 분화</b></p>
+  <p class="big center" data-step="2">한 개체의 세포는 모두 같은 <b class="blank" data-n="2" data-step="2">유전체</b>를 가지지만, 발현되는 유전자가 달라 서로 다른 세포가 된다</p>
+  <aside class="script">
+    <p>표를 세로로 읽게 합니다. 세포마다 켜진 유전자 조합이 다릅니다. 마지막 줄처럼 모든 세포에서 늘 켜져 있는 유전자도 있습니다.</p>
+    <p data-at="1">빈칸 1번, 세포 분화. 수정란이 분열·분화해 개체가 되는 전체 과정을 발생이라고 합니다.</p>
+    <p data-at="2">빈칸 2번, 유전체. 한 세포가 가진 DNA 전체입니다. 지난 시간의 전사 인자 조합이 바로 이 차이를 만듭니다.</p>
+  </aside>
+</section>
+
+<!-- 5 핵 이식 실험 -->
+<section class="slide soft" id="s-nt" data-title="핵 이식 실험" data-part="① 세포 분화">
+  <p class="kicker">① 세포 분화 · 증거</p>
+  <h2>분화한 세포의 핵으로 개구리를 만들 수 있을까?</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 230" aria-label="올챙이의 창자 세포에서 꺼낸 핵을 핵을 없앤 난자에 넣으면 정상 올챙이와 개구리로 자란다">
+      <defs><marker id="nt-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <path d="M90 110 C 120 70, 220 70, 250 110 C 220 150, 120 150, 90 110 Z" fill="#868e96"/><path d="M250 110 C 290 90, 300 130, 330 100" fill="none" stroke="#868e96" stroke-width="8"/>
+      <rect x="140" y="95" width="60" height="30" rx="6" fill="#ffc9c9" stroke="#c92a2a" stroke-width="2"/>
+      <circle cx="470" cy="110" r="30" fill="#fff" stroke="#c92a2a" stroke-width="3"/><circle cx="470" cy="110" r="14" fill="#e03131"/>
+      <circle cx="720" cy="110" r="64" fill="#fff3bf" stroke="#e67700" stroke-width="4"/>
+      <circle cx="720" cy="110" r="16" fill="#e03131"/>
+      <g fill="#868e96"><path d="M920 110 C 950 70, 1040 70, 1070 110 C 1040 150, 950 150, 920 110 Z"/></g><path d="M1070 110 C 1100 90, 1110 130, 1140 100" fill="none" stroke="#868e96" stroke-width="8"/>
+      <g fill="#2b8a3e"><ellipse cx="1260" cy="120" rx="70" ry="42"/><circle cx="1225" cy="80" r="16"/><circle cx="1295" cy="80" r="16"/></g>
+      <g stroke="#343a40" stroke-width="4"><line x1="345" y1="110" x2="425" y2="110" marker-end="url(#nt-a)"/><line x1="510" y1="110" x2="640" y2="110" marker-end="url(#nt-a)"/><line x1="795" y1="110" x2="900" y2="110" marker-end="url(#nt-a)"/><line x1="1150" y1="110" x2="1175" y2="110" marker-end="url(#nt-a)"/></g>
+      <g font-size="22" font-weight="800" text-anchor="middle" fill="#343a40"><text x="200" y="190">올챙이의 창자 세포</text><text x="470" y="190">핵만 꺼냄</text><text x="720" y="210">핵을 없앤 난자에 넣음</text><text x="1000" y="190">정상 올챙이</text><text x="1260" y="190">개구리</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">분화를 마친 세포의 핵에도 완전한 개체를 만드는 유전 정보가 <b class="blank" data-n="3" data-step="1">모두</b> 남아 있다</p>
+  <p class="center" data-step="2">1962년 거던의 실험 · 1996년 체세포 핵으로 복제 양 돌리 탄생</p>
+  <aside class="script">
+    <p>창자 세포는 이미 분화를 마친 세포입니다. 만약 분화하면서 필요 없는 유전자를 잃었다면 개구리 전체를 만들 수 없을 것입니다.</p>
+    <p data-at="1">빈칸 3번, 모두. 성공률은 낮았지만 한 번이라도 성공했다는 것이 결정적인 증거입니다.</p>
+    <p data-at="2">거던은 이 연구로 2012년 노벨상을 받았습니다. 돌리는 다 자란 양의 젖샘 세포 핵을 썼습니다.</p>
+  </aside>
+</section>
+
+<!-- 6 확인 -->
+<section class="slide" id="s-check1" data-title="분화하면 유전자를 잃을까?" data-part="① 세포 분화">
+  <p class="kicker">① 세포 분화 · 확인</p>
+  <h2>“분화한 세포는 유전자를 잃는다.” 옳을까?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 옳다. 근육 세포에는 근육 유전자만 남는다</div>
+    <div class="opt right" data-step="1">② 옳지 않다. 유전자는 그대로 두고 발현만 다르게 한다</div>
+    <div class="opt wrong" data-step="1">③ 옳지 않다. 분화하면 새 유전자가 생긴다</div>
+  </div>
+  <p class="big center" style="margin-top:30px" data-step="2">세포 분화는 유전자의 차이가 아니라 유전자 <b class="blank" data-n="4" data-step="2">발현</b>의 차이로 일어난다</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘분화한 세포는 필요 없는 유전자를 잃어버린다’는 흔한 오개념입니다. 핵 이식 실험이 반박합니다. 첫 추리의 답은 ㉡입니다.</p>
+    <p data-at="2">빈칸 4번, 발현. 그렇다면 어떤 유전자를 켤지는 누가 정할까요?</p>
+  </aside>
+</section>
+
+<!-- 7 MyoD 연쇄 -->
+<section class="slide soft" id="s-myod" data-title="MyoD와 근육 세포 분화" data-part="② 분화를 이끄는 유전자">
+  <p class="kicker">② 분화를 이끄는 유전자 · 근육 세포</p>
+  <h2>스위치 하나가 켜지면 줄줄이 켜진다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="전구 세포에서 MyoD 유전자가 발현되어 MyoD 단백질이 만들어지고, 이 전사 인자가 근육 단백질 유전자들을 켜 근육 세포가 된다">
+      <defs><marker id="my-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <circle cx="140" cy="110" r="60" fill="#e7f5ff" stroke="#1971c2" stroke-width="4"/><circle cx="140" cy="110" r="20" fill="#74c0fc"/>
+      <rect x="290" y="85" width="190" height="50" rx="8" fill="#ffec99" stroke="#e67700" stroke-width="3"/>
+      <ellipse cx="660" cy="110" rx="80" ry="40" fill="#51cf66" stroke="#2b8a3e" stroke-width="3"/>
+      <g><rect x="860" y="40" width="220" height="40" rx="6" fill="#a5d8ff" stroke="#1971c2" stroke-width="3"/><rect x="860" y="95" width="220" height="40" rx="6" fill="#a5d8ff" stroke="#1971c2" stroke-width="3"/><rect x="860" y="150" width="220" height="40" rx="6" fill="#a5d8ff" stroke="#1971c2" stroke-width="3"/></g>
+      <rect x="1180" y="80" width="190" height="60" rx="30" fill="#ff8787"/>
+      <g stroke="#343a40" stroke-width="4"><line x1="205" y1="110" x2="280" y2="110" marker-end="url(#my-a)"/><line x1="485" y1="110" x2="570" y2="110" marker-end="url(#my-a)"/><line x1="745" y1="100" x2="850" y2="60" marker-end="url(#my-a)"/><line x1="745" y1="110" x2="850" y2="115" marker-end="url(#my-a)"/><line x1="745" y1="120" x2="850" y2="170" marker-end="url(#my-a)"/><line x1="1085" y1="115" x2="1170" y2="110" marker-end="url(#my-a)"/></g>
+      <g font-size="22" font-weight="800" text-anchor="middle"><text x="385" y="117" fill="#d9480f">MyoD 유전자</text><text x="660" y="117" fill="#fff">MyoD 단백질</text>
+        <text x="970" y="67" fill="#1864ab">미오신 유전자</text><text x="970" y="122" fill="#1864ab">액틴 유전자</text><text x="970" y="177" fill="#1864ab">근육 분화 유전자</text><text x="1275" y="117" fill="#fff">근육 세포</text>
+        <text x="140" y="210" fill="#343a40">근육 전구 세포</text><text x="660" y="200" fill="#2b8a3e">(전사 인자)</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">분화의 방향을 정하는 첫 스위치 역할의 유전자 → <b class="blank" data-n="5" data-step="1">핵심 조절 유전자</b> (근육 세포는 MyoD)</p>
+  <p class="big center" data-step="2">MyoD 단백질은 <b class="blank" data-n="6" data-step="2">전사 인자</b>로서 근육 단백질 유전자들의 발현을 연쇄적으로 켠다</p>
+  <aside class="script">
+    <p>근육이 될 전구 세포에서 MyoD 유전자가 먼저 켜집니다.</p>
+    <p data-at="1">빈칸 5번, 핵심 조절 유전자.</p>
+    <p data-at="2">빈칸 6번, 전사 인자. 지난 시간의 전사 인자가 여기서 등장합니다. MyoD 단백질은 자기 자신의 유전자도 계속 켜 두어 한번 근육 세포가 되면 계속 근육 세포로 남게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 MyoD 실험 -->
+<section class="slide" id="s-myod2" data-title="MyoD를 넣으면?" data-part="② 분화를 이끄는 유전자">
+  <p class="kicker">② 분화를 이끄는 유전자 · 실험</p>
+  <h2>다른 세포에 MyoD 유전자를 넣었더니</h2>
+  <table class="calc">
+    <tr><th>세포</th><th>처리</th><th>결과</th></tr>
+    <tr><td>섬유아세포 (피부 결합 조직)</td><td>그대로 기름</td><td>섬유아세포</td></tr>
+    <tr data-step="1"><td>섬유아세포 (피부 결합 조직)</td><td>MyoD 유전자를 넣어 발현시킴</td><td>근육 단백질을 만들고 근육 세포처럼 변함</td></tr>
+  </table>
+  <p class="big center" style="margin-top:34px" data-step="1">핵심 조절 유전자 하나만으로 다른 세포를 <b class="blank" data-n="7" data-step="1">근육 세포</b>처럼 분화시킬 수 있다</p>
+  <p class="center" data-step="2">섬유아세포에도 근육 단백질 유전자가 그대로 있었기 때문에 가능하다</p>
+  <aside class="script">
+    <p>1980년대에 실제로 이루어진 실험입니다.</p>
+    <p data-at="1">빈칸 7번, 근육 세포. MyoD가 ‘근육이 되어라’라는 첫 명령이라는 증거입니다.</p>
+    <p data-at="2">앞의 오개념과 다시 연결합니다. 유전자를 잃지 않았기 때문에 스위치만 켜면 됩니다. 신경 세포는 신경 세포의 핵심 조절 유전자가 따로 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 혹스 유전자 -->
+<section class="slide soft" id="s-hox" data-title="혹스 유전자" data-part="③ 기관 형성">
+  <p class="kicker">③ 기관 형성 · 혹스 유전자</p>
+  <h2>염색체 위 유전자 순서 = 몸의 앞뒤 순서</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 280" aria-label="초파리 염색체 위의 혹스 유전자들이 색깔별로 늘어서 있고, 같은 색의 몸 마디(머리, 가슴, 배)에 대응한다">
+      <line x1="200" y1="50" x2="1200" y2="50" stroke="#495057" stroke-width="5"/>
+      <g stroke="#343a40" stroke-width="2"><rect x="240" y="30" width="110" height="40" fill="#ffa8a8"/><rect x="370" y="30" width="110" height="40" fill="#ffd8a8"/><rect x="500" y="30" width="110" height="40" fill="#ffec99"/><rect x="630" y="30" width="110" height="40" fill="#b2f2bb"/><rect x="760" y="30" width="110" height="40" fill="#a5d8ff"/><rect x="890" y="30" width="110" height="40" fill="#d0bfff"/><rect x="1020" y="30" width="110" height="40" fill="#fcc2d7"/></g>
+      <g stroke="#343a40" stroke-width="2"><ellipse cx="300" cy="190" rx="70" ry="50" fill="#ffa8a8"/><rect x="370" y="150" width="110" height="80" rx="20" fill="#ffd8a8"/><rect x="480" y="150" width="130" height="80" rx="20" fill="#ffec99"/><rect x="610" y="150" width="130" height="80" rx="20" fill="#b2f2bb"/><rect x="740" y="155" width="130" height="70" rx="20" fill="#a5d8ff"/><rect x="870" y="160" width="130" height="60" rx="20" fill="#d0bfff"/><rect x="1000" y="165" width="130" height="50" rx="20" fill="#fcc2d7"/></g>
+      <g stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"><line x1="295" y1="72" x2="300" y2="140"/><line x1="425" y1="72" x2="425" y2="150"/><line x1="555" y1="72" x2="545" y2="150"/><line x1="685" y1="72" x2="675" y2="150"/><line x1="815" y1="72" x2="805" y2="155"/><line x1="945" y1="72" x2="935" y2="160"/><line x1="1075" y1="72" x2="1065" y2="165"/></g>
+      <g font-size="22" font-weight="800" fill="#343a40"><text x="60" y="58">혹스 유전자</text><text x="60" y="198">초파리 몸</text><text x="270" y="265">머리</text><text x="520" y="265">가슴</text><text x="900" y="265">배</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">몸의 앞뒤 축을 따라 각 위치의 정체성을 정하는 유전자 → <b class="blank" data-n="8" data-step="1">혹스 유전자</b></p>
+  <p class="big center" data-step="2">어느 위치에 어떤 <b class="blank" data-n="9" data-step="2">기관</b>을 만들지 정하는 전사 인자를 암호화한다</p>
+  <aside class="script">
+    <p>세포가 무엇이 될지 정했다면, 이번에는 몸의 어느 자리에 무엇을 만들지입니다.</p>
+    <p data-at="1">빈칸 8번, 혹스 유전자. 염색체 위에 늘어선 순서가 몸의 머리에서 꼬리 쪽 순서와 같다는 점이 놀랍습니다.</p>
+    <p data-at="2">빈칸 9번, 기관. 혹스 유전자 산물도 전사 인자라서, 그 마디에 맞는 기관 형성 유전자들을 켭니다. 쥐와 사람에게도 비슷한 혹스 유전자가 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 혹스 돌연변이 -->
+<section class="slide" id="s-hoxmut" data-title="혹스 유전자 돌연변이" data-part="③ 기관 형성">
+  <p class="kicker">③ 기관 형성 · 돌연변이</p>
+  <h2>혹스 유전자가 엉뚱한 곳에서 켜지면</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 240" aria-label="정상 초파리의 머리에는 더듬이가 있고, 혹스 유전자 돌연변이 초파리는 더듬이 자리에 다리가 나 있다">
+      <rect x="80" y="10" width="560" height="220" rx="20" fill="#ebfbee" stroke="#2b8a3e" stroke-width="3"/>
+      <rect x="760" y="10" width="560" height="220" rx="20" fill="#fff5f5" stroke="#c92a2a" stroke-width="3"/>
+      <g fill="#868e96"><circle cx="300" cy="140" r="40"/><ellipse cx="400" cy="145" rx="60" ry="42"/><ellipse cx="520" cy="150" rx="70" ry="38"/></g>
+      <g stroke="#495057" stroke-width="5" fill="none" stroke-linecap="round"><path d="M275 105 L245 60 L230 40"/><path d="M300 102 L290 55 L295 35"/></g>
+      <g fill="#868e96"><circle cx="980" cy="140" r="40"/><ellipse cx="1080" cy="145" rx="60" ry="42"/><ellipse cx="1200" cy="150" rx="70" ry="38"/></g>
+      <g stroke="#c92a2a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M955 108 L920 75 L930 40 L905 25"/><path d="M985 102 L980 60 L1005 35 L995 20"/></g>
+      <g font-size="24" font-weight="900"><text x="110" y="48" fill="#2b8a3e">정상</text><text x="790" y="48" fill="#c92a2a">돌연변이</text></g>
+      <g font-size="22" font-weight="800"><text x="335" y="60" fill="#495057">더듬이</text><text x="1030" y="60" fill="#c92a2a">더듬이 자리에 다리</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">다리를 만드는 혹스 유전자가 머리에서 발현되면 더듬이 자리에 <b class="blank" data-n="10" data-step="1">다리</b>가 생긴다</p>
+  <p class="center" data-step="2">혹스 유전자 하나가 기관 형성 유전자 전체를 이끈다 → 기관의 종류가 아니라 ‘자리’를 바꾼다</p>
+  <aside class="script">
+    <p>안테나페디아 돌연변이 초파리입니다. 실제 사진을 함께 보여 주면 좋습니다.</p>
+    <p data-at="1">빈칸 10번, 다리. 다리 자체는 정상적인 구조로 완성됩니다. 혹스 유전자는 다리를 직접 만드는 게 아니라 ‘여기에 다리를 만들어라’라는 명령을 내립니다.</p>
+    <p data-at="2">다른 혹스 돌연변이에서는 날개가 두 쌍인 초파리가 생기기도 합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 줄기세포와 인류 복지 -->
+<section class="slide soft" id="s-stem" data-title="줄기세포와 재생 의학" data-part="③ 기관 형성">
+  <p class="kicker">③ 기관 형성 · 인류 복지</p>
+  <h2>분화의 원리를 알면 세포를 되돌리고 다시 만들 수 있다</h2>
+  <p class="big center" data-step="1">여러 종류의 세포로 분화할 수 있는 미분화 세포 → <b class="blank" data-n="11" data-step="1">줄기세포</b></p>
+  <table class="calc mt" style="font-size:24px">
+    <tr><th>종류</th><th>얻는 방법</th><th>특징</th></tr>
+    <tr><td>배아 줄기세포</td><td class="l">초기 배아의 안쪽 세포</td><td class="l">거의 모든 세포로 분화 · 배아 파괴 윤리 문제</td></tr>
+    <tr><td>성체 줄기세포</td><td class="l">골수, 제대혈 등</td><td class="l">분화할 수 있는 세포 종류가 제한적</td></tr>
+    <tr data-step="2"><td style="white-space:nowrap"><b class="blank" data-n="12" data-step="2">유도 만능 줄기세포</b></td><td class="l">체세포에 전사 인자 유전자를 넣어 되돌림</td><td class="l">환자 자신의 세포 → 면역 거부 반응 적음</td></tr>
+  </table>
+  <aside class="script">
+    <p>지금까지 배운 원리, 곧 전사 인자 몇 개가 세포의 운명을 정한다는 것이 의학으로 이어집니다.</p>
+    <p data-at="1">빈칸 11번, 줄기세포. 백혈병 환자의 골수 이식이 성체 줄기세포를 이용한 오래된 치료입니다.</p>
+    <p data-at="2">빈칸 12번, 유도 만능 줄기세포(iPS 세포). 2006년 야마나카가 분화한 피부 세포를 배아 줄기세포처럼 되돌렸고, 2012년 거던과 함께 노벨상을 받았습니다. 망막 질환, 파킨슨병 치료 연구에 쓰이고 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>유전자는 같고, 켜진 유전자가 다르다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">한 개체의 세포는 모두 같은 유전체를 가지지만, 발현되는 유전자가 달라 서로 다른 세포로 분화한다.</li>
+    <li data-k="2" data-step="2">분화한 세포도 유전자를 잃지 않는다(핵 이식 실험).</li>
+    <li data-k="3" data-step="3">핵심 조절 유전자(근육 세포의 MyoD)가 만든 전사 인자가 다른 유전자들의 발현을 연쇄적으로 켜 분화가 일어난다.</li>
+    <li data-k="4" data-step="4">혹스 유전자는 몸의 앞뒤 축을 따라 어느 위치에 어떤 기관을 만들지 정한다(돌연변이 → 더듬이 자리에 다리).</li>
+    <li data-k="5" data-step="5">발생과 분화 연구는 줄기세포 치료, 재생 의학 같은 인류 복지에 기여한다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">분화.</p>
+    <p data-at="2">오개념, 첫 추리의 답.</p>
+    <p data-at="3">MyoD.</p>
+    <p data-at="4">혹스 유전자.</p>
+    <p data-at="5">줄기세포.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 사람의 근육 세포와 이자 β세포를 비교한 것으로 옳은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 근육 세포에는 인슐린 유전자가 없다</div>
+        <div class="opt right" data-step="1">㉡ 유전체는 같고 발현되는 유전자가 다르다</div>
+        <div class="opt wrong" data-step="1">㉢ 두 세포의 유전체는 서로 다르다</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 섬유아세포에 MyoD 유전자를 넣어 발현시키면 근육 세포처럼 변한다. 이 실험에서 알 수 있는 것은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ MyoD는 근육 세포 분화의 핵심 조절 유전자이다</div>
+        <div class="opt wrong" data-step="2">㉡ 섬유아세포에는 근육 단백질 유전자가 없다</div>
+        <div class="opt wrong" data-step="2">㉢ MyoD 단백질이 직접 근육을 수축시킨다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. ㉠은 오늘의 오개념입니다. 근육 세포에도 인슐린 유전자가 있지만 꺼져 있습니다.</p>
+    <p data-at="2">2번은 ㉠. 근육 단백질 유전자가 섬유아세포에 있었기에 MyoD가 켤 수 있었습니다(㉡ 틀림). MyoD는 전사 인자입니다(㉢ 틀림).</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 단원 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 단원" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 발생 연구가 바꾼 삶 조사하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>유도 만능 줄기세포 치료, 골수 이식, 혹스 유전자 연구로 밝힌 선천성 기형의 원인 등 유전자 발현 조절과 발생 연구가 사람에게 도움을 준 사례를 하나 골라 조사하고, 어떤 원리를 이용했는지와 남은 과제(안전성, 윤리)를 모둠끼리 나누어 발표해 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 단원 · Ⅲ 생명공학기술</h3><p>유전자를 자르고 붙이고 바꾸는 기술은 난치병 치료에 어떻게 쓰일까요? 그리고 어디까지 해도 될까요? 생명공학기술과 생명윤리를 다룹니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>조사 주제를 모둠마다 다르게 배정하고, 발표 뒤 다른 모둠이 ‘원리’와 ‘남은 과제’를 한 가지씩 질문하게 하면 협력적 소통 성취기준을 함께 다룰 수 있습니다. Ⅱ 단원을 마무리합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
