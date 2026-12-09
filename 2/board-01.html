@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 유전자 발현의 원리 (생물의 유전 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 36px; font-weight: 900; text-align: center; margin: 18px 0 8px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 26px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 20px; text-align: center; }
+  .calc th { background: var(--soft); }
+  .seq { font-family: Consolas, "D2Coding", monospace; letter-spacing: 4px; font-weight: 800; }
+  .calc td.seq { text-align: left; font-size: 30px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="DNA에서 전사로 mRNA가, 번역으로 단백질이 만들어지는 흐름">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <g fill="none" stroke-width="6"><path d="M330 200 C 370 150, 410 250, 450 200 C 490 150, 530 250, 570 200" stroke="#74c0fc"/><path d="M330 240 C 370 290, 410 190, 450 240 C 490 290, 530 190, 570 240" stroke="#74c0fc"/></g>
+      <path d="M720 220 C 760 190, 800 250, 840 220 C 880 190, 920 250, 960 220" fill="none" stroke="#ff8787" stroke-width="6"/>
+      <g fill="#b2f2bb"><circle cx="1100" cy="220" r="20"/><circle cx="1145" cy="200" r="20"/><circle cx="1190" cy="225" r="20"/><circle cx="1235" cy="205" r="20"/><circle cx="1280" cy="228" r="20"/></g>
+      <path d="M600 220 L690 220" stroke="#ffd43b" stroke-width="6" marker-end="url(#cv-ar)"/><path d="M985 220 L1070 220" stroke="#ffd43b" stroke-width="6" marker-end="url(#cv-ar)"/>
+      <g font-size="28" font-weight="900" text-anchor="middle"><text x="450" y="320" fill="#74c0fc">DNA</text><text x="840" y="320" fill="#ff8787">mRNA</text><text x="1190" y="320" fill="#b2f2bb">단백질</text>
+        <text x="645" y="190" fill="#ffd43b">전사</text><text x="1028" y="190" fill="#ffd43b">번역</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생물의 유전 · Ⅱ 유전자의 발현 · 01</p>
+    <h1>유전자 발현의 원리</h1>
+    <p class="sub" data-step="1">DNA의 염기 서열이 세 글자씩 읽혀 단백질이 된다</p>
+  </div>
+  <aside class="script">
+    <p>Ⅰ 단원에서 유전 물질이 DNA라는 것과 DNA의 구조를 배웠습니다. 오늘은 DNA에 담긴 정보가 어떻게 단백질이 되는지, 그 흐름을 따라갑니다.</p>
+    <p data-at="1">부제의 ‘세 글자’가 오늘 첫 추리의 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="염기 몇 개가 한 묶음?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>4가지 염기로 20가지 아미노산을 지정하려면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>DNA의 염기는 A, T, G, C 4가지뿐이고, 단백질을 이루는 아미노산은 20가지입니다.</p>
+      <p class="mt">염기 서열이 아미노산 하나를 지정하려면, 염기 <b>몇 개</b>가 한 묶음이어야 할까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 1개</div>
+        <div class="opt">㉡ 2개</div>
+        <div class="opt">㉢ 3개</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>글자 4개로 단어 20개 이상을 만드는 암호를 짠다고 생각하게 합니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">경우의 수로 따져 본 학생이 있으면 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>중심 원리</b><span>DNA → RNA → 단백질</span></div>
+    <div class="card"><b>전사</b><span>DNA를 주형으로 mRNA 합성</span></div>
+    <div class="card"><b>번역</b><span>mRNA 정보로 단백질 합성</span></div>
+    <div class="card"><b>코돈</b><span>아미노산을 지정하는 염기 3개</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 1유전자 1효소설 -->
+<section class="slide" id="s-bt" data-title="비들과 테이텀의 실험" data-part="① 유전자와 중심 원리">
+  <p class="kicker">① 유전자와 중심 원리 · 비들과 테이텀</p>
+  <h2>붉은빵곰팡이로 알아낸 유전자의 일</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 150" aria-label="전구 물질이 효소 A, B, C에 의해 오르니틴, 시트룰린, 아르지닌으로 차례로 바뀌는 대사 경로">
+      <defs><marker id="bt-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <g font-size="26" font-weight="800" fill="#343a40" text-anchor="middle"><text x="170" y="62">전구 물질</text><text x="530" y="62">오르니틴</text><text x="890" y="62">시트룰린</text><text x="1250" y="62">아르지닌</text></g>
+      <g stroke="#343a40" stroke-width="4"><line x1="260" y1="52" x2="430" y2="52" marker-end="url(#bt-a)"/><line x1="620" y1="52" x2="790" y2="52" marker-end="url(#bt-a)"/><line x1="980" y1="52" x2="1150" y2="52" marker-end="url(#bt-a)"/></g>
+      <g font-size="22" font-weight="800" text-anchor="middle"><text x="345" y="100" fill="#1864ab">효소 A ← 유전자 a</text><text x="705" y="100" fill="#1864ab">효소 B ← 유전자 b</text><text x="1065" y="100" fill="#1864ab">효소 C ← 유전자 c</text></g>
+    </svg>
+  </div>
+  <table class="calc">
+    <tr><th>최소 배지에 넣은 물질</th><th>오르니틴</th><th>시트룰린</th><th>아르지닌</th><th>이상이 생긴 유전자</th></tr>
+    <tr><td>돌연변이주 Ⅰ</td><td>○</td><td>○</td><td>○</td><td>a</td></tr>
+    <tr><td>돌연변이주 Ⅱ</td><td>×</td><td>○</td><td>○</td><td>b</td></tr>
+    <tr><td>돌연변이주 Ⅲ</td><td>×</td><td>×</td><td>○</td><td>c</td></tr>
+  </table>
+  <p class="big center" style="margin-top:24px" data-step="1">유전자 하나가 효소 하나를 만든다 → <b class="blank" data-n="1" data-step="1">1유전자 1효소설</b></p>
+  <p class="center" data-step="2">효소가 아닌 단백질, 여러 폴리펩타이드로 된 단백질도 있어 → 1유전자 1<b class="blank" data-n="2" data-step="2">폴리펩타이드</b>설로 다듬어졌다</p>
+  <aside class="script">
+    <p>붉은빵곰팡이는 최소 배지에서 아르지닌을 스스로 만들어 자랍니다. X선으로 돌연변이를 일으켜 아르지닌을 못 만드는 균주를 얻었습니다. ○는 자란다는 뜻입니다.</p>
+    <p data-at="1">빈칸 1번. 돌연변이주 Ⅱ는 시트룰린부터 주면 자라므로 오르니틴 → 시트룰린을 맡은 효소 B가 없습니다. 유전자 하나의 이상이 효소 하나의 결함으로 이어졌습니다.</p>
+    <p data-at="2">빈칸 2번, 폴리펩타이드. 헤모글로빈처럼 두 종류의 폴리펩타이드가 각각 다른 유전자에서 만들어지는 예가 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 중심 원리 -->
+<section class="slide soft" id="s-cd" data-title="중심 원리" data-part="① 유전자와 중심 원리">
+  <p class="kicker">① 유전자와 중심 원리 · 중심 원리</p>
+  <h2>유전 정보는 DNA → RNA → 단백질로 흐른다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 260" aria-label="진핵세포의 핵 안에서 DNA가 mRNA로 전사되고, mRNA가 핵공을 나와 세포질의 리보솜에서 단백질로 번역된다">
+      <defs><marker id="cd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <rect x="40" y="20" width="1320" height="225" rx="40" fill="#fff9db" stroke="#e67700" stroke-width="3"/>
+      <rect x="80" y="45" width="560" height="175" rx="80" fill="#e7f5ff" stroke="#1971c2" stroke-width="3" stroke-dasharray="12 6"/>
+      <g fill="none" stroke="#1971c2" stroke-width="5"><path d="M130 115 C 160 90, 190 140, 220 115 C 250 90, 280 140, 310 115"/><path d="M130 145 C 160 170, 190 120, 220 145 C 250 170, 280 120, 310 145"/></g>
+      <path d="M440 130 C 470 110, 500 150, 530 130 C 560 110, 590 150, 620 130" fill="none" stroke="#e03131" stroke-width="5"/>
+      <path d="M330 130 L420 130" stroke="#343a40" stroke-width="4" marker-end="url(#cd-a)"/>
+      <path d="M640 130 C 700 130, 720 130, 860 130" fill="none" stroke="#e03131" stroke-width="5"/>
+      <ellipse cx="930" cy="110" rx="60" ry="34" fill="#adb5bd"/><ellipse cx="930" cy="150" rx="70" ry="30" fill="#868e96"/>
+      <path d="M1010 130 L1090 130" stroke="#343a40" stroke-width="4" marker-end="url(#cd-a)"/>
+      <g fill="#2b8a3e"><circle cx="1130" cy="130" r="16"/><circle cx="1165" cy="115" r="16"/><circle cx="1200" cy="132" r="16"/><circle cx="1235" cy="116" r="16"/><circle cx="1270" cy="134" r="16"/></g>
+      <g font-size="24" font-weight="800" text-anchor="middle"><text x="220" y="200" fill="#1864ab">DNA</text><text x="530" y="180" fill="#c92a2a">mRNA</text><text x="930" y="210" fill="#343a40">리보솜</text><text x="1200" y="180" fill="#2b8a3e">단백질</text>
+        <text x="360" y="78" fill="#1864ab">핵</text><text x="1000" y="60" fill="#d9480f">세포질</text></g>
+    </svg>
+  </div>
+  <div class="cols">
+    <div class="card" data-step="1"><p class="big" style="margin:0">DNA의 정보로 mRNA를 만드는 과정 (핵) → <b class="blank" data-n="3" data-step="1">전사</b></p></div>
+    <div class="card" data-step="2"><p class="big" style="margin:0">mRNA의 정보로 단백질을 만드는 과정 (리보솜) → <b class="blank" data-n="4" data-step="2">번역</b></p></div>
+  </div>
+  <aside class="script">
+    <p>크릭이 이 흐름을 중심 원리라고 불렀습니다. 진핵세포를 기준으로 장소를 함께 봅니다.</p>
+    <p data-at="1">빈칸 3번, 전사. 같은 ‘언어’(염기)로 베껴 쓰는 것이라 전사라고 합니다.</p>
+    <p data-at="2">빈칸 4번, 번역. 염기의 언어를 아미노산의 언어로 바꾸는 것이라 번역입니다. 원핵세포는 핵이 없어 전사와 번역이 세포질에서 거의 동시에 일어납니다.</p>
+  </aside>
+</section>
+
+<!-- 6 전사 -->
+<section class="slide" id="s-tx" data-title="전사" data-part="② 전사와 RNA 가공">
+  <p class="kicker">② 전사와 RNA 가공 · 전사</p>
+  <h2>DNA 한 가닥을 주형으로 mRNA를 만든다</h2>
+  <p class="big center" data-step="1"><b class="blank" data-n="5" data-step="1">RNA 중합 효소</b>가 프로모터에 결합해 DNA 이중 나선을 풀고 mRNA를 합성한다</p>
+  <table class="calc mt">
+    <tr><th>비주형 가닥</th><td class="seq">5′- A T G C C T A A G -3′</td></tr>
+    <tr><th>주형 가닥</th><td class="seq">3′- T A C G G A T T C -5′</td></tr>
+    <tr data-step="2"><th>mRNA</th><td class="seq" style="color:#c92a2a">5′- A U G C C U A A G -3′</td></tr>
+  </table>
+  <p class="center mt" data-step="2">상보적 결합: A → U, T → A, G → C, C → G (RNA에는 T 대신 U)</p>
+  <p class="big center" data-step="3">DNA 두 가닥 중 <b class="blank" data-n="6" data-step="3">한</b> 가닥만 주형으로 쓰인다</p>
+  <aside class="script">
+    <p>프로모터는 전사가 시작되는 DNA 부위입니다. mRNA는 5′ → 3′ 방향으로 자랍니다.</p>
+    <p data-at="1">빈칸 5번, RNA 중합 효소. DNA 복제의 DNA 중합 효소와 구별합니다.</p>
+    <p data-at="2">주형 가닥과 상보적으로 짝을 짓되 T 자리에 U가 옵니다. 결과적으로 mRNA는 비주형 가닥과 T, U만 빼고 같습니다.</p>
+    <p data-at="3">빈칸 6번, 한. 어느 가닥이 주형인지는 유전자마다 다릅니다.</p>
+  </aside>
+</section>
+
+<!-- 7 확인 -->
+<section class="slide soft" id="s-check1" data-title="두 가닥 모두 주형?" data-part="② 전사와 RNA 가공">
+  <p class="kicker">② 전사와 RNA 가공 · 확인</p>
+  <h2>“DNA의 두 가닥은 모두 같은 mRNA를 만든다.” 옳을까?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 옳다. 두 가닥에는 같은 정보가 있으므로</div>
+    <div class="opt right" data-step="1">② 옳지 않다. 한 가닥만 주형이고, 두 가닥은 상보적이라 서열이 다르다</div>
+    <div class="opt wrong" data-step="1">③ 옳지 않다. 두 가닥이 번갈아 가며 주형이 된다</div>
+  </div>
+  <p class="why mt" data-step="2">비주형 가닥을 주형으로 쓰면 5′-CUU AGG CAU-3′처럼 전혀 다른 mRNA가 나옵니다. 그래서 정해진 한 가닥만 전사됩니다.</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘DNA의 두 가닥이 모두 같은 mRNA를 만든다’는 흔한 오개념입니다. 두 가닥은 같은 정보를 ‘상보적으로’ 담고 있을 뿐 서열은 다릅니다.</p>
+    <p data-at="2">앞 장면의 비주형 가닥 3′-GAA TCC GTA-5′(거꾸로 읽은 것)를 주형으로 삼으면 이런 서열이 됩니다. 칠판에 직접 써 보게 해도 좋습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 RNA 가공 -->
+<section class="slide" id="s-proc" data-title="RNA 가공" data-part="② 전사와 RNA 가공">
+  <p class="kicker">② 전사와 RNA 가공 · 진핵생물의 RNA 가공</p>
+  <h2>진핵생물은 mRNA를 다듬은 뒤 핵 밖으로 내보낸다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="처음 만들어진 RNA에서 인트론이 잘려 나가고 엑손끼리 이어져 성숙한 mRNA가 된다">
+      <defs><marker id="pr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <g font-size="22" font-weight="800" text-anchor="middle">
+        <rect x="200" y="30" width="180" height="50" fill="#4dabf7"/><text x="290" y="63" fill="#fff">엑손 1</text>
+        <rect x="380" y="30" width="160" height="50" fill="#ced4da"/><text x="460" y="63" fill="#495057">인트론</text>
+        <rect x="540" y="30" width="180" height="50" fill="#4dabf7"/><text x="630" y="63" fill="#fff">엑손 2</text>
+        <rect x="720" y="30" width="160" height="50" fill="#ced4da"/><text x="800" y="63" fill="#495057">인트론</text>
+        <rect x="880" y="30" width="180" height="50" fill="#4dabf7"/><text x="970" y="63" fill="#fff">엑손 3</text>
+        <rect x="380" y="170" width="180" height="50" fill="#4dabf7"/><text x="470" y="203" fill="#fff">엑손 1</text>
+        <rect x="560" y="170" width="180" height="50" fill="#4dabf7"/><text x="650" y="203" fill="#fff">엑손 2</text>
+        <rect x="740" y="170" width="180" height="50" fill="#4dabf7"/><text x="830" y="203" fill="#fff">엑손 3</text>
+      </g>
+      <path d="M650 95 L650 155" stroke="#343a40" stroke-width="4" marker-end="url(#pr-a)"/>
+      <g font-size="22" font-weight="800" fill="#343a40"><text x="40" y="63">처음 RNA</text><text x="190" y="203">성숙한 mRNA</text><text x="670" y="135">인트론 제거 · 엑손 연결</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">단백질 정보가 없는 부위 → <b class="blank" data-n="7" data-step="1">인트론</b> : 잘려 나가고, 엑손끼리 이어진다 (RNA 가공)</p>
+  <p class="center" data-step="2">원핵생물은 인트론이 거의 없어 RNA 가공 없이 바로 번역된다</p>
+  <aside class="script">
+    <p>사람 유전자는 대부분 인트론이 엑손보다 훨씬 깁니다.</p>
+    <p data-at="1">빈칸 7번, 인트론. 이 밖에 5′ 끝에 모자 구조, 3′ 끝에 꼬리가 붙어 mRNA가 분해되지 않고 핵 밖으로 나가게 합니다.</p>
+    <p data-at="2">엑손을 다르게 이어 붙여 한 유전자에서 여러 단백질을 만들기도 합니다. 다음 시간 발현 조절과 이어집니다.</p>
+  </aside>
+</section>
+
+<!-- 9 코돈 -->
+<section class="slide soft" id="s-codon" data-title="코돈과 유전 부호" data-part="③ 유전 부호와 번역">
+  <p class="kicker">③ 유전 부호와 번역 · 코돈</p>
+  <h2>염기 3개가 아미노산 하나를 지정한다</h2>
+  <table class="calc">
+    <tr><th>한 묶음의 염기 수</th><th>1개</th><th>2개</th><th>3개</th></tr>
+    <tr><td>만들 수 있는 조합</td><td>4¹ = 4</td><td>4² = 16</td><td>4³ = 64</td></tr>
+    <tr><td>아미노산 20가지를 지정?</td><td>부족</td><td>부족</td><td>충분</td></tr>
+  </table>
+  <p class="big center mt" data-step="1">mRNA에서 아미노산 하나를 지정하는 연속된 염기 3개 → <b class="blank" data-n="8" data-step="1">코돈</b></p>
+  <p class="big center" data-step="2">코돈은 모두 <b class="blank" data-n="9" data-step="2">64</b>가지 = 아미노산 지정 61가지 + 종결 코돈 3가지(UAA · UAG · UGA)</p>
+  <p class="center" data-step="2">개시 코돈 AUG(메싸이오닌)에서 번역이 시작된다 · 한 아미노산을 여러 코돈이 지정하기도 한다</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 경우의 수로 따지면 3개여야 합니다. 첫 추리의 답은 ㉢입니다.</p>
+    <p data-at="1">빈칸 8번, 코돈. 코돈과 아미노산의 대응 관계를 모은 것이 유전 부호입니다.</p>
+    <p data-at="2">빈칸 9번, 64. ‘코돈 64가지가 모두 아미노산을 지정한다’는 오개념을 바로잡습니다. 종결 코돈 3가지는 아미노산이 없습니다. 유전 부호는 세균부터 사람까지 거의 같습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 번역 -->
+<section class="slide" id="s-tl" data-title="번역" data-part="③ 유전 부호와 번역">
+  <p class="kicker">③ 유전 부호와 번역 · 번역</p>
+  <h2>리보솜에서 tRNA가 아미노산을 날라 온다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 280" aria-label="리보솜 위 mRNA의 코돈에 tRNA의 안티코돈이 결합하고, tRNA가 가져온 아미노산이 펩타이드 결합으로 이어진다">
+      <path d="M250 200 C 300 120, 560 90, 700 100 C 860 90, 1100 120, 1150 200 Z" fill="#dee2e6"/>
+      <rect x="230" y="200" width="940" height="56" rx="12" fill="#ced4da"/>
+      <line x1="120" y1="200" x2="1300" y2="200" stroke="#e03131" stroke-width="6"/>
+      <g font-size="26" font-weight="900" fill="#c92a2a" text-anchor="middle" class="seq"><text x="520" y="235">A U G</text><text x="700" y="235">U U U</text><text x="880" y="235">G G C</text></g>
+      <g fill="#fff4e6" stroke="#e67700" stroke-width="4"><path d="M640 196 L640 140 L620 110 L780 110 L760 140 L760 196 Z"/><path d="M820 196 L820 140 L800 110 L960 110 L940 140 L940 196 Z"/></g>
+      <g font-size="22" font-weight="900" fill="#d9480f" text-anchor="middle" class="seq"><text x="700" y="185">A A A</text><text x="880" y="185">C C G</text></g>
+      <g font-size="20" font-weight="800" fill="#fff" text-anchor="middle"><circle cx="520" cy="70" r="30" fill="#2b8a3e"/><text x="520" y="77">Met</text><circle cx="700" cy="70" r="30" fill="#2b8a3e"/><text x="700" y="77">Phe</text><circle cx="880" cy="70" r="30" fill="#2b8a3e"/><text x="880" y="77">Gly</text></g>
+      <line x1="550" y1="70" x2="670" y2="70" stroke="#2b8a3e" stroke-width="6"/>
+      <line x1="880" y1="100" x2="880" y2="110" stroke="#2b8a3e" stroke-width="5"/><line x1="700" y1="100" x2="700" y2="110" stroke="#2b8a3e" stroke-width="5"/>
+      <g font-size="22" font-weight="800" fill="#343a40"><text x="1180" y="190">mRNA</text><text x="1000" y="160" fill="#d9480f">tRNA</text><text x="300" y="150">리보솜</text><text x="560" y="40" fill="#2b8a3e">펩타이드 결합</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">tRNA에서 코돈과 상보적으로 결합하는 염기 3개 → <b class="blank" data-n="10" data-step="1">안티코돈</b></p>
+  <p class="big center" data-step="2">이웃한 아미노산은 <b class="blank" data-n="11" data-step="2">펩타이드 결합</b>으로 이어져 폴리펩타이드가 된다</p>
+  <aside class="script">
+    <p>리보솜이 mRNA를 따라 코돈 하나씩 움직입니다. 각 tRNA는 자기 안티코돈에 맞는 아미노산 하나를 달고 옵니다.</p>
+    <p data-at="1">빈칸 10번, 안티코돈. 코돈 UUU에는 안티코돈 AAA인 tRNA가 결합하고 페닐알라닌을 가져옵니다.</p>
+    <p data-at="2">빈칸 11번, 펩타이드 결합. 종결 코돈에 이르면 결합할 tRNA가 없어 폴리펩타이드가 떨어져 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 11 유전 부호표 읽기 -->
+<section class="slide soft" id="s-read" data-title="유전 부호표 읽기" data-part="③ 유전 부호와 번역">
+  <p class="kicker">③ 유전 부호와 번역 · 해독하기</p>
+  <h2>유전 부호표로 mRNA를 해독하자</h2>
+  <p class="fx seq" style="color:#c92a2a">5′- AUG AAA UUU GGC UAA CCG -3′</p>
+  <div class="cols">
+    <div>
+      <table class="calc" style="margin:0">
+        <tr><th>코돈</th><th>아미노산</th></tr>
+        <tr><td class="seq">AUG</td><td>메싸이오닌 (개시)</td></tr>
+        <tr><td class="seq">AAA</td><td>라이신</td></tr>
+        <tr><td class="seq">UUU</td><td>페닐알라닌</td></tr>
+        <tr><td class="seq">GGC</td><td>글라이신</td></tr>
+        <tr><td class="seq">CCG</td><td>프롤린</td></tr>
+        <tr><td class="seq">UAA</td><td>종결</td></tr>
+      </table>
+      <p class="small">유전 부호표의 일부</p>
+    </div>
+    <div>
+      <p class="big" data-step="1">AUG에서 시작해 세 글자씩: 메싸이오닌 – 라이신 – 페닐알라닌 – 글라이신</p>
+      <p class="big mt" data-step="2">UAA(종결)에서 멈추므로 아미노산 <b class="blank" data-n="12" data-step="2">4</b>개짜리 폴리펩타이드</p>
+      <p class="mt" data-step="3">뒤의 CCG(프롤린)는 번역되지 않는다</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>실제 유전 부호표(64칸)를 함께 나누어 주고, 첫째·둘째·셋째 염기로 칸을 찾는 법을 보여 줍니다.</p>
+    <p data-at="1">반드시 개시 코돈에서 시작해 겹치지 않게 세 글자씩 끊습니다.</p>
+    <p data-at="2">빈칸 12번, 4개. 종결 코돈은 아미노산을 지정하지 않으므로 세지 않습니다.</p>
+    <p data-at="3">종결 코돈 뒤의 염기는 단백질에 들어가지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>DNA의 염기 서열이 세 글자씩 읽혀 단백질이 된다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">비들과 테이텀의 실험으로 1유전자 1효소설이 나왔고, 1유전자 1폴리펩타이드설로 다듬어졌다.</li>
+    <li data-k="2" data-step="2">중심 원리: 유전 정보는 DNA → RNA(전사) → 단백질(번역)로 흐른다.</li>
+    <li data-k="3" data-step="3">전사는 RNA 중합 효소가 DNA 한 가닥을 주형으로 mRNA를 만드는 과정이며, 진핵생물은 인트론을 없애는 RNA 가공을 거친다.</li>
+    <li data-k="4" data-step="4">번역은 리보솜에서 코돈과 안티코돈이 결합하며 아미노산이 펩타이드 결합으로 이어지는 과정이다.</li>
+    <li data-k="5" data-step="5">코돈은 64가지이며, AUG에서 시작해 종결 코돈 3가지(UAA·UAG·UGA)에서 멈춘다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">유전자의 일.</p>
+    <p data-at="2">중심 원리.</p>
+    <p data-at="3">전사와 첫 번째 오개념.</p>
+    <p data-at="4">번역.</p>
+    <p data-at="5">유전 부호와 두 번째 오개념, 첫 추리의 답.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 주형 가닥 3′-TAC GTA-5′에서 전사된 mRNA는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 5′-ATG CAT-3′</div>
+        <div class="opt wrong" data-step="1">㉡ 5′-UAC GUA-3′</div>
+        <div class="opt right" data-step="1">㉢ 5′-AUG CAU-3′</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. mRNA 5′-AUG GGC AAA UGA UUU-3′가 번역되면 아미노산은 몇 개?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 3개</div>
+        <div class="opt wrong" data-step="2">㉡ 4개</div>
+        <div class="opt wrong" data-step="2">㉢ 5개</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. ㉠은 T를 U로 바꾸지 않은 답(DNA), ㉡은 주형 가닥을 그대로 옮긴 답입니다.</p>
+    <p data-at="2">2번은 ㉠. AUG–GGC–AAA 다음 UGA가 종결 코돈입니다. ㉢은 종결 코돈을 아미노산으로 센 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 종이 모형으로 단백질 만들기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>DNA 주형 가닥 카드(염기 15개)를 받아 mRNA를 써 보고, tRNA 카드(안티코돈과 아미노산)를 맞춰 붙여 폴리펩타이드를 완성해 봅시다. 주형 가닥에서 염기 하나를 바꾸면 결과가 어떻게 달라지는지도 확인합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 원핵생물과 진핵생물의 유전자 발현 조절</h3><p>간세포와 근육 세포는 DNA가 같은데 왜 서로 다른 단백질을 만들까요? 유전자를 켜고 끄는 방법을 알아봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>염기 하나가 바뀌면 아미노산 하나만 바뀌기도 하고(낫 모양 적혈구 빈혈증), 종결 코돈이 생겨 단백질이 짧아지기도 하며, 같은 아미노산을 지정해 아무 변화가 없기도 하다는 것까지 이끌어 냅니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

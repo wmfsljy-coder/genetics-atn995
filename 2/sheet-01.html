@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 유전자 발현의 원리 (생물의 유전 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅱ 유전자의 발현 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 유전자 발현의 원리</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~12)</p>
+
+  <h2>① 유전자와 중심 원리</h2>
+  <p>붉은빵곰팡이의 아르지닌 합성 경로: 전구 물질 →(효소 A) 오르니틴 →(효소 B) 시트룰린 →(효소 C) 아르지닌</p>
+  <table>
+    <tr><th>최소 배지에 넣은 물질</th><th>오르니틴</th><th>시트룰린</th><th>아르지닌</th><th>이상이 생긴 유전자</th></tr>
+    <tr><td>돌연변이주 Ⅰ</td><td>○</td><td>○</td><td>○</td><td>a</td></tr>
+    <tr><td>돌연변이주 Ⅱ</td><td>×</td><td>○</td><td>○</td><td>b</td></tr>
+    <tr><td>돌연변이주 Ⅲ</td><td>×</td><td>×</td><td>○</td><td>c</td></tr>
+  </table>
+  <ul>
+    <li>유전자 하나가 효소 하나를 만든다: <b class="blank" data-n="1">1유전자 1효소설</b> (비들과 테이텀)</li>
+    <li>효소가 아닌 단백질, 여러 폴리펩타이드로 된 단백질도 있어 → 1유전자 1<b class="blank" data-n="2">폴리펩타이드</b>설</li>
+  </ul>
+  <p><span class="formula">중심 원리: DNA → RNA → 단백질</span></p>
+  <ul>
+    <li>DNA의 정보로 mRNA를 만드는 과정(핵): <b class="blank" data-n="3">전사</b> &nbsp; / &nbsp; mRNA의 정보로 단백질을 만드는 과정(리보솜): <b class="blank" data-n="4">번역</b></li>
+  </ul>
+
+  <h2>② 전사와 RNA 가공</h2>
+  <ul>
+    <li><b class="blank" data-n="5">RNA 중합 효소</b>가 프로모터에 결합해 DNA를 풀고 mRNA를 5′ → 3′ 방향으로 합성한다</li>
+  </ul>
+  <table>
+    <tr><th>비주형 가닥</th><td>5′- A T G C C T A A G -3′</td></tr>
+    <tr><th>주형 가닥</th><td>3′- T A C G G A T T C -5′</td></tr>
+    <tr><th>mRNA</th><td>5′- A U G C C U A A G -3′ &nbsp; (A → U, T → A, G → C, C → G)</td></tr>
+  </table>
+  <ul>
+    <li>DNA 두 가닥 중 <b class="blank" data-n="6">한</b> 가닥만 주형으로 쓰인다 (두 가닥은 상보적이라 서열이 다르다)</li>
+    <li>진핵생물: 단백질 정보가 없는 <b class="blank" data-n="7">인트론</b>을 잘라 내고 엑손을 이어 붙인다 (RNA 가공)</li>
+  </ul>
+
+  <h2>③ 유전 부호와 번역</h2>
+  <ul>
+    <li>4¹ = 4, 4² = 16으로는 아미노산 20가지를 지정할 수 없다 → 염기 3개가 한 묶음</li>
+    <li>mRNA에서 아미노산 하나를 지정하는 연속된 염기 3개: <b class="blank" data-n="8">코돈</b></li>
+    <li>코돈은 모두 <b class="blank" data-n="9">64</b>가지 = 아미노산 지정 61가지 + 종결 코돈 3가지(UAA · UAG · UGA), 개시 코돈 AUG(메싸이오닌)</li>
+    <li>tRNA에서 코돈과 상보적으로 결합하는 염기 3개: <b class="blank" data-n="10">안티코돈</b></li>
+    <li>리보솜에서 아미노산이 <b class="blank" data-n="11">펩타이드 결합</b>으로 이어져 폴리펩타이드가 된다</li>
+    <li>mRNA 5′-AUG AAA UUU GGC UAA CCG-3′ → 메싸이오닌–라이신–페닐알라닌–글라이신, 아미노산 <b class="blank" data-n="12">4</b>개</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 주형 가닥 3′-TAC GTA-5′에서 전사된 mRNA는? <span class="ans">→ ㉢</span> &nbsp; ㉠ 5′-ATG CAT-3′ &nbsp; ㉡ 5′-UAC GUA-3′ &nbsp; ㉢ 5′-AUG CAU-3′</p>
+    <p>2. mRNA 5′-AUG GGC AAA UGA UUU-3′가 번역되면 아미노산은 몇 개? <span class="ans">→ ㉠</span> &nbsp; ㉠ 3개 &nbsp; ㉡ 4개 &nbsp; ㉢ 5개</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>“코돈 64가지는 모두 아미노산을 지정한다”라는 말을 오늘 배운 낱말 두 개 이상을 넣어 바로잡으세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-01.html · 생물의 유전 Ⅱ 01 유전자 발현의 원리</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

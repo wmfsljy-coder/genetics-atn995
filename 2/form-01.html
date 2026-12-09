@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 유전자 발현의 원리 (생물의 유전 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 생물의 유전 Ⅱ 01 유전자 발현의 원리. 값은 단원 화면과 칠판 강의 화면(board-01.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "생물의 유전", unit: "Ⅱ 유전자의 발현", part: "01 유전자 발현의 원리",
+  std: ["12유전02-01", "12유전02-02"], board: "board-01.html", sheet: "sheet-01.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 5,
+      q: "중심 원리에 따른 유전 정보의 흐름으로 옳은 것은?",
+      opts: ["단백질 → RNA → DNA", "DNA → RNA → 단백질", "RNA → DNA → 단백질", "DNA → 단백질 → RNA"],
+      a: 1, why: "유전 정보는 DNA에서 RNA로 전사되고, RNA에서 단백질로 번역됩니다." },
+    { lv: "기본", type: "mc", ref: 9,
+      q: "다음 중 종결 코돈은?",
+      opts: ["AUG", "UUU", "UAG", "GGC"],
+      a: 2, why: "종결 코돈은 UAA, UAG, UGA 3가지입니다. AUG는 개시 코돈(메싸이오닌)입니다." },
+    { lv: "기본", type: "short", ref: 9, unit: "가지",
+      q: "mRNA의 염기 4가지로 만들 수 있는 코돈은 모두 몇 가지일까요?",
+      a: ["64"], why: "염기 3개가 한 묶음이므로 4³ = 64가지입니다. 이 중 3가지는 종결 코돈입니다." },
+    { lv: "발전", type: "short", ref: 11, unit: "개",
+      q: "mRNA 5′-AUG UUU AAA GGC UGA CCG-3′가 번역되어 만들어지는 폴리펩타이드의 아미노산은 몇 개일까요?",
+      a: ["4"], why: "AUG–UUU–AAA–GGC 4개의 코돈이 아미노산을 지정하고, UGA(종결 코돈)에서 번역이 끝납니다." },
+    { lv: "발전", type: "mc", ref: 6,
+      q: "DNA 주형 가닥의 염기 서열이 3′-TACGGATTC-5′일 때, 전사된 mRNA의 염기 서열은?",
+      opts: ["5′-ATGCCTAAG-3′", "5′-AUGCCUAAG-3′", "5′-UACGGAUUC-3′", "3′-AUGCCUAAG-5′"],
+      a: 1, why: "주형 가닥과 상보적으로 A → U, T → A, G → C, C → G로 짝을 지으며, mRNA는 주형과 반대 방향인 5′ → 3′입니다." },
+    { lv: "발전", type: "mc", ref: 10,
+      q: "번역에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. 번역은 리보솜에서 일어난다.<br>ㄴ. tRNA의 안티코돈은 mRNA의 코돈과 상보적으로 결합한다.<br>ㄷ. 진핵세포에서 번역은 핵 속에서 일어난다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 2, why: "번역은 세포질의 리보솜에서 코돈과 안티코돈이 결합하며 일어납니다. 진핵세포에서 핵 속에서 일어나는 것은 전사입니다(ㄷ은 틀림)." },
+    { lv: "심화", type: "essay", ref: 4,
+      q: "붉은빵곰팡이의 아르지닌 합성 경로는 전구 물질 → 오르니틴 → 시트룰린 → 아르지닌입니다. 어떤 돌연변이주는 최소 배지에 시트룰린이나 아르지닌을 넣으면 자라지만 오르니틴을 넣으면 자라지 않습니다. 이 돌연변이주에서 이상이 생긴 효소를 추론하고, 이 결과가 1유전자 1효소설을 어떻게 뒷받침하는지 쓰세요.",
+      model: "오르니틴을 시트룰린으로 바꾸는 효소에 이상이 있다. 시트룰린부터는 다음 단계 효소가 정상이라 자랄 수 있기 때문이다. 유전자 하나의 돌연변이가 특정한 효소 하나의 결함으로 나타나므로, 유전자 하나가 효소 하나를 만든다는 1유전자 1효소설을 뒷받침한다.",
+      rubric: ["오르니틴 → 시트룰린 단계의 효소에 이상이 있다고 추론했다", "시트룰린 이후 단계는 정상이라 자란다고 근거를 들었다", "유전자 하나의 이상이 효소 하나의 결함으로 나타난다고 연결했다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>
