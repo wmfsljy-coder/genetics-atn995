@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 유전체 구조와 DNA 복제 (생물의 유전 Ⅰ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-04.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅰ 유전자와 유전물질 · 04 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 유전체 구조와 DNA 복제</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 유전체 구조</h2>
+  <ul>
+    <li>한 생물이 가진 유전 정보 전체 = <b class="blank" data-n="1">유전체</b></li>
+    <li>원핵세포: 세포질에 원형 DNA 1개와 작은 원형 DNA인 <b class="blank" data-n="2">플라스미드</b>. 유전자에 인트론이 없고, 여러 유전자가 묶여 함께 전사되기도 한다(오페론).</li>
+    <li>진핵세포: 핵 속에 선형 DNA 여러 개가 <b class="blank" data-n="3">히스톤</b> 단백질에 감겨 있다(뉴클레오솜). 유전체의 대부분은 단백질을 암호화하지 않는 부위이다.</li>
+    <li>진핵 유전자에서 아미노산을 암호화하지 않는 부위 = <b class="blank" data-n="4">인트론</b>, 암호화하는 부위 = <b class="blank" data-n="5">엑손</b> (전사 후 인트론이 제거되고 엑손끼리 이어진다)</li>
+  </ul>
+
+  <h2>② 반보존적 복제</h2>
+  <ul>
+    <li>메셀슨과 스탈: ¹⁵N 배지의 대장균을 ¹⁴N 배지로 옮겨 세대마다 DNA를 원심 분리 → 1세대: <b class="blank" data-n="6">중간</b> 띠만, 2세대: 중간 띠 : 가벼운 띠 = <b class="blank" data-n="7">1 : 1</b> (3세대 1 : 3)</li>
+    <li>두 가닥이 풀린 뒤 각 가닥을 주형으로 새 가닥을 만들어, 두 분자 모두 원래 가닥 하나 + 새 가닥 하나 = <b class="blank" data-n="8">반보존적</b> 복제</li>
+  </ul>
+
+  <h2>③ 복제 과정</h2>
+  <ul>
+    <li>이중 나선을 푸는 효소 = <b class="blank" data-n="9">헬리케이스</b> · 프라이머 뒤에 뉴클레오타이드를 붙이는 효소 = <b class="blank" data-n="10">DNA 중합 효소</b> (새 가닥의 3′ 끝에만 붙여 5′ → 3′ 방향으로 합성)</li>
+    <li>분기점 쪽으로 연속 합성되는 새 가닥 = <b class="blank" data-n="11">선도 가닥</b> · 지연 가닥은 짧은 조각인 <b class="blank" data-n="12">오카자키 절편</b>으로 불연속 합성되고, <b class="blank" data-n="13">DNA 연결 효소</b>가 조각을 잇는다.</li>
+  </ul>
+
+  <h2>④ 스스로 확인</h2>
+  <div class="q"><p>1. 메셀슨·스탈 실험에서 1세대 결과로 탈락한 가설과 2세대 결과로 탈락한 가설을 각각 쓰고 까닭을 설명하시오. <span class="ans">→ 1세대에 중간 띠만 나타나 무거운 띠와 가벼운 띠가 따로 생겨야 하는 보존적 복제가 탈락하고, 2세대에 중간 띠와 가벼운 띠가 함께 나타나 띠가 하나여야 하는 분산적 복제가 탈락한다.</span></p><div class="write"></div></div>
+  <div class="q"><p>2. 지연 가닥이 불연속적으로 합성되는 까닭을 DNA 중합 효소의 성질과 관련지어 쓰시오. <span class="ans">→ DNA 중합 효소는 새 가닥을 5′ → 3′ 방향으로만 합성하는데, 두 주형 가닥은 역평행이어서 한쪽 새 가닥은 분기점 반대 방향으로 만들어야 하므로 분기점이 열릴 때마다 짧은 조각(오카자키 절편)으로 합성한다.</span></p><div class="write"></div></div>
+
+<div class="foot"><span>칠판 강의 화면: board-04.html · 생물의 유전 Ⅰ 04 유전체 구조와 DNA 복제</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

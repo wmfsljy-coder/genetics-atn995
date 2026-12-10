@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 생명공학기술 관련 분야와 유전자 변형 생물체 (생물의 유전 Ⅲ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #g32-quiz .opt, #g32-check .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 24%; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="g32-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="한쪽 접시에 이점, 다른 쪽 접시에 우려를 올린 저울 그림">
+      <line x1="800" y1="90" x2="800" y2="420" stroke="#adb5bd" stroke-width="14"/>
+      <path d="M 700 440 L 900 440 L 800 400 Z" fill="#adb5bd"/>
+      <line x1="480" y1="140" x2="1120" y2="110" stroke="#dee2e6" stroke-width="12"/>
+      <circle cx="800" cy="125" r="16" fill="#dee2e6"/>
+      <line x1="480" y1="140" x2="420" y2="260" stroke="#868e96" stroke-width="4"/><line x1="480" y1="140" x2="540" y2="260" stroke="#868e96" stroke-width="4"/>
+      <path d="M 390 260 L 570 260 A 90 40 0 0 1 390 260 Z" fill="#8ce99a"/>
+      <text x="480" y="340" font-size="34" font-weight="900" fill="#8ce99a" text-anchor="middle">이점</text>
+      <line x1="1120" y1="110" x2="1060" y2="230" stroke="#868e96" stroke-width="4"/><line x1="1120" y1="110" x2="1180" y2="230" stroke="#868e96" stroke-width="4"/>
+      <path d="M 1030 230 L 1210 230 A 90 40 0 0 1 1030 230 Z" fill="#ffa8a8"/>
+      <text x="1120" y="310" font-size="34" font-weight="900" fill="#ffa8a8" text-anchor="middle">우려</text>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 이점과 우려를 견주는 상징 그림</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생물의 유전 · Ⅲ 생명공학기술 · 02</p>
+    <h1 style="font-size:70px">생명공학기술 관련 분야와 유전자 변형 생물체</h1>
+    <p class="sub" data-step="1">새 생물을 만드는 기술, 이점과 우려를 함께 저울질한다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에는 생명공학기술이 의료, 특히 난치병 치료에 쓰이는 모습을 봤습니다. 오늘은 이 기술을 떠받치는 여러 학문 분야와, 농업에서 만들어진 유전자 변형 생물체를 다룹니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="g32-hook" data-title="첫 추리 — 벌레를 이기는 옥수수" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>해충에 먹히지 않는 옥수수를 얻으려면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>옥수수를 갉아 먹는 나방 애벌레 때문에 해마다 수확량이 크게 줄고, 농부는 많은 살충제를 뿌린다.</p>
+      <p class="mt">애벌레가 먹으면 죽는 독소를 옥수수가 스스로 만들게 할 수 있을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 오랫동안 교배하고 골라내면 된다</div>
+        <div class="opt">㉡ 독소를 만드는 세균의 유전자를 넣는다</div>
+        <div class="opt">㉢ 살충제를 옥수수 씨에 바른다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>옥수수에는 그런 독소를 만드는 유전자가 원래 없다는 점에 주목하게 합니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="g32-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>유전체학</b><span>한 생물의 유전 정보 전체를 연구</span></div>
+    <div class="card"><b>생물 정보학</b><span>컴퓨터로 생물 정보를 분석</span></div>
+    <div class="card"><b>합성 생물학</b><span>생물의 부품을 설계해 새로 만듦</span></div>
+    <div class="card"><b>LMO</b><span>유전자 변형 생물체</span></div>
+    <div class="card"><b>안전성 평가</b><span>LMO를 쓰기 전 따져 보는 절차</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 관련 분야 -->
+<section class="slide" id="g32-fields" data-title="생명공학기술 관련 분야" data-part="① 관련 분야">
+  <p class="kicker">① 관련 분야 · 네 가지 학문</p>
+  <h2>생명공학기술은 여러 학문과 함께 자란다</h2>
+  <table class="ledger plain">
+    <tr><th>분야</th><th>연구하는 것</th></tr>
+    <tr data-step="1"><td><b class="blank" data-n="1" data-step="1">유전체학</b></td><td>한 생물이 가진 유전 정보 전체(유전체)의 염기 서열과 유전자의 기능을 연구한다</td></tr>
+    <tr data-step="2"><td><b class="blank" data-n="2" data-step="2">단백질체학</b></td><td>세포나 생물이 만드는 단백질 전체의 종류, 구조, 기능, 상호 작용을 연구한다</td></tr>
+    <tr data-step="3"><td><b class="blank" data-n="3" data-step="3">생물 정보학</b></td><td>컴퓨터와 통계로 염기 서열, 단백질 구조 같은 많은 생물 정보를 저장하고 분석한다</td></tr>
+    <tr data-step="4"><td><b class="blank" data-n="4" data-step="4">합성 생물학</b></td><td>유전자 같은 생물의 부품을 설계·조립해 자연에 없는 기능을 가진 생명 체계를 만든다</td></tr>
+  </table>
+  <aside class="script">
+    <p>Ⅰ단원에서 유전체라는 말을 배웠습니다. ‘-체학’은 그 전체를 한꺼번에 다루는 학문이라는 뜻입니다.</p>
+    <p data-at="1">빈칸 1번, 유전체학. 사람 유전체는 약 30억 염기쌍이고, 지난 시간에 본 인간 유전체 사업(2003)이 출발점이었습니다.</p>
+    <p data-at="2">빈칸 2번, 단백질체학. 유전자가 같아도 세포마다 만드는 단백질이 다르다는 Ⅱ단원의 세포 분화와 이어집니다.</p>
+    <p data-at="3">빈칸 3번, 생물 정보학. 유전체 정보가 너무 많아 사람이 직접 읽을 수 없기 때문에 컴퓨터가 필요합니다.</p>
+    <p data-at="4">빈칸 4번, 합성 생물학. 예를 들어 효모에 여러 유전자를 넣어 말라리아 치료제의 원료를 만들게 한 연구가 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 활용 지도 -->
+<section class="slide soft" id="g32-map" data-title="우리 생활과 산업 속 활용" data-part="① 관련 분야">
+  <p class="kicker">① 관련 분야 · 활용 지도</p>
+  <h2>의료, 농업, 환경, 산업으로 뻗어 나간다</h2>
+  <svg viewBox="0 0 1400 350" width="1400" height="350" aria-label="가운데 생명공학기술에서 의료, 농업, 환경, 산업 네 분야로 뻗어 나가는 연결 지도">
+    <g stroke="#adb5bd" stroke-width="5">
+      <line x1="700" y1="165" x2="250" y2="70"/><line x1="700" y1="165" x2="1150" y2="70"/>
+      <line x1="700" y1="165" x2="250" y2="260"/><line x1="700" y1="165" x2="1150" y2="260"/>
+    </g>
+    <ellipse cx="700" cy="165" rx="170" ry="62" fill="#343a40"/>
+    <text x="700" y="176" font-size="32" font-weight="900" fill="#fff" text-anchor="middle">생명공학기술</text>
+    <g font-weight="900" text-anchor="middle">
+      <rect x="60" y="20" width="380" height="100" rx="22" fill="#ffe3e3" stroke="#e03131" stroke-width="4"/>
+      <text x="250" y="60" font-size="28" fill="#c92a2a">의료</text><text x="250" y="96" font-size="20" fill="#495057">유전체 분석 · 치료제 · 진단 키트</text>
+      <rect x="960" y="20" width="380" height="100" rx="22" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/>
+      <text x="1150" y="60" font-size="28" fill="#2b8a3e">농업</text><text x="1150" y="96" font-size="20" fill="#495057">해충 저항성 · 영양 강화 작물</text>
+      <rect x="60" y="210" width="380" height="100" rx="22" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/>
+      <text x="250" y="250" font-size="28" fill="#1864ab">환경</text><text x="250" y="286" font-size="20" fill="#495057">오염 물질을 분해하는 미생물</text>
+      <rect x="960" y="210" width="380" height="100" rx="22" fill="#fff3bf" stroke="#f59f00" stroke-width="4"/>
+      <text x="1150" y="250" font-size="28" fill="#8f5c00">산업</text><text x="1150" y="286" font-size="20" fill="#495057">바이오 연료 · 효소 · 생분해 플라스틱</text>
+    </g>
+    <text x="1395" y="345" font-size="18" fill="#7b8598" text-anchor="end">⚠ 활용 예를 골라 나타낸 연결 지도</text>
+  </svg>
+  <p class="big" data-step="1">개인의 유전체 정보를 분석해 그 사람에게 맞는 약과 치료를 고르는 의료 → <b class="blank" data-n="5" data-step="1">맞춤 의료</b></p>
+  <aside class="script">
+    <p>네 분야의 예를 하나씩 짚습니다. 학생에게 생활에서 본 예를 하나씩 말해 보게 해도 좋습니다.</p>
+    <p data-at="1">빈칸 5번, 맞춤 의료. 같은 병이라도 유전체에 따라 약의 효과와 부작용이 다를 수 있습니다. 유전체학과 생물 정보학이 함께 쓰이는 예입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 LMO 정의 -->
+<section class="slide" id="g32-lmo" data-title="유전자 변형 생물체란" data-part="② 유전자 변형 생물체">
+  <p class="kicker">② 유전자 변형 생물체 · 뜻</p>
+  <h2>종의 경계를 넘어 유전자를 옮긴다</h2>
+  <p class="big" data-step="1">생명공학기술로 유전 물질을 새롭게 조합해 만든 살아 있는 생물체 → <b class="blank" data-n="6" data-step="1">LMO</b> (유전자 변형 생물체)</p>
+  <table class="ledger plain">
+    <tr><th>방법</th><th>전통 육종 (교배·선발)</th><th>유전자 재조합</th></tr>
+    <tr data-step="2"><td>유전자를 얻는 곳</td><td>같은 종이나 가까운 종</td><td>세균, 동물 등 다른 종에서도 가능</td></tr>
+    <tr data-step="2"><td>걸리는 시간</td><td>여러 세대, 오랜 시간</td><td>원하는 유전자만 골라 비교적 빠르게</td></tr>
+  </table>
+  <p class="big" data-step="3">첫 추리의 답은 ㉡ : 옥수수에는 그 독소 유전자가 없어 교배로는 얻기 어렵다</p>
+  <aside class="script">
+    <p>지난 시간에 배운 유전자 재조합을 동물이나 식물에 적용한 것입니다.</p>
+    <p data-at="1">빈칸 6번, LMO. Living Modified Organism의 줄임말입니다.</p>
+    <p data-at="2">전통 육종도 유전자를 바꾸는 일이지만, 교배할 수 있는 생물 사이에서만 가능합니다.</p>
+    <p data-at="3">답은 ㉡. 토양 세균의 독소 유전자를 옥수수에 넣었습니다. 다음 장에서 사례를 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 7 오개념 -->
+<section class="slide soft" id="g32-myth" data-title="LMO와 GMO는 전혀 다르다?" data-part="② 유전자 변형 생물체">
+  <p class="kicker">② 유전자 변형 생물체 · 흔한 착각</p>
+  <h2>“LMO와 GMO는 전혀 다른 생물이다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>LMO와 GMO는 서로 다른 기술로 만든 전혀 다른 종류의 생물이다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>둘 다 유전자를 변형한 생물을 가리킨다. LMO는 그 가운데 살아 있어 <b class="blank" data-n="7" data-step="1">번식</b>할 수 있다는 점을 강조한 말이다. GMO는 이를 원료로 만든 식품까지 넓게 부를 때가 많다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">예: 심을 수 있는 유전자 변형 콩 = LMO · 그 콩으로 만든 두부 = GMO 식품</p>
+  <aside class="script">
+    <p>신문 기사에서는 두 말이 섞여 쓰여 혼동이 많습니다.</p>
+    <p data-at="1">빈칸 7번, 번식. 살아 있으면 자연으로 퍼질 수 있기 때문에 생태계 영향을 따질 때 LMO라는 말을 씁니다.</p>
+    <p data-at="2">두부는 다시 자라지 못하므로 생태계로 퍼지지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 사례 -->
+<section class="slide" id="g32-cases" data-title="LMO 사례" data-part="② 유전자 변형 생물체">
+  <p class="kicker">② 유전자 변형 생물체 · 사례</p>
+  <h2>어떤 유전자를 넣어 무엇을 얻었나</h2>
+  <table class="ledger plain">
+    <tr><th>LMO</th><th>넣은 유전자 → 얻은 특성</th></tr>
+    <tr data-step="1"><td><b class="blank" data-n="8" data-step="1">해충 저항성</b> 옥수수</td><td>토양 세균의 독소 유전자 → 해충 애벌레가 먹으면 죽는다</td></tr>
+    <tr data-step="2"><td>제초제 저항성 콩</td><td>제초제에 견디는 효소 유전자 → 제초제를 뿌려도 콩은 살고 잡초만 죽는다</td></tr>
+    <tr data-step="3"><td>황금쌀</td><td>비타민 A의 재료인 <b class="blank" data-n="9" data-step="3">베타카로틴</b>을 만드는 유전자 → 쌀알이 노랗고 영양이 강화된다</td></tr>
+    <tr data-step="4"><td>빨리 자라는 연어</td><td>다른 물고기의 생장 호르몬 유전자 → 더 빨리 자란다</td></tr>
+  </table>
+  <aside class="script">
+    <p>모든 사례가 다른 종의 유전자를 넣었다는 공통점을 짚습니다.</p>
+    <p data-at="1">빈칸 8번, 해충 저항성. 이 독소는 특정 곤충의 장에서만 작용합니다.</p>
+    <p data-at="2">제초제 저항성 작물은 잡초 관리를 쉽게 해 줍니다.</p>
+    <p data-at="3">빈칸 9번, 베타카로틴. 쌀을 주식으로 하면서 비타민 A가 부족한 지역의 어린이를 위해 개발되었습니다.</p>
+    <p data-at="4">동물 LMO의 예입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 이점 -->
+<section class="slide soft" id="g32-merit" data-title="LMO의 이점" data-part="③ 이점과 우려">
+  <p class="kicker">③ 이점과 우려 · 저울의 한쪽</p>
+  <h2>LMO는 무엇을 줄 수 있을까</h2>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>식량</h3><p>해충, 병, 가뭄에 강한 작물로 같은 땅에서 더 많이, 더 안정적으로 수확한다.</p></div>
+    <div class="card" data-step="2"><h3>영양 · 의약</h3><p>영양을 강화한 작물, 약이 되는 단백질을 만드는 동식물을 얻는다.</p></div>
+  </div>
+  <p class="big mt2" data-step="3">해충 저항성 작물을 기르면 뿌려야 할 <b class="blank" data-n="10" data-step="3">농약</b>의 양을 줄일 수 있다</p>
+  <aside class="script">
+    <p>세계 인구가 늘면서 식량 생산을 늘려야 한다는 요구가 큽니다.</p>
+    <p data-at="1">기후 변화로 가뭄이 잦아지는 지역에서 특히 주목받습니다.</p>
+    <p data-at="2">황금쌀처럼 영양을 강화하는 것도 이점입니다.</p>
+    <p data-at="3">빈칸 10번, 농약. 농약을 덜 쓰면 농부의 건강과 주변 환경에도 도움이 될 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 우려 -->
+<section class="slide" id="g32-risk" data-title="LMO에 대한 우려" data-part="③ 이점과 우려">
+  <p class="kicker">③ 이점과 우려 · 저울의 다른 쪽</p>
+  <h2>LMO가 생태계로 나가면 어떤 일이 생길까</h2>
+  <svg viewBox="0 0 1400 170" width="1400" height="170" aria-label="제초제 저항성 작물의 꽃가루가 가까운 야생 잡초로 옮겨 가 제초제에 죽지 않는 잡초가 생기는 과정 흐름도">
+    <defs><marker id="g32-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g font-size="22" font-weight="900" text-anchor="middle">
+      <rect x="20" y="35" width="330" height="100" rx="20" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="185" y="78" fill="#2b8a3e">제초제 저항성 작물</text><text x="185" y="112" font-size="18" fill="#495057">저항성 유전자를 가짐</text>
+      <rect x="530" y="35" width="330" height="100" rx="20" fill="#fff3bf" stroke="#f59f00" stroke-width="4"/><text x="695" y="78" fill="#8f5c00">꽃가루가 날아감</text><text x="695" y="112" font-size="18" fill="#495057">가까운 야생종과 교배</text>
+      <rect x="1040" y="35" width="340" height="100" rx="20" fill="#ffe3e3" stroke="#e03131" stroke-width="4"/><text x="1210" y="78" fill="#c92a2a">제초제에 안 죽는 잡초</text><text x="1210" y="112" font-size="18" fill="#495057">유전자가 다른 생물로 퍼짐</text>
+    </g>
+    <g stroke="#495057" stroke-width="5"><line x1="355" y1="85" x2="522" y2="85" marker-end="url(#g32-a)"/><line x1="865" y1="85" x2="1032" y2="85" marker-end="url(#g32-a)"/></g>
+    <text x="1395" y="165" font-size="18" fill="#7b8598" text-anchor="end">⚠ 우려되는 과정을 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="big" data-step="1">이렇게 제초제에 저항성을 갖게 된 잡초 → <b class="blank" data-n="11" data-step="1">슈퍼 잡초</b></p>
+  <table class="ledger plain">
+    <tr data-step="2"><td>생태계</td><td>해충이 아닌 곤충까지 피해 · 한 품종만 많이 심어 생물 다양성 감소</td></tr>
+    <tr data-step="2"><td>사람</td><td>새 단백질에 의한 알레르기 가능성 · 오래 먹었을 때 영향에 대한 자료 부족</td></tr>
+  </table>
+  <aside class="script">
+    <p>LMO는 살아 있어 번식하므로, 한번 자연에 퍼지면 되돌리기 어렵다는 점이 핵심입니다.</p>
+    <p data-at="1">빈칸 11번, 슈퍼 잡초. 넣은 유전자가 작물 밖으로 나가 생태계에 영향을 준 예입니다.</p>
+    <p data-at="2">이 우려들은 아직 연구가 진행 중인 것도 있으므로, ‘반드시 일어난다’가 아니라 ‘가능성을 따져야 한다’로 정리합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 관리 -->
+<section class="slide soft" id="g32-manage" data-title="LMO를 관리하는 방법" data-part="③ 이점과 우려">
+  <p class="kicker">③ 이점과 우려 · 관리</p>
+  <h2>이점은 살리고 위험은 줄이려면</h2>
+  <table class="ledger plain">
+    <tr data-step="1"><td>쓰기 전</td><td>건강과 생태계에 미칠 영향을 미리 따지는 <b class="blank" data-n="12" data-step="1">안전성 평가</b></td></tr>
+    <tr data-step="2"><td>파는 때</td><td>LMO 원료 식품임을 알리는 <b class="blank" data-n="13" data-step="2">표시 제도</b></td></tr>
+    <tr data-step="3"><td>나라 사이</td><td>LMO를 나라 사이에 옮길 때의 국제 규칙 (카르타헤나 의정서, 2003년 발효)</td></tr>
+  </table>
+  <aside class="script">
+    <p>우리나라는 콩과 옥수수를 많이 수입하므로 LMO 관리가 생활과 가깝습니다.</p>
+    <p data-at="1">빈칸 12번, 안전성 평가. 알레르기 유발 여부, 주변 생물에 주는 영향 등을 심사합니다.</p>
+    <p data-at="2">빈칸 13번, 표시 제도. 소비자의 알 권리와 선택권을 지키기 위한 것입니다.</p>
+    <p data-at="3">우리나라도 이 의정서에 가입했고, 관련 법에 따라 LMO의 수입과 개발을 관리합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 토의 -->
+<section class="slide" id="g32-debate" data-title="토의 — 우리 지역에 LMO 벼를?" data-part="③ 이점과 우려">
+  <p class="kicker">③ 이점과 우려 · 추론하고 토의하기</p>
+  <h2>가뭄에 강한 LMO 벼를 우리 지역 논에 심어도 될까?</h2>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>찬성 쪽이 내세울 근거</h3><p>가뭄 피해 감소, 수확량 안정, 물 사용 절약</p></div>
+    <div class="card" data-step="2"><h3>반대 쪽이 내세울 근거</h3><p>주변 야생 벼나 잡초로 유전자 이동 가능성, 생물 다양성, 소비자 불안</p></div>
+  </div>
+  <p class="big center mt2" data-step="3">어떤 조건(안전성 평가, 격리 재배, 표시 등)이 갖춰지면 찬성할 수 있을까?</p>
+  <aside class="script">
+    <p>정답이 정해진 질문이 아니라는 점을 먼저 알려 줍니다.</p>
+    <p data-at="1">찬성 근거를 학생에게서 먼저 끌어냅니다.</p>
+    <p data-at="2">반대 근거도 같은 방식으로 끌어냅니다. 근거가 과학적 사실인지 추측인지 구분하게 합니다.</p>
+    <p data-at="3">모둠별로 3분 토의 후, 조건을 붙인 한 문장 결론을 발표하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 13 확인 -->
+<section class="slide" id="g32-check" data-title="확인 — LMO인 것" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>LMO에 해당하는 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ 여러 세대 교배하고 골라 얻은 단맛이 강한 수박</div>
+    <div class="opt right" data-step="1">㉡ 세균의 독소 유전자를 넣어 심을 수 있게 만든 옥수수 씨앗</div>
+    <div class="opt wrong" data-step="1">㉢ 유전자 변형 콩으로 짜낸 콩기름</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉠은 전통 육종, ㉢은 살아 있지 않아 번식할 수 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 정리 -->
+<section class="slide soft" id="g32-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>새 생물을 만드는 기술, 이점과 우려를 함께 저울질한다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">관련 분야: <b>유전체학</b> · <b>단백질체학</b> · <b>생물 정보학</b> · <b>합성 생물학</b> → 의료(<b>맞춤 의료</b>) · 농업 · 환경 · 산업</li>
+    <li data-k="2" data-step="2"><b>LMO</b>: 유전자를 새롭게 조합한 살아 있는 생물, <b>번식</b> 가능 · 예: <b>해충 저항성</b> 옥수수, <b>베타카로틴</b> 황금쌀</li>
+    <li data-k="3" data-step="3">이점: 식량 증산, 영양 강화, <b>농약</b> 감소 · 우려: 유전자 이동(<b>슈퍼 잡초</b>), 생물 다양성, 알레르기</li>
+    <li data-k="4" data-step="4">관리: <b>안전성 평가</b> · <b>표시 제도</b> · 국제 협약(카르타헤나 의정서)</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 15 문제 -->
+<section class="slide" id="g32-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 많은 양의 유전체 염기 서열을 컴퓨터로 저장하고 분석하는 분야는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 단백질체학</div>
+        <div class="opt right" data-step="1">㉡ 생물 정보학</div>
+        <div class="opt wrong" data-step="1">㉢ 합성 생물학</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. LMO가 생태계에 주는 우려로 알맞은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 수확량이 늘어난다</div>
+        <div class="opt right" data-step="2">㉡ 넣은 유전자가 야생종으로 퍼질 수 있다</div>
+        <div class="opt wrong" data-step="2">㉢ 농약 사용량이 줄어든다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡.</p>
+    <p data-at="2">2번은 ㉡. ㉠과 ㉢은 이점입니다.</p>
+  </aside>
+</section>
+
+<!-- 16 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="g32-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>생명공학기술 활용 설명 카드 만들기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동</h3><p>모둠마다 의료, 농업, 환경, 산업 가운데 한 분야를 맡아 생명공학기술이 쓰인 실제 사례를 믿을 만한 자료에서 찾고, 어떤 학문 분야의 기술이 쓰였는지, 이점과 우려는 무엇인지 한 장의 설명 카드로 만들어 발표하자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 사회적 책임과 생명윤리</h3><p>유전자 편집, 줄기세포, 유전 정보 이용에는 어떤 윤리 문제가 따를까요? 과학자와 사회는 어떤 책임을 져야 할까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>출처를 꼭 쓰게 하고, 광고성 자료와 연구 결과를 구별하도록 안내합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

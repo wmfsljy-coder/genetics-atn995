@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 유전체 구조와 DNA 복제 (생물의 유전 Ⅰ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="한쪽에서 두 가닥으로 풀린 DNA의 각 가닥에 새 가닥이 붙어 두 분자가 만들어지는 복제 분기점">
+      <line x1="860" y1="232" x2="860" y2="288" stroke="#495057" stroke-width="6"/><line x1="894" y1="232" x2="894" y2="288" stroke="#495057" stroke-width="6"/><line x1="928" y1="232" x2="928" y2="288" stroke="#495057" stroke-width="6"/><line x1="962" y1="232" x2="962" y2="288" stroke="#495057" stroke-width="6"/><line x1="996" y1="232" x2="996" y2="288" stroke="#495057" stroke-width="6"/><line x1="1030" y1="232" x2="1030" y2="288" stroke="#495057" stroke-width="6"/><line x1="1064" y1="232" x2="1064" y2="288" stroke="#495057" stroke-width="6"/><line x1="1098" y1="232" x2="1098" y2="288" stroke="#495057" stroke-width="6"/><line x1="1132" y1="232" x2="1132" y2="288" stroke="#495057" stroke-width="6"/><line x1="1166" y1="232" x2="1166" y2="288" stroke="#495057" stroke-width="6"/><line x1="1200" y1="232" x2="1200" y2="288" stroke="#495057" stroke-width="6"/><line x1="1234" y1="232" x2="1234" y2="288" stroke="#495057" stroke-width="6"/><line x1="1268" y1="232" x2="1268" y2="288" stroke="#495057" stroke-width="6"/><line x1="1302" y1="232" x2="1302" y2="288" stroke="#495057" stroke-width="6"/><line x1="1336" y1="232" x2="1336" y2="288" stroke="#495057" stroke-width="6"/><path d="M1360 230 L840 230 L700 120 L260 120" fill="none" stroke="#4dabf7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M1360 290 L840 290 L700 400 L260 400" fill="none" stroke="#4dabf7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><line x1="290" y1="128" x2="290" y2="172" stroke="#495057" stroke-width="6"/><line x1="290" y1="348" x2="290" y2="392" stroke="#495057" stroke-width="6"/><line x1="324" y1="128" x2="324" y2="172" stroke="#495057" stroke-width="6"/><line x1="324" y1="348" x2="324" y2="392" stroke="#495057" stroke-width="6"/><line x1="358" y1="128" x2="358" y2="172" stroke="#495057" stroke-width="6"/><line x1="358" y1="348" x2="358" y2="392" stroke="#495057" stroke-width="6"/><line x1="392" y1="128" x2="392" y2="172" stroke="#495057" stroke-width="6"/><line x1="392" y1="348" x2="392" y2="392" stroke="#495057" stroke-width="6"/><line x1="426" y1="128" x2="426" y2="172" stroke="#495057" stroke-width="6"/><line x1="426" y1="348" x2="426" y2="392" stroke="#495057" stroke-width="6"/><line x1="460" y1="128" x2="460" y2="172" stroke="#495057" stroke-width="6"/><line x1="460" y1="348" x2="460" y2="392" stroke="#495057" stroke-width="6"/><line x1="494" y1="128" x2="494" y2="172" stroke="#495057" stroke-width="6"/><line x1="494" y1="348" x2="494" y2="392" stroke="#495057" stroke-width="6"/><line x1="528" y1="128" x2="528" y2="172" stroke="#495057" stroke-width="6"/><line x1="528" y1="348" x2="528" y2="392" stroke="#495057" stroke-width="6"/><line x1="562" y1="128" x2="562" y2="172" stroke="#495057" stroke-width="6"/><line x1="562" y1="348" x2="562" y2="392" stroke="#495057" stroke-width="6"/><line x1="596" y1="128" x2="596" y2="172" stroke="#495057" stroke-width="6"/><line x1="596" y1="348" x2="596" y2="392" stroke="#495057" stroke-width="6"/><line x1="630" y1="128" x2="630" y2="172" stroke="#495057" stroke-width="6"/><line x1="630" y1="348" x2="630" y2="392" stroke="#495057" stroke-width="6"/><line x1="664" y1="128" x2="664" y2="172" stroke="#495057" stroke-width="6"/><line x1="664" y1="348" x2="664" y2="392" stroke="#495057" stroke-width="6"/><path d="M260 180 L680 180" stroke="#ff922b" stroke-width="14" stroke-linecap="round"/><path d="M260 340 L680 340" stroke="#ff922b" stroke-width="14" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생물의 유전 · Ⅰ 유전자와 유전물질 · 04</p>
+    <h1>유전체 구조와 DNA 복제</h1>
+    <p class="sub" data-step="1">세포마다 DNA는 어떻게 담겨 있고, 어떻게 똑같이 복사될까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 DNA가 유전물질이고 이중 나선이라는 것까지 보았습니다. 오늘은 DNA가 세포 안에 어떻게 들어 있는지, 그리고 세포가 나뉠 때 어떻게 똑같이 복사되는지 봅니다. 빈칸은 1~13번입니다.</p>
+    <p data-at="1">표지 그림의 파란색이 원래 가닥, 주황색이 새 가닥입니다. 끝에 다시 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="복제는 어떤 방식일까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>DNA가 복제되면 원래 가닥은 어디로 갈까?</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="보존적 복제는 원래 분자와 완전히 새 분자, 반보존적 복제는 두 분자가 원래 가닥 하나와 새 가닥 하나씩, 분산적 복제는 두 분자 모두 원래 조각과 새 조각이 섞여 있다">
+    <rect x="40" y="10" width="400" height="250" rx="16" fill="#fff" stroke="#dee2e6" stroke-width="3"/><text x="240" y="50" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">보존적 복제</text><rect x="80" y="90" width="16" height="110" fill="#4dabf7"/><rect x="108" y="90" width="16" height="110" fill="#4dabf7"/><line x1="150" y1="145" x2="200" y2="145" stroke="#5f6b80" stroke-width="3"/><path d="M210 145 L196 137 L196 153 Z" fill="#5f6b80"/><rect x="230" y="90" width="16" height="110" fill="#4dabf7"/><rect x="258" y="90" width="16" height="110" fill="#4dabf7"/><rect x="320" y="90" width="16" height="110" fill="#ff922b"/><rect x="348" y="90" width="16" height="110" fill="#ff922b"/><text x="102" y="230" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">처음 DNA</text><text x="310" y="230" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">복제 후 두 분자</text><rect x="500" y="10" width="400" height="250" rx="16" fill="#fff" stroke="#dee2e6" stroke-width="3"/><text x="700" y="50" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">반보존적 복제</text><rect x="540" y="90" width="16" height="110" fill="#4dabf7"/><rect x="568" y="90" width="16" height="110" fill="#4dabf7"/><line x1="610" y1="145" x2="660" y2="145" stroke="#5f6b80" stroke-width="3"/><path d="M670 145 L656 137 L656 153 Z" fill="#5f6b80"/><rect x="690" y="90" width="16" height="110" fill="#4dabf7"/><rect x="718" y="90" width="16" height="110" fill="#ff922b"/><rect x="780" y="90" width="16" height="110" fill="#ff922b"/><rect x="808" y="90" width="16" height="110" fill="#4dabf7"/><text x="562" y="230" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">처음 DNA</text><text x="770" y="230" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">복제 후 두 분자</text><rect x="960" y="10" width="400" height="250" rx="16" fill="#fff" stroke="#dee2e6" stroke-width="3"/><text x="1160" y="50" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">분산적 복제</text><rect x="1000" y="90" width="16" height="110" fill="#4dabf7"/><rect x="1028" y="90" width="16" height="110" fill="#4dabf7"/><line x1="1070" y1="145" x2="1120" y2="145" stroke="#5f6b80" stroke-width="3"/><path d="M1130 145 L1116 137 L1116 153 Z" fill="#5f6b80"/><rect x="1150" y="90" width="16" height="28" fill="#4dabf7"/><rect x="1150" y="118" width="16" height="28" fill="#ff922b"/><rect x="1150" y="145" width="16" height="28" fill="#4dabf7"/><rect x="1150" y="172" width="16" height="28" fill="#ff922b"/><rect x="1178" y="90" width="16" height="28" fill="#4dabf7"/><rect x="1178" y="118" width="16" height="28" fill="#ff922b"/><rect x="1178" y="145" width="16" height="28" fill="#4dabf7"/><rect x="1178" y="172" width="16" height="28" fill="#ff922b"/><rect x="1240" y="90" width="16" height="28" fill="#4dabf7"/><rect x="1240" y="118" width="16" height="28" fill="#ff922b"/><rect x="1240" y="145" width="16" height="28" fill="#4dabf7"/><rect x="1240" y="172" width="16" height="28" fill="#ff922b"/><rect x="1268" y="90" width="16" height="28" fill="#4dabf7"/><rect x="1268" y="118" width="16" height="28" fill="#ff922b"/><rect x="1268" y="145" width="16" height="28" fill="#4dabf7"/><rect x="1268" y="172" width="16" height="28" fill="#ff922b"/><text x="1022" y="230" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">처음 DNA</text><text x="1230" y="230" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">복제 후 두 분자</text><rect x="1000" y="285" width="24" height="16" fill="#4dabf7"/><text x="1032" y="300" font-size="18" font-weight="800" text-anchor="start" fill="#5f6b80">원래 가닥</text><rect x="1160" y="285" width="24" height="16" fill="#ff922b"/><text x="1192" y="300" font-size="18" font-weight="800" text-anchor="start" fill="#5f6b80">새로 만든 가닥</text>
+  </svg>
+  <div class="card yel" data-step="1">
+    <p style="margin:0">상보적 결합을 떠올리면 가장 그럴듯한 것은? <b>보존적 / 반보존적 / 분산적</b> · 까닭을 한 줄로 적어 보세요.</p>
+  </div>
+  <aside class="script">
+    <p>1950년대에 실제로 경쟁했던 세 가설입니다. 그림만 보고 차이를 말하게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고, 오늘 실험으로 확인합니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>유전체</b><span>원핵세포 · 진핵세포</span></div>
+    <div class="card"><b>인트론과 엑손</b><span>진핵 유전자의 구조</span></div>
+    <div class="card"><b>반보존적 복제</b><span>메셀슨과 스탈</span></div>
+    <div class="card"><b>선도·지연 가닥</b><span>오카자키 절편</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 합니다. 왼쪽 둘은 ‘DNA가 어떻게 들어 있나’, 오른쪽 둘은 ‘어떻게 복사되나’입니다.</p>
+  </aside>
+</section>
+
+<!-- 4 유전체 -->
+<section class="slide" id="s-genome" data-title="원핵세포와 진핵세포의 유전체" data-part="① 유전체 구조">
+  <p class="kicker">① 유전체가 담긴 모습</p>
+  <h2>원핵세포는 고리 하나, 진핵세포는 핵 속 여러 가닥</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="원핵세포는 세포질에 원형 DNA 하나와 작은 원형 DNA인 플라스미드가 있고, 진핵세포는 핵 속에 선형 DNA 여러 개가 있으며 DNA가 히스톤 단백질에 감겨 있다">
+    <rect x="40" y="20" width="560" height="270" rx="120" fill="#f4fce3" stroke="#2f9e44" stroke-width="4"/><text x="320" y="320" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">원핵세포 (예: 대장균)</text><polyline points="450,155 455,158 459,162 461,165 462,169 461,173 457,176 453,178 447,181 440,183 434,184 428,186 423,187 419,189 416,192 415,195 415,199 415,203 415,207 414,212 413,217 410,220 406,223 401,225 395,226 388,226 380,225 372,224 365,222 358,221 352,220 347,221 342,222 338,224 333,228 329,232 324,236 318,239 313,242 306,244 300,245 294,244 287,242 282,239 276,236 271,232 267,228 262,224 258,222 253,221 248,220 242,221 235,222 228,224 220,225 212,226 205,226 199,225 194,223 190,220 187,217 186,212 185,207 185,203 185,199 185,195 184,192 181,189 177,187 172,186 166,184 160,183 153,181 147,178 143,176 139,173 138,169 139,165 141,162 145,158 150,155 155,152 160,149 163,147 166,144 166,141 166,138 164,135 161,131 159,127 156,123 155,119 155,115 157,111 160,108 166,106 172,105 179,104 187,104 194,104 201,103 207,103 212,102 215,100 218,97 221,93 223,89 226,84 229,80 233,76 238,73 243,71 250,70 256,70 263,72 270,75 277,78 283,80 289,83 295,84 300,85 305,84 311,83 317,80 323,78 330,75 337,72 344,70 350,70 357,71 362,73 367,76 371,80 374,84 377,89 379,93 382,97 385,100 388,102 393,103 399,103 406,104 413,104 421,104 428,105 434,106 440,108 443,111 445,115 445,119 444,123 441,127 439,131 436,135 434,138 434,141 434,144 437,147 440,149 445,152 450,155" fill="none" stroke="#1462d8" stroke-width="5"/><text x="300" y="162" font-size="22" font-weight="900" text-anchor="middle" fill="#1462d8">원형 DNA 1개</text><text x="300" y="190" font-size="17" font-weight="800" text-anchor="middle" fill="#5f6b80">세포질에 그대로</text><g data-step="2"><circle cx="515" cy="85" r="22" fill="none" stroke="#d9302c" stroke-width="4"/><circle cx="530" cy="225" r="22" fill="none" stroke="#d9302c" stroke-width="4"/><text x="533" y="162" font-size="19" font-weight="900" text-anchor="middle" fill="#d9302c">플라스미드</text></g><rect x="680" y="20" width="420" height="270" rx="40" fill="#fff4e6" stroke="#f08c00" stroke-width="4"/><circle cx="890" cy="155" r="105" fill="#ffe8cc" stroke="#d9480f" stroke-width="4"/><path d="M820 100 Q880.0 80.0 900 120" fill="none" stroke="#1462d8" stroke-width="5" stroke-linecap="round"/><path d="M840 150 Q920.0 110.0 960 130" fill="none" stroke="#1462d8" stroke-width="5" stroke-linecap="round"/><path d="M820 200 Q895.0 175.0 930 210" fill="none" stroke="#1462d8" stroke-width="5" stroke-linecap="round"/><path d="M880 90 Q940.0 105.0 960 180" fill="none" stroke="#1462d8" stroke-width="5" stroke-linecap="round"/><path d="M850 180 Q895.0 180.0 900 240" fill="none" stroke="#1462d8" stroke-width="5" stroke-linecap="round"/><text x="890" y="280" font-size="19" font-weight="900" text-anchor="middle" fill="#d9480f">핵 속 선형 DNA 여러 개</text><text x="890" y="320" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">진핵세포 (예: 사람)</text><g data-step="3"><line x1="990" y1="120" x2="1150" y2="80" stroke="#adb5bd" stroke-width="2" stroke-dasharray="5 5"/><rect x="1150" y="20" width="240" height="200" rx="16" fill="#fff" stroke="#adb5bd" stroke-width="2"/><circle cx="1195" cy="110" r="26" fill="#e5dbff" stroke="#7048e8" stroke-width="3"/><path d="M1165 100 Q1195 70 1225 100 Q1195 140 1165 116" fill="none" stroke="#1462d8" stroke-width="4"/><path d="M1225 104 L1240 112" stroke="#1462d8" stroke-width="4"/><circle cx="1270" cy="110" r="26" fill="#e5dbff" stroke="#7048e8" stroke-width="3"/><path d="M1240 100 Q1270 70 1300 100 Q1270 140 1240 116" fill="none" stroke="#1462d8" stroke-width="4"/><path d="M1300 104 L1315 112" stroke="#1462d8" stroke-width="4"/><circle cx="1345" cy="110" r="26" fill="#e5dbff" stroke="#7048e8" stroke-width="3"/><path d="M1315 100 Q1345 70 1375 100 Q1345 140 1315 116" fill="none" stroke="#1462d8" stroke-width="4"/><text x="1270" y="170" font-size="17" font-weight="900" text-anchor="middle" fill="#7048e8">히스톤 단백질에 감긴 DNA</text><text x="1270" y="198" font-size="16" font-weight="800" text-anchor="middle" fill="#5f6b80">(뉴클레오솜)</text></g>
+  </svg>
+  <p>한 생물이 가진 유전 정보 전체 = <b class="blank" data-n="1" data-step="1">유전체</b> · 원핵세포의 작은 원형 DNA = <b class="blank" data-n="2" data-step="2">플라스미드</b> · 진핵세포 DNA는 <b class="blank" data-n="3" data-step="3">히스톤</b> 단백질에 감겨 있다.</p>
+  <aside class="script">
+    <p>대장균에는 핵이 없어 DNA가 세포질에 고리 모양으로 있습니다. 사람 세포는 핵 안에 46개의 선형 DNA가 있죠.</p>
+    <p data-at="1">빈칸 1번, 유전체. 유전자뿐 아니라 유전자가 아닌 부분까지 DNA 전체입니다.</p>
+    <p data-at="2">빈칸 2번, 플라스미드. 항생제 저항성 유전자처럼 생존에 도움이 되는 유전자가 들어 있기도 합니다.</p>
+    <p data-at="3">빈칸 3번, 히스톤. DNA가 히스톤에 감긴 단위가 뉴클레오솜이고, 이것이 더 응축되어 염색체가 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 5 유전자 구조 -->
+<section class="slide soft" id="s-gene" data-title="인트론과 엑손" data-part="① 유전체 구조">
+  <p class="kicker">① 유전자 속을 들여다보면</p>
+  <h2>진핵 유전자에는 암호화하지 않는 구간이 끼어 있다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="원핵 유전자는 전체가 암호화 부위이고, 진핵 유전자는 엑손 사이에 인트론이 끼어 있으며 전사 후 인트론이 제거되어 엑손만 이어진 mRNA가 된다">
+    <text x="40" y="40" font-size="22" font-weight="900" text-anchor="start" fill="#161b28">원핵 유전자</text><rect x="230" y="16" width="620" height="36" rx="6" fill="#1462d8"/><text x="540" y="41" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">모두 아미노산을 암호화</text><text x="40" y="130" font-size="22" font-weight="900" text-anchor="start" fill="#161b28">진핵 유전자</text><rect x="230" y="106" width="120" height="36" fill="#1462d8"/><rect x="350" y="106" width="110" height="36" fill="#ced4da"/><rect x="460" y="106" width="90" height="36" fill="#1462d8"/><rect x="550" y="106" width="140" height="36" fill="#ced4da"/><rect x="690" y="106" width="120" height="36" fill="#1462d8"/><g data-step="1"><text x="405.0" y="170" font-size="18" font-weight="900" text-anchor="middle" fill="#5f6b80">인트론</text><text x="620.0" y="170" font-size="18" font-weight="900" text-anchor="middle" fill="#5f6b80">인트론</text></g><g data-step="2"><text x="290.0" y="98" font-size="18" font-weight="900" text-anchor="middle" fill="#1462d8">엑손</text><text x="505.0" y="98" font-size="18" font-weight="900" text-anchor="middle" fill="#1462d8">엑손</text><text x="750.0" y="98" font-size="18" font-weight="900" text-anchor="middle" fill="#1462d8">엑손</text></g><g data-step="3"><line x1="540" y1="190" x2="540" y2="228" stroke="#5f6b80" stroke-width="3"/><path d="M540 238 L548 224 L532 224 Z" fill="#5f6b80"/><text x="560" y="222" font-size="18" font-weight="800" text-anchor="start" fill="#5f6b80">전사 후 인트론을 잘라 내고 엑손끼리 잇는다 (RNA 가공)</text><rect x="390" y="250" width="120" height="36" fill="#1462d8" stroke="#fff" stroke-width="2"/><rect x="510" y="250" width="90" height="36" fill="#1462d8" stroke="#fff" stroke-width="2"/><rect x="600" y="250" width="120" height="36" fill="#1462d8" stroke="#fff" stroke-width="2"/><text x="370" y="276" font-size="20" font-weight="900" text-anchor="end" fill="#161b28">mRNA</text></g><text x="1395" y="310" font-size="17" fill="#8a94a6" text-anchor="end">파란색 = 엑손(암호화 부위) · 회색 = 인트론 · 길이는 모식적</text>
+  </svg>
+  <p>유전자 속에서 아미노산을 암호화하지 않는 부위 = <b class="blank" data-n="4" data-step="1">인트론</b>, 암호화하는 부위 = <b class="blank" data-n="5" data-step="2">엑손</b></p>
+  <aside class="script">
+    <p>원핵생물의 유전자는 처음부터 끝까지 암호화 부위입니다. 기능이 관련된 유전자 여러 개가 하나로 묶여 함께 전사되기도 하는데 이를 오페론이라고 합니다.</p>
+    <p data-at="1">빈칸 4번, 인트론.</p>
+    <p data-at="2">빈칸 5번, 엑손.</p>
+    <p data-at="3">인트론은 전사된 뒤 잘려 나가고 엑손만 이어져 mRNA가 됩니다. 자세한 과정은 Ⅱ 단원에서 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 6 비교 표 -->
+<section class="slide" id="s-cmp" data-title="원핵·진핵 유전체 비교" data-part="① 유전체 구조">
+  <p class="kicker">① 한 표로 비교</p>
+  <h2>원핵세포와 진핵세포의 유전체</h2>
+  <div class="card">
+    <table class="ledger">
+      <tr><td><b>구분</b></td><td><b>원핵세포</b></td><td class="v">진핵세포</td></tr>
+      <tr><td>DNA 위치</td><td>세포질</td><td class="v">핵 (일부는 미토콘드리아·엽록체)</td></tr>
+      <tr><td>DNA 모양·수</td><td>원형 1개 + 플라스미드</td><td class="v">선형 여러 개</td></tr>
+      <tr><td>히스톤 결합</td><td>없음</td><td class="v">있음</td></tr>
+      <tr data-step="1"><td>인트론</td><td>없음</td><td class="v">있음</td></tr>
+      <tr data-step="1"><td>오페론</td><td>있음</td><td class="v">대부분 없음</td></tr>
+      <tr data-step="2"><td>암호화 부위 비율</td><td>높음</td><td class="v">낮음 (사람은 매우 적은 부분)</td></tr>
+    </table>
+  </div>
+  <p class="mt c-mute" data-step="2">공통점: 둘 다 DNA가 유전물질이고, 같은 4가지 염기와 이중 나선 구조를 가진다.</p>
+  <aside class="script">
+    <p>표의 위 세 줄은 앞 그림에서 본 것입니다. 학생들이 먼저 말하게 합니다.</p>
+    <p data-at="1">유전자 구조의 차이입니다.</p>
+    <p data-at="2">진핵생물 유전체의 대부분은 단백질을 암호화하지 않는 부위입니다. 그렇다고 쓸모없는 것은 아니고, 유전자 발현을 조절하는 부위도 들어 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 7 메셀슨·스탈 -->
+<section class="slide soft" id="s-ms" data-title="메셀슨과 스탈의 실험" data-part="② 반보존적 복제">
+  <p class="kicker">② 메셀슨과 스탈 (1958)</p>
+  <h2>무거운 질소로 원래 가닥에 표시를 해 두면</h2>
+  <svg viewBox="0 0 1400 360" width="1400" height="360" aria-label="15N 배지에서 키운 대장균의 DNA는 무거운 띠, 14N 배지로 옮긴 뒤 1세대는 중간 띠만, 2세대는 중간 띠와 가벼운 띠가 1 대 1, 3세대는 1 대 3으로 나타난다">
+    <text x="120" y="136" font-size="18" font-weight="800" text-anchor="end" fill="#5f6b80">가벼움 ¹⁴N-¹⁴N</text><text x="120" y="196" font-size="18" font-weight="800" text-anchor="end" fill="#5f6b80">중간 ¹⁵N-¹⁴N</text><text x="120" y="256" font-size="18" font-weight="800" text-anchor="end" fill="#5f6b80">무거움 ¹⁵N-¹⁵N</text><line x1="130" y1="250" x2="1300" y2="250" stroke="#e9ecef" stroke-width="2" stroke-dasharray="6 6"/><line x1="130" y1="190" x2="1300" y2="190" stroke="#e9ecef" stroke-width="2" stroke-dasharray="6 6"/><line x1="130" y1="130" x2="1300" y2="130" stroke="#e9ecef" stroke-width="2" stroke-dasharray="6 6"/><g><path d="M205 70 L205 280 Q250 320 295 280 L295 70" fill="#f8f9fa" stroke="#5f6b80" stroke-width="3"/><rect x="210" y="246" width="80" height="8" rx="3" fill="#f08c00"/><text x="250" y="45" font-size="21" font-weight="900" text-anchor="middle" fill="#161b28">0세대 (¹⁵N 배지)</text><text x="250" y="345" font-size="18" font-weight="900" text-anchor="middle" fill="#5f6b80">무거운 띠만</text></g><line x1="310" y1="175" x2="455" y2="175" stroke="#adb5bd" stroke-width="3"/><path d="M465 175 L451 167 L451 183 Z" fill="#adb5bd"/><g data-step="1"><path d="M485 70 L485 280 Q530 320 575 280 L575 70" fill="#f8f9fa" stroke="#5f6b80" stroke-width="3"/><rect x="490" y="186" width="80" height="8" rx="3" fill="#f08c00"/><text x="530" y="45" font-size="21" font-weight="900" text-anchor="middle" fill="#161b28">1세대</text><text x="530" y="345" font-size="18" font-weight="900" text-anchor="middle" fill="#d9302c">중간 띠만</text></g><line x1="590" y1="175" x2="735" y2="175" stroke="#adb5bd" stroke-width="3"/><path d="M745 175 L731 167 L731 183 Z" fill="#adb5bd"/><g data-step="2"><path d="M765 70 L765 280 Q810 320 855 280 L855 70" fill="#f8f9fa" stroke="#5f6b80" stroke-width="3"/><rect x="770" y="186" width="80" height="8" rx="3" fill="#f08c00"/><rect x="770" y="126" width="80" height="8" rx="3" fill="#f08c00"/><text x="810" y="45" font-size="21" font-weight="900" text-anchor="middle" fill="#161b28">2세대</text><text x="810" y="345" font-size="18" font-weight="900" text-anchor="middle" fill="#d9302c">중간 : 가벼움 = 1 : 1</text></g><line x1="870" y1="175" x2="1015" y2="175" stroke="#adb5bd" stroke-width="3"/><path d="M1025 175 L1011 167 L1011 183 Z" fill="#adb5bd"/><g data-step="3"><path d="M1045 70 L1045 280 Q1090 320 1135 280 L1135 70" fill="#f8f9fa" stroke="#5f6b80" stroke-width="3"/><rect x="1050" y="186" width="80" height="8" rx="3" fill="#f08c00"/><rect x="1050" y="120" width="80" height="20" rx="3" fill="#f08c00"/><text x="1090" y="45" font-size="21" font-weight="900" text-anchor="middle" fill="#161b28">3세대</text><text x="1090" y="345" font-size="18" font-weight="900" text-anchor="middle" fill="#d9302c">중간 : 가벼움 = 1 : 3</text></g><text x="390" y="160" font-size="16" font-weight="900" text-anchor="middle" fill="#5f6b80">¹⁴N 배지로 옮김</text>
+  </svg>
+  <p>1세대: <b class="blank" data-n="6" data-step="1">중간</b> 띠만 · 2세대: 중간 띠 : 가벼운 띠 = <b class="blank" data-n="7" data-step="2">1 : 1</b></p>
+  <aside class="script">
+    <p>대장균을 ¹⁵N 배지에서 오래 키우면 DNA의 질소가 모두 무거운 ¹⁵N이 됩니다. 이것을 ¹⁴N 배지로 옮겨 한 번씩 분열할 때마다 DNA를 뽑아 원심 분리했습니다. 무거운 DNA일수록 아래에 띠가 생깁니다.</p>
+    <p data-at="1">빈칸 6번, 중간. 보존적 복제라면 무거운 띠와 가벼운 띠가 따로 나와야 하는데, 중간 띠 하나만 나왔습니다.</p>
+    <p data-at="2">빈칸 7번, 1 : 1. 분산적 복제라면 2세대에도 띠가 하나여야 합니다.</p>
+    <p data-at="3">3세대는 중간 : 가벼움 = 1 : 3. 처음 ¹⁵N 가닥 2개는 계속 남고 새 가닥만 늘어납니다.</p>
+  </aside>
+</section>
+
+<!-- 8 결론 -->
+<section class="slide" id="s-semi" data-title="반보존적 복제" data-part="② 반보존적 복제">
+  <p class="kicker">② 실험이 고른 가설</p>
+  <h2>두 분자 모두 원래 가닥 하나 + 새 가닥 하나</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>가설</b></td><td><b>1세대 띠</b></td><td class="v">2세대 띠</td></tr>
+        <tr><td>보존적</td><td>무거움 + 가벼움</td><td class="v">무거움 + 가벼움</td></tr>
+        <tr><td>분산적</td><td>중간</td><td class="v">중간보다 가벼운 띠 하나</td></tr>
+        <tr><td>반보존적</td><td>중간</td><td class="v">중간 + 가벼움</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>결론</h3>
+      <p>DNA는 두 가닥이 풀린 뒤 각 가닥을 주형으로 새 가닥을 만드는 <b class="blank" data-n="8" data-step="1">반보존적</b> 복제를 한다.</p>
+    </div>
+  </div>
+  <p class="mt" data-step="2"><b>흔한 실수</b> · “복제된 두 분자 중 하나는 완전히 새것이다” (×) → 두 분자 모두 원래 가닥 하나와 새 가닥 하나로 되어 있다.</p>
+  <aside class="script">
+    <p>실험 결과와 세 가설의 예상을 맞춰 봅니다. 1세대에서 보존적이, 2세대에서 분산적이 탈락합니다.</p>
+    <p data-at="1">빈칸 8번, 반보존적. 첫 추리를 확인합니다.</p>
+    <p data-at="2">‘반만 보존’이라 한 분자만 원래 것이라고 착각하기 쉽습니다. 두 분자 모두 반씩 원래 가닥입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 복제 분기점 -->
+<section class="slide soft" id="s-fork" data-title="복제 분기점" data-part="③ 복제 과정">
+  <p class="kicker">③ 두 가닥을 풀고 새 가닥을 잇는다</p>
+  <h2>풀고, 시작점을 깔고, 5′ → 3′ 방향으로 늘린다</h2>
+  <svg viewBox="0 0 1400 400" width="1400" height="400" aria-label="헬리케이스가 이중 나선을 풀어 복제 분기점을 만들고, 프라이머에 이어 DNA 중합 효소가 새 가닥을 5′에서 3′ 방향으로 늘린다">
+    <line x1="870" y1="206" x2="870" y2="244" stroke="#868e96" stroke-width="4"/><line x1="900" y1="206" x2="900" y2="244" stroke="#868e96" stroke-width="4"/><line x1="930" y1="206" x2="930" y2="244" stroke="#868e96" stroke-width="4"/><line x1="960" y1="206" x2="960" y2="244" stroke="#868e96" stroke-width="4"/><line x1="990" y1="206" x2="990" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1020" y1="206" x2="1020" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1050" y1="206" x2="1050" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1080" y1="206" x2="1080" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1110" y1="206" x2="1110" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1140" y1="206" x2="1140" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1170" y1="206" x2="1170" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1200" y1="206" x2="1200" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1230" y1="206" x2="1230" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1260" y1="206" x2="1260" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1290" y1="206" x2="1290" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1320" y1="206" x2="1320" y2="244" stroke="#868e96" stroke-width="4"/><path d="M1360 200 L860 200 L770 110 L90 110" fill="none" stroke="#4dabf7" stroke-width="10" stroke-linejoin="round"/><path d="M1360 250 L860 250 L770 340 L90 340" fill="none" stroke="#4dabf7" stroke-width="10" stroke-linejoin="round"/><text x="70" y="117" font-size="20" font-weight="900" text-anchor="end" fill="#1462d8">3′</text><text x="1380" y="207" font-size="20" font-weight="900" text-anchor="start" fill="#1462d8">5′</text><text x="70" y="347" font-size="20" font-weight="900" text-anchor="end" fill="#1462d8">5′</text><text x="1380" y="257" font-size="20" font-weight="900" text-anchor="start" fill="#1462d8">3′</text><g data-step="1"><polygon points="840,225 880,195 880,255" fill="#7048e8"/><text x="905" y="185" font-size="19" font-weight="900" text-anchor="start" fill="#7048e8">헬리케이스</text><line x1="1000" y1="300" x2="1170" y2="300" stroke="#5f6b80" stroke-width="3"/><path d="M1180 300 L1166 292 L1166 308 Z" fill="#5f6b80"/><text x="1090" y="330" font-size="16" font-weight="800" text-anchor="middle" fill="#5f6b80">분기점이 나아가는 쪽</text></g><g data-step="2"><rect x="100" y="140" width="22" height="14" fill="#d9302c"/><line x1="122" y1="147" x2="725" y2="147" stroke="#ff922b" stroke-width="8"/><path d="M740 147 L718 134 L718 160 Z" fill="#ff922b"/><ellipse cx="755" cy="147" rx="34" ry="22" fill="#d3f9d8" stroke="#2f9e44" stroke-width="3"/><text x="420" y="186" font-size="18" font-weight="900" text-anchor="middle" fill="#d9480f">새 가닥: 5′ → 3′ 방향으로 늘어남</text><text x="755" y="92" font-size="18" font-weight="900" text-anchor="middle" fill="#2f9e44">DNA 중합 효소</text><text x="100" y="92" font-size="17" font-weight="900" text-anchor="start" fill="#d9302c">프라이머</text></g>
+  </svg>
+  <p>두 가닥 사이의 수소 결합을 끊어 푸는 효소 = <b class="blank" data-n="9" data-step="1">헬리케이스</b> · 프라이머 뒤에 뉴클레오타이드를 붙이는 효소 = <b class="blank" data-n="10" data-step="2">DNA 중합 효소</b></p>
+  <aside class="script">
+    <p>파란색이 주형이 되는 원래 가닥입니다. 두 가닥 끝의 5′, 3′ 방향이 반대인 것, 지난 시간의 역평행을 확인합니다.</p>
+    <p data-at="1">빈칸 9번, 헬리케이스. 이중 나선을 풀며 분기점을 오른쪽으로 밀고 나갑니다.</p>
+    <p data-at="2">빈칸 10번, DNA 중합 효소. 혼자서는 시작하지 못해 짧은 프라이머(빨간색)가 먼저 붙고, 새 가닥의 3′ 끝에만 뉴클레오타이드를 붙입니다. 그래서 새 가닥은 언제나 5′ → 3′ 방향으로 늘어납니다.</p>
+  </aside>
+</section>
+
+<!-- 10 선도·지연 -->
+<section class="slide" id="s-lag" data-title="선도 가닥과 지연 가닥" data-part="③ 복제 과정">
+  <p class="kicker">③ 한쪽은 쭉, 한쪽은 끊어서</p>
+  <h2>방향이 반대인 두 주형, 만드는 방식도 다르다</h2>
+  <svg viewBox="0 0 1400 400" width="1400" height="400" aria-label="위쪽 새 가닥은 분기점 쪽으로 연속 합성되는 선도 가닥이고, 아래쪽 새 가닥은 분기점 반대쪽으로 짧은 조각인 오카자키 절편으로 합성된 뒤 DNA 연결 효소가 잇는다">
+    <line x1="870" y1="206" x2="870" y2="244" stroke="#868e96" stroke-width="4"/><line x1="900" y1="206" x2="900" y2="244" stroke="#868e96" stroke-width="4"/><line x1="930" y1="206" x2="930" y2="244" stroke="#868e96" stroke-width="4"/><line x1="960" y1="206" x2="960" y2="244" stroke="#868e96" stroke-width="4"/><line x1="990" y1="206" x2="990" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1020" y1="206" x2="1020" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1050" y1="206" x2="1050" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1080" y1="206" x2="1080" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1110" y1="206" x2="1110" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1140" y1="206" x2="1140" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1170" y1="206" x2="1170" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1200" y1="206" x2="1200" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1230" y1="206" x2="1230" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1260" y1="206" x2="1260" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1290" y1="206" x2="1290" y2="244" stroke="#868e96" stroke-width="4"/><line x1="1320" y1="206" x2="1320" y2="244" stroke="#868e96" stroke-width="4"/><path d="M1360 200 L860 200 L770 110 L90 110" fill="none" stroke="#4dabf7" stroke-width="10" stroke-linejoin="round"/><path d="M1360 250 L860 250 L770 340 L90 340" fill="none" stroke="#4dabf7" stroke-width="10" stroke-linejoin="round"/><text x="70" y="117" font-size="20" font-weight="900" text-anchor="end" fill="#1462d8">3′</text><text x="1380" y="207" font-size="20" font-weight="900" text-anchor="start" fill="#1462d8">5′</text><text x="70" y="347" font-size="20" font-weight="900" text-anchor="end" fill="#1462d8">5′</text><text x="1380" y="257" font-size="20" font-weight="900" text-anchor="start" fill="#1462d8">3′</text><polygon points="840,225 880,195 880,255" fill="#7048e8"/><text x="905" y="185" font-size="19" font-weight="900" text-anchor="start" fill="#7048e8">헬리케이스</text><line x1="1000" y1="300" x2="1170" y2="300" stroke="#5f6b80" stroke-width="3"/><path d="M1180 300 L1166 292 L1166 308 Z" fill="#5f6b80"/><text x="1090" y="330" font-size="16" font-weight="800" text-anchor="middle" fill="#5f6b80">분기점이 나아가는 쪽</text><rect x="100" y="140" width="22" height="14" fill="#d9302c"/><line x1="122" y1="147" x2="725" y2="147" stroke="#ff922b" stroke-width="8"/><path d="M740 147 L718 134 L718 160 Z" fill="#ff922b"/><ellipse cx="755" cy="147" rx="34" ry="22" fill="#d3f9d8" stroke="#2f9e44" stroke-width="3"/><g data-step="1"><text x="420" y="186" font-size="18" font-weight="900" text-anchor="middle" fill="#d9480f">선도 가닥 (분기점 쪽으로 연속 합성)</text></g><g data-step="2"><line x1="280" y1="303" x2="145" y2="303" stroke="#ff922b" stroke-width="8"/><path d="M130 303 L152 316 L152 290 Z" fill="#ff922b"/><rect x="278" y="296" width="22" height="14" fill="#d9302c"/><line x1="500" y1="303" x2="345" y2="303" stroke="#ff922b" stroke-width="8"/><path d="M330 303 L352 316 L352 290 Z" fill="#ff922b"/><rect x="498" y="296" width="22" height="14" fill="#d9302c"/><line x1="720" y1="303" x2="575" y2="303" stroke="#ff922b" stroke-width="8"/><path d="M560 303 L582 316 L582 290 Z" fill="#ff922b"/><rect x="718" y="296" width="22" height="14" fill="#d9302c"/><text x="420" y="268" font-size="18" font-weight="900" text-anchor="middle" fill="#d9480f">지연 가닥 (오카자키 절편, 불연속 합성)</text></g><g data-step="3"><circle cx="318" cy="303" r="11" fill="none" stroke="#2f9e44" stroke-width="3"/><circle cx="545" cy="303" r="11" fill="none" stroke="#2f9e44" stroke-width="3"/><text x="430" y="385" font-size="18" font-weight="900" text-anchor="middle" fill="#2f9e44">○ = DNA 연결 효소가 절편을 이음</text></g>
+  </svg>
+  <p>분기점 쪽으로 연속 합성 = <b class="blank" data-n="11" data-step="1">선도 가닥</b> · 지연 가닥의 짧은 조각 = <b class="blank" data-n="12" data-step="2">오카자키 절편</b> · 조각을 잇는 효소 = <b class="blank" data-n="13" data-step="3">DNA 연결 효소</b></p>
+  <aside class="script">
+    <p>새 가닥은 5′ → 3′ 방향으로만 늘어나는데, 두 주형의 방향은 반대입니다. 그러면 한쪽은 분기점 쪽으로, 다른 쪽은 분기점 반대쪽으로 만들어야 합니다.</p>
+    <p data-at="1">빈칸 11번, 선도 가닥. 분기점이 열리는 대로 쉬지 않고 이어 갑니다.</p>
+    <p data-at="2">빈칸 12번, 오카자키 절편. 지연 가닥은 분기점이 조금 열릴 때마다 프라이머를 새로 깔고 반대 방향으로 짧게 만듭니다.</p>
+    <p data-at="3">빈칸 13번, DNA 연결 효소. 프라이머는 DNA로 바뀌고, 절편 사이의 틈을 연결 효소가 이어 한 가닥으로 만듭니다.</p>
+  </aside>
+</section>
+
+<!-- 11 의미 -->
+<section class="slide soft" id="s-mean" data-title="반보존적 복제의 의미" data-part="③ 복제 과정">
+  <p class="kicker">③ 왜 이렇게 복제할까</p>
+  <h2>원래 가닥이 새 가닥의 본이 된다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>상보적 결합 덕분에</h3>
+      <p>주형 가닥의 염기 순서가 정해지면 새 가닥의 염기 순서도 하나로 정해진다 (A–T, G–C).</p>
+      <p class="mt">복제된 두 DNA는 원래 DNA와 염기 서열이 같다.</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>그래서</h3>
+      <p>세포가 분열해도 딸세포는 어버이 세포와 똑같은 유전 정보를 물려받는다. 원래 가닥이 남아 있어 잘못 붙은 염기를 고치는 데에도 쓰인다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>성취기준의 ‘의미를 추론’하는 부분입니다. 모둠에서 30초 동안 이야기하게 하고 들어 봅니다.</p>
+    <p data-at="1">DNA 중합 효소는 잘못 붙은 염기를 스스로 확인해 고치기도 해서, 복제는 매우 정확합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">원핵세포: 세포질에 원형 DNA 1개 + 플라스미드, 인트론 없음. 진핵세포: 핵 속 히스톤에 감긴 선형 DNA 여러 개, 인트론·엑손.</li>
+    <li data-k="2" data-step="1">메셀슨과 스탈(¹⁵N → ¹⁴N): 1세대 중간 띠만, 2세대 중간 : 가벼움 = 1 : 1 → 반보존적 복제.</li>
+    <li data-k="3" data-step="2">헬리케이스가 풀고, 프라이머에 이어 DNA 중합 효소가 5′ → 3′ 방향으로만 합성.</li>
+    <li data-k="4" data-step="3">선도 가닥은 연속, 지연 가닥은 오카자키 절편으로 불연속 합성 후 DNA 연결 효소가 이음.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+  </aside>
+</section>
+
+<!-- 13 확인 -->
+<section class="slide soft" id="s-check" data-title="확인 — 흔한 실수" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>옳은 것은 무엇일까?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 복제된 DNA 두 분자 중 하나는 원래 가닥 두 개, 다른 하나는 새 가닥 두 개로 되어 있다</div>
+      <div class="opt wrong" data-step="1">㉡ 원핵세포의 유전자에도 인트론이 많이 들어 있다</div>
+      <div class="opt right" data-step="1">㉢ 지연 가닥은 오카자키 절편으로 불연속적으로 합성된다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉢입니다. ㉠은 보존적 복제의 설명이고, ㉡ 인트론은 주로 진핵 유전자에 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 메셀슨·스탈 실험 3세대 DNA의 중간 띠 : 가벼운 띠는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">1 : 1</div>
+        <div class="opt wrong" data-step="1">1 : 2</div>
+        <div class="opt right" data-step="1">1 : 3</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. DNA 중합 효소가 뉴클레오타이드를 붙이는 곳은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">새 가닥의 5′ 끝</div>
+        <div class="opt right" data-step="2">새 가닥의 3′ 끝</div>
+        <div class="opt wrong" data-step="2">양쪽 끝 모두</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: 3세대 DNA 8분자 중 ¹⁵N 가닥을 가진 것은 2분자뿐이라 중간 2 : 가벼움 6 = 1 : 3.</p>
+    <p data-at="2">2번: 3′ 끝에만 붙이므로 새 가닥은 5′ → 3′ 방향으로 늘어납니다.</p>
+  </aside>
+</section>
+
+<!-- 15 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>종이 띠로 복제 모형 만들기 (모둠)</h3><p>두 색 종이 띠로 원래 가닥과 새 가닥을 만들어 세 세대까지 복제해 보고, 세대마다 ‘원래 가닥을 가진 분자 수’를 세어 메셀슨·스탈의 띠 비율과 비교해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅱ 01 유전자 발현의 원리</h3><p>복사된 DNA의 정보는 어떻게 단백질이 될까요? 전사와 번역, 그리고 오늘 본 인트론이 잘려 나가는 과정을 따라갑니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>Ⅰ 단원의 마지막 시간입니다. 01~04를 한 장 마인드맵으로 묶어 오게 해도 좋습니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

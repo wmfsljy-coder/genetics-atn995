@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 생명공학기술 관련 분야와 유전자 변형 생물체 (생물의 유전 Ⅲ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-02.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅲ 생명공학기술 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 생명공학기술 관련 분야와 유전자 변형 생물체</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 관련 분야</h2>
+  <table>
+    <tr><th>분야</th><th>연구하는 것</th></tr>
+    <tr><td><b class="blank" data-n="1">유전체학</b></td><td>한 생물이 가진 유전 정보 전체(유전체)의 염기 서열과 유전자의 기능</td></tr>
+    <tr><td><b class="blank" data-n="2">단백질체학</b></td><td>세포나 생물이 만드는 단백질 전체의 종류, 구조, 기능, 상호 작용</td></tr>
+    <tr><td><b class="blank" data-n="3">생물 정보학</b></td><td>컴퓨터와 통계로 많은 생물 정보를 저장하고 분석</td></tr>
+    <tr><td><b class="blank" data-n="4">합성 생물학</b></td><td>생물의 부품을 설계·조립해 자연에 없는 기능을 가진 생명 체계를 만듦</td></tr>
+  </table>
+  <ul>
+    <li>활용: 의료 · 농업 · 환경(오염 물질 분해 미생물) · 산업(바이오 연료, 효소, 생분해 플라스틱)</li>
+    <li>개인의 유전체 정보를 분석해 그 사람에게 맞는 약과 치료를 고르는 의료 → <b class="blank" data-n="5">맞춤 의료</b></li>
+  </ul>
+
+  <h2>② 유전자 변형 생물체</h2>
+  <ul>
+    <li>생명공학기술로 유전 물질을 새롭게 조합해 만든 살아 있는 생물체 → <b class="blank" data-n="6">LMO</b> (유전자 변형 생물체) · 전통 육종과 달리 다른 종의 유전자도 넣을 수 있다</li>
+    <li>LMO와 GMO는 다른 생물이 아니다. LMO는 살아 있어 <b class="blank" data-n="7">번식</b>할 수 있다는 점을 강조한 말이다.</li>
+    <li>사례: <b class="blank" data-n="8">해충 저항성</b> 옥수수(토양 세균의 독소 유전자) · 제초제 저항성 콩 · 황금쌀(<b class="blank" data-n="9">베타카로틴</b> → 비타민 A) · 빨리 자라는 연어</li>
+  </ul>
+
+  <h2>③ 이점과 우려</h2>
+  <table>
+    <tr><th>이점</th><th>우려</th></tr>
+    <tr><td>식량 증산, 영양 강화, 뿌릴 <b class="blank" data-n="10">농약</b>의 양 감소</td><td>유전자가 야생종으로 퍼져 생긴 제초제 저항성 잡초 → <b class="blank" data-n="11">슈퍼 잡초</b> · 생물 다양성 감소 · 알레르기 가능성</td></tr>
+  </table>
+  <ul>
+    <li>쓰기 전 건강과 생태계 영향을 과학적으로 따지는 <b class="blank" data-n="12">안전성 평가</b></li>
+    <li>LMO를 원료로 쓴 식품임을 알리는 <b class="blank" data-n="13">표시 제도</b> · 국제 협약: 카르타헤나 의정서(2003년 발효)</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 많은 양의 유전체 염기 서열을 컴퓨터로 저장하고 분석하는 분야는? <span class="ans">→ ㉡</span> &nbsp; ㉠ 단백질체학 &nbsp; ㉡ 생물 정보학 &nbsp; ㉢ 합성 생물학</p>
+    <p>2. LMO가 생태계에 주는 우려로 알맞은 것은? <span class="ans">→ ㉡</span> &nbsp; ㉠ 수확량이 늘어난다 &nbsp; ㉡ 넣은 유전자가 야생종으로 퍼질 수 있다 &nbsp; ㉢ 농약 사용량이 줄어든다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>가뭄에 강한 LMO 벼를 우리 지역에 심는 것에 대한 나의 의견을, 조건과 근거를 붙여 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-02.html · 생물의 유전 Ⅲ 02 생명공학기술 관련 분야와 유전자 변형 생물체</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
