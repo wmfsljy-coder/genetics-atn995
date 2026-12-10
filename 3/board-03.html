@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 생명공학기술의 사회적 책임과 생명윤리 (생물의 유전 Ⅲ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #g33-quiz .opt, #g33-check .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 22%; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="g33-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="DNA 이중 나선 옆에 물음표를 둔 상징 그림">
+      <g stroke-width="10" fill="none">
+        <path d="M 520 60 C 640 130, 640 200, 520 270 C 400 340, 400 410, 520 480" stroke="#74c0fc"/>
+        <path d="M 520 60 C 400 130, 400 200, 520 270 C 640 340, 640 410, 520 480" stroke="#ffa8a8"/>
+      </g>
+      <g stroke="#dee2e6" stroke-width="6">
+        <line x1="470" y1="120" x2="570" y2="120"/><line x1="440" y1="190" x2="600" y2="190"/><line x1="470" y1="350" x2="570" y2="350"/><line x1="440" y1="410" x2="600" y2="410"/>
+      </g>
+      <circle cx="1000" cy="250" r="150" fill="none" stroke="#ffd43b" stroke-width="14"/>
+      <text x="1000" y="320" font-size="220" font-weight="900" fill="#ffd43b" text-anchor="middle">?</text>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ ‘할 수 있다’와 ‘해도 된다’를 묻는 상징 그림</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생물의 유전 · Ⅲ 생명공학기술 · 03</p>
+    <h1 style="font-size:76px">생명공학기술의 사회적 책임과 생명윤리</h1>
+    <p class="sub" data-step="1">할 수 있는 것과 해도 되는 것은 다르다</p>
+  </div>
+  <aside class="script">
+    <p>지난 두 시간 동안 생명공학기술이 할 수 있는 일을 봤습니다. 오늘은 그 기술을 ‘해도 되는가’를 묻습니다. 생물의 유전 과목의 마지막 소단원입니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="g33-hook" data-title="첫 추리 — 유전자를 편집한 쌍둥이" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>배아의 유전자를 고쳐 태어난 아기, 괜찮을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>2018년 한 과학자가 에이즈 바이러스에 감염되지 않게 하려고 수정란 배아의 유전자를 크리스퍼로 편집했고, 그 배아에서 쌍둥이가 태어났다고 발표했다.</p>
+      <p class="mt">질병을 막으려는 목적이었고 기술적으로도 성공했다면, 이 일은 괜찮을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 병을 막았으니 괜찮다</div>
+        <div class="opt">㉡ 안전성, 동의, 다음 세대 영향 때문에 문제가 된다</div>
+        <div class="opt">㉢ 부모가 원했다면 누구도 상관할 수 없다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>01 소단원의 유전자 편집을 떠올리게 합니다. 이 연구는 세계 과학계의 거센 비판을 받았고 연구자는 처벌을 받았습니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="g33-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>생명윤리</b><span>생명을 다룰 때 지킬 도덕 원칙</span></div>
+    <div class="card"><b>유전 정보 보호</b><span>개인 유전 정보의 유출과 차별 막기</span></div>
+    <div class="card"><b>배아 이용</b><span>배아 줄기세포 연구의 쟁점</span></div>
+    <div class="card"><b>사회적 책임</b><span>연구자와 사회가 함께 지는 책임</span></div>
+    <div class="card"><b>의사 결정</b><span>근거와 가치로 합리적으로 판단</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 생명윤리 -->
+<section class="slide" id="g33-ethics" data-title="생명윤리란" data-part="① 생명윤리">
+  <p class="kicker">① 생명윤리 · 뜻</p>
+  <h2>이익이 큰 기술일수록 따져야 할 것도 많다</h2>
+  <p class="big" data-step="1">생명을 연구하거나 생명공학기술을 이용할 때 지켜야 할 도덕적 원칙 → <b class="blank" data-n="1" data-step="1">생명윤리</b></p>
+  <table class="ledger plain">
+    <tr><th>따져야 할 가치</th><th>묻는 질문</th></tr>
+    <tr data-step="2"><td>생명의 <b class="blank" data-n="2" data-step="2">존엄성</b></td><td>사람의 생명을 수단이나 물건처럼 다루고 있지 않은가?</td></tr>
+    <tr data-step="3"><td>안전성</td><td>사람과 생태계에 예상하지 못한 해를 끼치지 않는가?</td></tr>
+    <tr data-step="3"><td>공정성</td><td>기술의 이익과 부담이 모두에게 공평하게 돌아가는가?</td></tr>
+  </table>
+  <aside class="script">
+    <p>난치병 치료, 식량 증산처럼 이익이 분명한 기술도 이런 질문을 피할 수 없습니다.</p>
+    <p data-at="1">빈칸 1번, 생명윤리.</p>
+    <p data-at="2">빈칸 2번, 존엄성. 생명은 그 자체로 존중받아야 한다는 가치입니다.</p>
+    <p data-at="3">01 소단원에서 본 비싼 치료제를 떠올리면, 돈이 있는 사람만 치료받는 문제가 공정성의 예입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 유전 정보 -->
+<section class="slide" id="g33-info" data-title="쟁점 ① 유전 정보" data-part="② 생명윤리 쟁점">
+  <p class="kicker">② 생명윤리 쟁점 · 유전 정보</p>
+  <h2>내 유전 정보는 누가 볼 수 있어야 할까</h2>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>쓰임</h3><p>유전자 검사로 질병 위험을 미리 알고 예방하거나, 맞춤 의료로 알맞은 약을 고를 수 있다.</p></div>
+    <div class="card yel" data-step="2"><h3>문제</h3><p>유전 정보가 유출되면 보험 가입이나 취업에서 <b class="blank" data-n="3" data-step="2">차별</b>을 받을 수 있다. 유전 정보는 가족과도 공유되어 가족의 정보까지 드러난다.</p></div>
+  </div>
+  <p class="big mt2" data-step="3">그래서 유전자 검사는 목적과 위험을 충분히 설명 듣고 스스로 서면으로 <b class="blank" data-n="4" data-step="3">동의</b>한 뒤에 한다</p>
+  <aside class="script">
+    <p>유전 정보는 바꿀 수 없고 평생 따라다니는 정보라는 점이 다른 개인 정보와 다릅니다.</p>
+    <p data-at="1">02 소단원의 맞춤 의료와 이어집니다.</p>
+    <p data-at="2">빈칸 3번, 차별. 아직 병에 걸리지 않았는데도 위험이 높다는 이유로 불이익을 받을 수 있습니다.</p>
+    <p data-at="3">빈칸 4번, 동의. 우리나라도 법으로 유전자 검사 전 서면 동의를 받게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 배아 -->
+<section class="slide soft" id="g33-embryo" data-title="쟁점 ② 배아 이용" data-part="② 생명윤리 쟁점">
+  <p class="kicker">② 생명윤리 쟁점 · 배아 줄기세포</p>
+  <h2>치료의 희망과 생명의 시작 사이</h2>
+  <p class="big" data-step="1">배아 줄기세포를 얻으려면 초기 <b class="blank" data-n="5" data-step="1">배아</b>를 파괴해야 한다</p>
+  <table class="ledger plain">
+    <tr><th>관점</th><th>근거</th></tr>
+    <tr data-step="2"><td>연구 찬성</td><td>난치병 환자를 치료할 가능성이 크다 · 쓰이지 않고 버려질 냉동 배아를 이용한다</td></tr>
+    <tr data-step="2"><td>연구 반대</td><td>배아도 사람으로 자랄 수 있는 생명이므로 존엄성을 지켜야 한다</td></tr>
+    <tr data-step="3"><td>대안 기술</td><td>배아를 쓰지 않는 성체 줄기세포, 유도 만능 줄기세포 연구</td></tr>
+  </table>
+  <aside class="script">
+    <p>01 소단원에서 배아 줄기세포의 윤리 문제를 예고했습니다.</p>
+    <p data-at="1">빈칸 5번, 배아.</p>
+    <p data-at="2">배아를 언제부터 생명으로 볼 것인가에 대한 생각이 사람마다 달라 쟁점이 됩니다. 어느 쪽이 맞다고 정해 주지 않습니다.</p>
+    <p data-at="3">유도 만능 줄기세포는 윤리 문제를 줄이려는 노력에서 나온 기술이기도 합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 유전자 편집 -->
+<section class="slide" id="g33-edit" data-title="쟁점 ③ 유전자 편집" data-part="② 생명윤리 쟁점">
+  <p class="kicker">② 생명윤리 쟁점 · 유전자 편집</p>
+  <h2>어느 세포를 고치느냐가 중요하다</h2>
+  <table class="ledger plain">
+    <tr><th>편집하는 세포</th><th>영향이 미치는 범위</th><th>쟁점</th></tr>
+    <tr data-step="1"><td>체세포</td><td>치료받는 환자 한 사람</td><td>안전성과 비용</td></tr>
+    <tr data-step="2"><td><b class="blank" data-n="6" data-step="2">생식세포</b>·배아</td><td>태어날 아이와 그 자손까지 대대로 전해진다</td><td>본인 동의 불가, 되돌리기 어려움</td></tr>
+  </table>
+  <p class="big mt2" data-step="3">질병 치료를 넘어 키, 지능, 외모 같은 특성을 골라 만든 아기 → <b class="blank" data-n="7" data-step="3">맞춤 아기</b> 우려</p>
+  <aside class="script">
+    <p>01 소단원의 낫 모양 적혈구 빈혈증 치료는 환자의 체세포를 편집한 경우입니다.</p>
+    <p data-at="1">체세포 편집은 그 사람 한 명에게만 영향을 줍니다.</p>
+    <p data-at="2">빈칸 6번, 생식세포. 아직 태어나지 않은 아이는 동의할 수 없고, 잘못되면 자손에게까지 이어집니다. 우리나라 법도 배아, 난자, 정자, 태아에 대한 유전자 치료를 금지합니다.</p>
+    <p data-at="3">빈칸 7번, 맞춤 아기. 치료와 ‘강화’의 경계가 흐려지고, 사람의 가치를 유전자로 매기는 문제가 생길 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 오개념 -->
+<section class="slide soft" id="g33-myth" data-title="가능하면 허용된다?" data-part="② 생명윤리 쟁점">
+  <p class="kicker">② 생명윤리 쟁점 · 흔한 착각 · 첫 추리의 답</p>
+  <h2>“기술적으로 가능하면 윤리적으로도 허용된다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>실험에 성공했고 목적이 좋다면 그 기술을 써도 아무 문제가 없다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>할 수 있는 것과 해도 되는 것은 다르다. 기술을 쓸지는 안전성, 존엄성, 공정성을 따지고 여러 사람의 의견을 모은 <b class="blank" data-n="8" data-step="1">사회적 합의</b>를 거쳐 정해야 한다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">첫 추리의 답은 ㉡ : 안전성 미확인, 충분하지 않은 동의, 자손까지 전해지는 편집이 문제였다</p>
+  <aside class="script">
+    <p>과학의 성공과 윤리적 허용을 같은 것으로 여기는 착각입니다.</p>
+    <p data-at="1">빈칸 8번, 사회적 합의. 과학자 혼자 결정할 문제가 아니라는 뜻입니다.</p>
+    <p data-at="2">답은 ㉡. ㉢처럼 부모의 결정만으로 정할 수 없는 까닭은, 그 영향이 아이와 자손, 사회 전체에 미치기 때문입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 비교 표 -->
+<section class="slide" id="g33-compare" data-title="이익·위험·권리 비교" data-part="② 생명윤리 쟁점">
+  <p class="kicker">② 생명윤리 쟁점 · 한눈에 비교</p>
+  <h2>세 쟁점을 이익, 위험, 권리로 나누어 보면</h2>
+  <table class="ledger plain">
+    <tr><th>쟁점</th><th>이익</th><th>위험</th><th>지켜야 할 권리</th></tr>
+    <tr data-step="1"><td>유전 정보 이용</td><td>질병 예방, 맞춤 의료</td><td>유출, 차별</td><td>사생활 보호, 알지 않을 권리</td></tr>
+    <tr data-step="2"><td>배아 줄기세포</td><td>난치병 치료 가능성</td><td>배아 파괴, 난자 제공자 건강</td><td>생명의 존엄성</td></tr>
+    <tr data-step="3"><td>생식세포 편집</td><td>유전병 대물림 차단</td><td>예상 못한 변이, 맞춤 아기</td><td>태어날 아이의 권리</td></tr>
+  </table>
+  <aside class="script">
+    <p>쟁점을 감정이 아니라 항목으로 나누어 보는 연습입니다. 이 표가 뒤의 의사 결정 틀에 쓰입니다.</p>
+    <p data-at="1">‘알지 않을 권리’는 원하지 않는 사람에게 유전 정보를 억지로 알리지 않을 권리입니다.</p>
+    <p data-at="2">배아 줄기세포 연구에는 난자가 필요하고, 난자 채취는 제공자의 건강에 부담을 줍니다.</p>
+    <p data-at="3">이익이 크다고 위험과 권리 문제가 사라지는 것은 아닙니다.</p>
+  </aside>
+</section>
+
+<!-- 10 법과 제도 -->
+<section class="slide soft" id="g33-law" data-title="법과 제도" data-part="③ 사회적 책임">
+  <p class="kicker">③ 사회적 책임 · 법과 제도</p>
+  <h2>기술을 책임 있게 쓰도록 사회가 정한 규칙</h2>
+  <table class="ledger plain">
+    <tr data-step="1"><td>법</td><td>「생명윤리 및 안전에 관한 법률」(2005년 시행) : 배아 연구, 유전자 검사, 유전자 치료의 범위와 절차를 정한다</td></tr>
+    <tr data-step="2"><td>연구 심의</td><td>연구의 윤리성을 미리 심의하는 <b class="blank" data-n="9" data-step="2">기관생명윤리위원회</b></td></tr>
+    <tr data-step="3"><td>국제 협력</td><td>국제기구의 생명윤리 선언, 나라 사이의 협약 (02 소단원의 카르타헤나 의정서)</td></tr>
+  </table>
+  <aside class="script">
+    <p>윤리 문제를 개인의 양심에만 맡기지 않고 제도로 관리합니다.</p>
+    <p data-at="1">이 법에 따라 앞에서 본 서면 동의, 생식세포 유전자 치료 금지 같은 규칙이 정해져 있습니다.</p>
+    <p data-at="2">빈칸 9번, 기관생명윤리위원회. 영어 약자로 IRB라고도 합니다. 연구자가 소속된 기관마다 둡니다.</p>
+    <p data-at="3">기술은 국경을 넘으므로 나라 사이의 약속도 필요합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 사회적 책임 -->
+<section class="slide" id="g33-resp" data-title="연구자와 시민의 책임" data-part="③ 사회적 책임">
+  <p class="kicker">③ 사회적 책임 · 누가 무엇을</p>
+  <h2>연구자도, 시민도 책임을 나눠 진다</h2>
+  <p class="big" data-step="1">자신의 연구가 사회에 미칠 영향을 생각하고 책임 있게 행동할 의무 → 과학자의 <b class="blank" data-n="10" data-step="1">사회적 책임</b></p>
+  <div class="cols">
+    <div class="card" data-step="2"><h3>연구자</h3><p>정직하게 연구하고 결과를 투명하게 공개한다 · 위험을 먼저 알리고 스스로 규칙을 만든다 (예: 1975년 아실로마 회의에서 유전자 재조합 실험의 안전 지침을 스스로 정함)</p></div>
+    <div class="card" data-step="3"><h3>시민 · 사회</h3><p>과학 지식을 바탕으로 쟁점을 이해하고, 토론과 제도 마련에 참여한다</p></div>
+  </div>
+  <aside class="script">
+    <p>01 소단원의 연표에서 유전자 재조합 기술이 1973년에 나왔습니다.</p>
+    <p data-at="1">빈칸 10번, 사회적 책임.</p>
+    <p data-at="2">기술이 나온 지 2년 만에 과학자들이 스스로 모여 위험한 실험을 멈추고 안전 지침을 만든 사례입니다.</p>
+    <p data-at="3">여러분도 투표, 토론, 소비 선택으로 이 결정에 참여하는 시민입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 의사 결정 틀 -->
+<section class="slide soft" id="g33-frame" data-title="의사 결정 틀" data-part="④ 의사 결정">
+  <p class="kicker">④ 의사 결정 · 네 단계 틀</p>
+  <h2>쟁점은 이 순서로 따진다</h2>
+  <svg viewBox="0 0 1400 170" width="1400" height="170" aria-label="사실, 가치, 대안, 결정의 네 단계를 차례로 잇는 흐름도">
+    <defs><marker id="g33-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="20" y="30" width="290" height="110" rx="22" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/><text x="165" y="78" fill="#1864ab">① ?</text><text x="165" y="114" font-size="19" fill="#495057">과학적 근거 모으기</text>
+      <rect x="380" y="30" width="290" height="110" rx="22" fill="#fff3bf" stroke="#f59f00" stroke-width="4"/><text x="525" y="78" fill="#8f5c00">② ?</text><text x="525" y="114" font-size="19" fill="#495057">관련된 가치 찾기</text>
+      <rect x="740" y="30" width="290" height="110" rx="22" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="885" y="78" fill="#2b8a3e">③ ?</text><text x="885" y="114" font-size="19" fill="#495057">여러 선택지 견주기</text>
+      <rect x="1100" y="30" width="280" height="110" rx="22" fill="#f3d9fa" stroke="#9c36b5" stroke-width="4"/><text x="1240" y="78" fill="#862e9c">④ 결정</text><text x="1240" y="114" font-size="19" fill="#495057">근거와 함께 선택</text>
+    </g>
+    <g stroke="#495057" stroke-width="5"><line x1="313" y1="85" x2="372" y2="85" marker-end="url(#g33-a)"/><line x1="673" y1="85" x2="732" y2="85" marker-end="url(#g33-a)"/><line x1="1033" y1="85" x2="1092" y2="85" marker-end="url(#g33-a)"/></g>
+    <text x="1395" y="165" font-size="18" fill="#7b8598" text-anchor="end">⚠ 쟁점 토론 틀</text>
+  </svg>
+  <table class="ledger plain">
+    <tr data-step="1"><td>① <b class="blank" data-n="11" data-step="1">사실</b></td><td>기술이 무엇이고, 효과와 위험에 대해 밝혀진 것은 무엇인가</td></tr>
+    <tr data-step="2"><td>② <b class="blank" data-n="12" data-step="2">가치</b></td><td>존엄성, 안전성, 공정성, 자율성 가운데 무엇이 걸려 있는가</td></tr>
+    <tr data-step="3"><td>③ <b class="blank" data-n="13" data-step="3">대안</b></td><td>허용, 조건부 허용, 금지 등 선택지마다 이익과 위험은?</td></tr>
+  </table>
+  <aside class="script">
+    <p>쟁점 토론이 감정싸움이 되지 않도록 순서를 정해 둡니다.</p>
+    <p data-at="1">빈칸 11번, 사실. 소문이나 추측이 아니라 믿을 만한 자료의 근거입니다.</p>
+    <p data-at="2">빈칸 12번, 가치. 같은 사실을 보고도 어떤 가치를 더 중요하게 여기느냐에 따라 결론이 달라집니다.</p>
+    <p data-at="3">빈칸 13번, 대안. ‘찬성 아니면 반대’만 있는 것이 아니라 조건을 붙인 길도 있습니다. 그 뒤에 결정합니다.</p>
+  </aside>
+</section>
+
+<!-- 13 연습 -->
+<section class="slide" id="g33-practice" data-title="틀로 연습하기" data-part="④ 의사 결정">
+  <p class="kicker">④ 의사 결정 · 연습</p>
+  <h2>“신생아 모두의 유전체를 분석해 두자”는 제안</h2>
+  <table class="ledger plain">
+    <tr data-step="1"><td>사실</td><td>일찍 알면 치료할 수 있는 유전병이 있다 · 대부분의 유전 정보는 질병 위험을 확률로만 알려 준다</td></tr>
+    <tr data-step="2"><td>가치</td><td>건강(조기 치료) ↔ 아이의 사생활, 알지 않을 권리, 정보 유출 위험</td></tr>
+    <tr data-step="3"><td>대안</td><td>모두 분석 · 치료 가능한 질병만 검사 · 부모가 고를 때만 검사 · 하지 않음</td></tr>
+    <tr data-step="4"><td>결정</td><td>모둠이 고른 대안과 그 근거를 한 문장으로 발표하기</td></tr>
+  </table>
+  <aside class="script">
+    <p>정답이 정해진 질문이 아니라는 점을 먼저 알려 줍니다.</p>
+    <p data-at="1">사실 단계에서는 감정이 들어간 말을 빼게 합니다.</p>
+    <p data-at="2">신생아는 스스로 동의할 수 없다는 점을 짚습니다.</p>
+    <p data-at="3">대안을 두 개보다 많이 떠올리게 합니다.</p>
+    <p data-at="4">모둠별 3분 토의 후 발표합니다. 결론보다 근거가 틀에 맞는지를 평가합니다.</p>
+  </aside>
+</section>
+
+<!-- 14 확인 -->
+<section class="slide soft" id="g33-check" data-title="확인 — 생식세포 편집" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>생식세포 유전자 편집이 체세포 편집보다 큰 쟁점이 되는 까닭은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ 체세포보다 편집하기가 쉽기 때문에</div>
+    <div class="opt right" data-step="1">㉡ 편집한 유전자가 자손에게 대대로 전해지기 때문에</div>
+    <div class="opt wrong" data-step="1">㉢ 편집한 사람 본인에게만 영향을 주기 때문에</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉢은 체세포 편집의 특징입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 정리 -->
+<section class="slide" id="g33-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>할 수 있는 것과 해도 되는 것은 다르다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>생명윤리</b>: 생명의 <b>존엄성</b> · 안전성 · 공정성을 따진다</li>
+    <li data-k="2" data-step="2">쟁점: 유전 정보(<b>차별</b>, 서면 <b>동의</b>) · <b>배아</b> 파괴 · <b>생식세포</b> 편집과 <b>맞춤 아기</b></li>
+    <li data-k="3" data-step="3">기술이 가능해도 <b>사회적 합의</b>가 필요 · 법과 <b>기관생명윤리위원회</b> · 과학자의 <b>사회적 책임</b></li>
+    <li data-k="4" data-step="4">의사 결정: <b>사실</b> → <b>가치</b> → <b>대안</b> → 결정</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 16 문제 -->
+<section class="slide" id="g33-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 연구를 시작하기 전에 그 연구가 윤리적인지 심의하는 기관 안의 위원회는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 기관생명윤리위원회</div>
+        <div class="opt wrong" data-step="1">㉡ 카르타헤나 의정서</div>
+        <div class="opt wrong" data-step="1">㉢ 인간 유전체 사업</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 의사 결정 틀에서 ‘존엄성과 자율성 가운데 무엇이 걸려 있는가’를 묻는 단계는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 사실</div>
+        <div class="opt right" data-step="2">㉡ 가치</div>
+        <div class="opt wrong" data-step="2">㉢ 대안</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉠.</p>
+    <p data-at="2">2번은 ㉡.</p>
+  </aside>
+</section>
+
+<!-- 17 교실에서 해 보기 · 단원 마무리 -->
+<section class="slide dark" id="g33-next" data-title="교실에서 해 보기 · 단원 마무리" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>생명윤리 쟁점 토론하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 토론</h3><p>유전 정보 이용, 배아 줄기세포 연구, 생식세포 유전자 편집 가운데 하나를 골라, 사실 → 가치 → 대안 → 결정의 틀로 근거를 정리하고 모둠의 결정을 발표하자. 다른 모둠의 근거 가운데 가장 설득력 있던 것을 하나씩 꼽아 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>Ⅲ 단원 마무리</h3><p>생명공학기술의 발달과 난치병 치료, 관련 분야와 LMO, 사회적 책임과 생명윤리까지 마쳤습니다. 생물의 유전 과목을 돌아보며 유전자에서 기술, 기술에서 사회로 이어지는 흐름을 정리해 봅시다.</p></div>
+  </div>
+  <aside class="script">
+    <p>상대 의견을 비난하지 않고 근거로만 반박하는 규칙을 먼저 정합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

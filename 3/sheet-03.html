@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 생명공학기술의 사회적 책임과 생명윤리 (생물의 유전 Ⅲ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-03.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생물의 유전 · Ⅲ 생명공학기술 · 03 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 생명공학기술의 사회적 책임과 생명윤리</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 생명윤리</h2>
+  <ul>
+    <li>생명을 연구하거나 생명공학기술을 이용할 때 지켜야 할 도덕적 원칙 → <b class="blank" data-n="1">생명윤리</b></li>
+    <li>따져야 할 가치: 생명의 <b class="blank" data-n="2">존엄성</b> · 안전성 · 공정성</li>
+  </ul>
+
+  <h2>② 생명윤리 쟁점</h2>
+  <table>
+    <tr><th>쟁점</th><th>핵심</th></tr>
+    <tr><td>유전 정보</td><td>유출되면 보험·취업에서 <b class="blank" data-n="3">차별</b> · 검사 전 충분한 설명 뒤 서면 <b class="blank" data-n="4">동의</b></td></tr>
+    <tr><td>배아 줄기세포</td><td>초기 <b class="blank" data-n="5">배아</b>를 파괴해야 함 · 대안: 성체 줄기세포, 유도 만능 줄기세포</td></tr>
+    <tr><td>유전자 편집</td><td><b class="blank" data-n="6">생식세포</b>·배아 편집은 자손에게 대대로 전해짐 · 특성을 골라 만든 <b class="blank" data-n="7">맞춤 아기</b> 우려</td></tr>
+  </table>
+  <ul>
+    <li>기술적으로 가능하다고 윤리적으로 허용되는 것은 아니다 → 여러 사람의 의견을 모은 <b class="blank" data-n="8">사회적 합의</b>가 필요하다.</li>
+  </ul>
+
+  <h2>③ 사회적 책임</h2>
+  <ul>
+    <li>법: 「생명윤리 및 안전에 관한 법률」(2005년 시행) · 연구 전 윤리 심의: <b class="blank" data-n="9">기관생명윤리위원회</b></li>
+    <li>자신의 연구가 사회에 미칠 영향을 생각하고 책임 있게 행동할 의무 → 과학자의 <b class="blank" data-n="10">사회적 책임</b> (예: 1975년 아실로마 회의)</li>
+  </ul>
+
+  <h2>④ 의사 결정</h2>
+  <table>
+    <tr><th>단계</th><th>묻는 것</th></tr>
+    <tr><td>① <b class="blank" data-n="11">사실</b></td><td>효과와 위험에 대해 밝혀진 과학적 근거</td></tr>
+    <tr><td>② <b class="blank" data-n="12">가치</b></td><td>존엄성, 안전성, 공정성, 자율성 가운데 무엇이 걸려 있는가</td></tr>
+    <tr><td>③ <b class="blank" data-n="13">대안</b></td><td>허용, 조건부 허용, 금지 등 선택지의 이익과 위험</td></tr>
+    <tr><td>④ 결정</td><td>근거와 함께 선택</td></tr>
+  </table>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 연구를 시작하기 전에 그 연구가 윤리적인지 심의하는 기관 안의 위원회는? <span class="ans">→ ㉠</span> &nbsp; ㉠ 기관생명윤리위원회 &nbsp; ㉡ 카르타헤나 의정서 &nbsp; ㉢ 인간 유전체 사업</p>
+    <p>2. 의사 결정 틀에서 ‘존엄성과 자율성 가운데 무엇이 걸려 있는가’를 묻는 단계는? <span class="ans">→ ㉡</span> &nbsp; ㉠ 사실 &nbsp; ㉡ 가치 &nbsp; ㉢ 대안</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>“신생아 모두의 유전체를 분석해 두자”는 제안에 대한 나의 결정을, 가치와 근거를 붙여 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-03.html · 생물의 유전 Ⅲ 03 생명공학기술의 사회적 책임과 생명윤리</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
